@@ -445,6 +445,32 @@ body.dark-mode .machine-detail{background:#0d0d0d!important;border-color:#333!im
 body.dark-mode .side-panel{width:min(390px,calc(100vw - 20px));background:#050505f5!important;border:1px solid #292929!important;box-shadow:0 20px 70px #000d!important;backdrop-filter:blur(18px)}
 body.dark-mode .machine-results{scrollbar-color:#444 #090909}
 @media(max-width:700px){body.dark-mode .side-panel{width:min(380px,calc(100vw - 14px));max-height:calc(100dvh - 72px)}.machine-results{max-height:38dvh!important}.build-hero{padding:10px}.machine-result{padding:8px!important}}
+
+/* Clear recipe flow diagrams and subtle ambient movement */
+.menu{position:relative;isolation:isolate;overflow:hidden}.menu>*{position:relative;z-index:1}
+.menu:before,.menu:after{content:"";position:absolute;z-index:0;pointer-events:none;border-radius:50%;filter:blur(2px)}
+.menu:before{width:390px;height:390px;right:-145px;top:-205px;background:radial-gradient(circle,rgba(117,137,212,.18),transparent 70%);animation:menuGlowDrift 16s ease-in-out infinite alternate}
+.menu:after{width:300px;height:300px;left:-140px;bottom:-185px;background:radial-gradient(circle,rgba(105,184,194,.15),transparent 70%);animation:menuGlowDrift 21s ease-in-out infinite alternate-reverse}
+@keyframes menuGlowDrift{from{transform:translate3d(-12px,-8px,0) scale(.9)}to{transform:translate3d(28px,24px,0) scale(1.18)}}
+.menu-grid button{position:relative;overflow:hidden}.menu-grid button:after{content:"";position:absolute;inset:-60% auto -60% -45%;width:35%;transform:rotate(24deg);background:linear-gradient(90deg,transparent,#ffffff18,transparent);animation:menuShimmer 8s ease-in-out infinite}
+.menu-grid button:nth-child(2):after{animation-delay:1.3s}.menu-grid button:nth-child(3):after{animation-delay:2.6s}.menu-grid button:nth-child(4):after{animation-delay:3.9s}
+@keyframes menuShimmer{0%,68%,100%{left:-45%}88%{left:125%}}
+.recipe-guide-list{grid-template-columns:1fr;gap:9px}.recipe-flow-card{padding:12px;border:1px solid #e4eaf2;border-radius:10px;background:#fbfcfe;min-width:0}
+.recipe-card-head{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:9px}.recipe-card-head>b{font-size:12px;color:#4f5d73}.recipe-card-head>span{font-size:9px;letter-spacing:.08em;color:#8491a4}
+.recipe-lanes{display:grid;grid-template-columns:minmax(0,1fr) 24px minmax(0,1fr);align-items:center;gap:8px}
+.recipe-lanes section{display:grid;gap:4px;min-width:0;padding:9px;background:#f1f4f8;border:1px solid #e5eaf1;border-radius:7px}
+.recipe-lanes section small{font-size:8px;letter-spacing:.09em;color:#8b97a9;font-weight:700}.recipe-lanes section b{font-size:11px;line-height:1.4;color:#536178;overflow-wrap:anywhere}
+.recipe-lanes .recipe-output{background:#eff7f3;border-color:#dcece3}.recipe-arrow{font-style:normal;text-align:center;color:#8c9bc0;font-size:17px}
+.recipe-flow-card>p{margin:8px 0 0;font-size:10px;color:#8793a5}.recipe-source-card{background:#f8fafc}
+.environment-mote{fill:#fff;opacity:.48;pointer-events:none;animation-name:moteFloat;animation-timing-function:ease-in-out;animation-iteration-count:infinite;transform-box:fill-box;transform-origin:center}
+.environment-mote.mote-1{fill:#d6e9dc;opacity:.55}.environment-mote.mote-2{fill:#dce8f1;opacity:.4}.environment-mote.mote-3{fill:#e9d9c1;opacity:.38}
+@keyframes moteFloat{0%,100%{transform:translate3d(-4px,5px,0);opacity:.12}50%{transform:translate3d(8px,-16px,0);opacity:.62}}
+body.dark-mode .recipe-flow-card{background:#101010;border-color:#303030}body.dark-mode .recipe-card-head>b{color:#e4e4e4}body.dark-mode .recipe-card-head>span{color:#999}
+body.dark-mode .recipe-lanes section{background:#191919;border-color:#303030}body.dark-mode .recipe-lanes section b{color:#e0e0e0}body.dark-mode .recipe-lanes .recipe-output{background:#132019;border-color:#294233}
+body.dark-mode .recipe-flow-card>p{color:#aaa}body.dark-mode .recipe-source-card{background:#101010}
+body.dark-mode .menu:before{background:radial-gradient(circle,rgba(220,220,220,.09),transparent 70%)}body.dark-mode .menu:after{background:radial-gradient(circle,rgba(135,165,180,.09),transparent 70%)}
+@media(prefers-reduced-motion:reduce){.menu:before,.menu:after,.menu-grid button:after,.environment-mote{animation:none!important}}
+
 </style></head><body class="dark-mode">
 <header><div class="brand">Aledeho<small>Modular factory systems</small></div><div class="top"><button id="home">Main page</button><button id="quickSave">Save</button><button id="settingsTop">Settings</button></div></header>
 <section id="menu" class="menu"><h1>Welcome to Aledeho</h1><p>A factory simulation built from machines, connections, and moving resources.</p><div class="notice"><b>Prototype foundation</b><br><span class="sub">Build production networks by connecting typed ports. Material wires carry resources; power wires transfer electricity.</span></div><div class="menu-grid"><button class="primary" id="new"><b>▶ New game</b><small>Start a factory and choose a region.</small></button><button id="load"><b>▤ Load game</b><small>Continue from a local save.</small></button><button id="settings"><b>⚙ Settings</b><small>Adjust simulation and interface options.</small></button><button id="help"><b>ⓘ How to play</b><small>Learn the basic wiring controls.</small></button><button id="machineCodexBtn"><b>▦ Machine &amp; wire codex</b><small>Browse 160 machines and 12 connection types.</small></button><button id="resourceCodexBtn"><b>◈ Resource codex</b><small>Browse the solid, liquid, and gas catalogue.</small></button></div><p class="sub">Version 0.1 · Saves are stored locally in this browser.</p></section>
@@ -531,6 +557,8 @@ function renderTerrain(){
 const depositPool=deposits.slice(),tileDeposits=[];for(let k=0;k<Math.min(depositPool.length,3+Math.floor(rng()*4));k++)tileDeposits.push(depositPool.splice(Math.floor(rng()*depositPool.length),1)[0]);if(gx===0&&gy===0&&deposits.length&&!tileDeposits.some(d=>d[0]==='solid_001'))tileDeposits.unshift(deposits.find(d=>d[0]==='solid_001')||deposits[0]);for(let j=0;j<tileDeposits.length;j++){const col=j%4,row=Math.floor(j/4),x=gx===0&&gy===0&&j===0?ox+387:ox+150+col*390+(rng()-.5)*90,y=gx===0&&gy===0&&j===0?oy+485:oy+145+row*300+(rng()-.5)*70,res=tileDeposits[j][0],name=tileDeposits[j][1],formula=tileDeposits[j][2]||formulaForResource(RESOURCE_BY_ID[res],res);mapResourceSites.push({x,y,res,name,formula});parts.push('<g class="map-feature resource-site" data-resource="'+esc(res)+'" data-map-tip="Resource deposit|'+esc(formula)+' · '+esc(name)+' · Raw deposit · Place an extractor here" transform="translate('+x+' '+y+')"><circle r="34" fill="'+rock+'" opacity=".10"/><circle r="25" fill="none" stroke="'+rock+'" stroke-width="2" stroke-dasharray="4 5"/><circle r="10" fill="'+rock+'" opacity=".55"/><circle r="5" fill="'+shore+'"/><text y="40" text-anchor="middle" fill="'+rock+'" font-size="11" font-weight="800">'+esc(formula)+'</text><text y="53" text-anchor="middle" fill="'+rock+'" font-size="9" font-weight="700">'+esc(name)+'</text><text y="65" text-anchor="middle" fill="'+rock+'" opacity=".7" font-size="8">RAW DEPOSIT</text></g>')}
   parts.push('<text x="'+(ox+70)+'" y="'+(oy+65)+'" fill="'+rock+'" opacity=".65" font-size="18" font-weight="700" letter-spacing="3">'+esc(definition.name.toUpperCase())+'</text><text x="'+(ox+70)+'" y="'+(oy+88)+'" fill="'+rock+'" opacity=".5" font-size="11">PROCEDURAL SURVEY · '+tx+','+ty+'</text>');
  }
+ // Deterministic ambient dust and pollen motes, regenerated only when visible terrain tiles change.
+ for(const key of keys){const [tx,ty]=key.split(',').map(Number),ox=tx*TILE_W,oy=ty*TILE_H,gx=tx+Math.round((state.worldOriginX||0)/TILE_W),gy=ty+Math.round((state.worldOriginY||0)/TILE_H),seed=(Math.imul(gx+17,1597334677)^Math.imul(gy+31,3812015801)^Math.imul(regionIndex+5,958282233))>>>0,rng=terrainRandom(seed);for(let p=0;p<11;p++){const x=ox+40+rng()*(TILE_W-80),y=oy+35+rng()*(TILE_H-70),rad=.8+rng()*1.8,delay=-(rng()*18).toFixed(2),duration=(12+rng()*17).toFixed(2);parts.push('<circle class="environment-mote mote-'+(p%4)+'" cx="'+x+'" cy="'+y+'" r="'+rad.toFixed(2)+'" style="animation-delay:'+delay+'s;animation-duration:'+duration+'s"/>')}} 
  host.innerHTML=parts.join('');
 }
 function moduleWidth(n){const t=T[n.type];return Math.max((t.ins||[]).length,(t.outs||[]).length)>5?250:174}
@@ -561,20 +589,14 @@ function codexModal(title,subtitle,items,kind){const html='<div class="codex-mod
 function machineCodex(){const items=MACHINE_DEFS.map(m=>({html:'<article class="codex-entry"><i class="machine-shape" style="background:'+m.shapeColor+';clip-path:'+m.shape+'"></i><div><b>'+esc(m.name)+'</b><small>'+esc(m.category)+' · Complexity '+m.complexity+'/6 · '+m.power+' MW</small><p>'+esc(m.desc)+'</p><small>Inputs: '+esc(m.ins.join(', ')||'None')+' · Outputs: '+esc(m.outs.join(', ')||'None')+'</small></div></article>'}));const wires=WIRE_TYPES.map(w=>({html:'<article class="codex-entry"><i class="wire-swatch" style="background:'+w.color+'"></i><div><b>'+esc(w.name)+'</b><small>'+esc(w.medium)+'</small><p>'+esc(w.desc)+'</p></div></article>'}));codexModal('Machine &amp; wire codex',MACHINE_DEFS.length+' machines · '+WIRE_TYPES.length+' connection types',[...items,...wires],'machines and wires')}
 function recipeBook(){
  const catalog=window.ALEDEHO_RESOURCE_CATALOG||[],byId=Object.fromEntries(catalog.map(r=>[r.id,r]));
- const items=catalog.map(r=>{
-  const meta=R[r.id]||[r.name,'#8294b5',r.state||'solid','??'];
-  let detail='';
-  if(r.source&&r.source.type==='deposit'){
-   const region=REGION_DEFS.find(x=>x.id===r.source.region);
-   detail='<small>Raw resource · Mine at '+esc(region?region.name:r.source.region)+' deposits · Tier 1</small>';
-  }else if(r.recipe){
-   const machine=T[r.recipe.machine],inputs=r.recipe.inputs.map(id=>byId[id]?(byId[id].name):((R[id]||[id])[0])),outputs=r.recipe.outputs.map(id=>byId[id]?(byId[id].name):((R[id]||[id])[0]));
-   detail='<small>Manufactured · Tier '+(r.tier||1)+' · '+esc(machine?machine.name:r.recipe.machine)+(isMachineUnlocked(r.recipe.machine)?'':' · Research locked')+'</small><small>Inputs: '+esc(inputs.join(' + '))+'</small><small>Outputs: '+esc(outputs.join(' · '))+'</small>';
-  }else detail='<small>Source not assigned yet</small>';
-  return {html:'<article class="codex-entry">'+resourceGlyph(meta)+'<div><b>'+esc(r.name)+'</b><small>'+esc(r.state)+' · '+esc(r.category)+'</small>'+detail+'</div></article>'};
- });
- const raw=catalog.filter(r=>r.source&&r.source.type==='deposit').length,crafted=catalog.length-raw;
- codexModal('Resource recipes &amp; sources',catalog.length+' resources · '+raw+' mineable deposits · '+crafted+' manufactured resources · recipe search covers every entry',items,'recipes and resources');
+ const nameOf=id=>(byId[id]&&byId[id].name)||((RESOURCE_BY_ID[id]||{}).name)||((R[id]||[id])[0])||String(id).replace(/_/g,' ');
+ const groups=new Map();
+ for(const r of catalog){if(!r.recipe)continue;const rec=r.recipe,key=[rec.machine,(rec.inputs||[]).join(','),(rec.outputs||[]).join(',')].join('|');if(!groups.has(key))groups.set(key,{machine:rec.machine,inputs:rec.inputs||[],outputs:rec.outputs||[],tier:r.tier||1,locked:!isMachineUnlocked(rec.machine)});}
+ const recipes=[...groups.values()].map(rec=>{const machine=T[rec.machine],ins=rec.inputs.map(nameOf),outs=rec.outputs.map(nameOf),machineName=machine?machine.name:((MACHINE_DEFS.find(m=>m.id===rec.machine)||{}).name||rec.machine);return '<article class="recipe-flow-card"><div class="recipe-card-head"><b>'+esc(machineName)+'</b><span>TIER '+rec.tier+(rec.locked?' · RESEARCH LOCKED':'')+'</span></div><div class="recipe-lanes"><section><small>INPUTS · FEED THESE IN</small><b>'+esc(ins.join(' + ')||'No material input')+'</b></section><i class="recipe-arrow">→</i><section class="recipe-output"><small>OUTPUTS · THIS IS WHAT YOU GET</small><b>'+esc(outs.join(' · ')||'No material output')+'</b></section></div><p>Connect every listed input to this machine. It only completes a cycle when all required materials are present'+(machine&&machine.power?' and it has '+machine.power+' MW power':'')+'.</p></article>'});
+ const raw=catalog.filter(r=>r.source&&r.source.type==='deposit').map(r=>{const region=REGION_DEFS.find(x=>x.id===r.source.region),meta=R[r.id]||[r.name,'#8294b5',r.state||'solid','??'];return '<article class="codex-entry recipe-source-card">'+resourceGlyph(meta)+'<div><b>'+esc(r.name)+'</b><small>RAW RESOURCE · Mine with an extractor</small><small>Region: '+esc(region?region.name:r.source.region||'Regional deposit')+' · No processing step needed to extract</small></div></article>'});
+ const all=recipes.concat(raw);
+ codexModal('How to make resources',raw.length+' raw deposits · '+recipes.length+' unique manufacturing recipes · inputs and outputs are shown together',all.map(html=>({html})),'resources, machines and ingredients');
+ const list=$('codexList');if(list){list.classList.add('recipe-guide-list');const search=$('codexSearch');if(search)search.placeholder='Search a resource, ingredient, output or machine…';}
 }
 function commissionModal(){
  migrateProgression();
