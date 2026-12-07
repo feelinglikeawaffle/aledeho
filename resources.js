@@ -9,7 +9,8 @@ window.ALEDEHO_RESOURCE_CATALOG = [
     "tier": 1,
     "source": {
       "type": "deposit",
-      "region": "temperate"
+      "region": "temperate",
+      "extractionRate": 0.65
     },
     "region": "temperate"
   },
@@ -22,7 +23,8 @@ window.ALEDEHO_RESOURCE_CATALOG = [
     "tier": 1,
     "source": {
       "type": "deposit",
-      "region": "highlands"
+      "region": "highlands",
+      "extractionRate": 0.36
     },
     "region": "highlands"
   },
@@ -35,7 +37,8 @@ window.ALEDEHO_RESOURCE_CATALOG = [
     "tier": 1,
     "source": {
       "type": "deposit",
-      "region": "wetlands"
+      "region": "wetlands",
+      "extractionRate": 0.57
     },
     "region": "wetlands"
   },
@@ -48,7 +51,8 @@ window.ALEDEHO_RESOURCE_CATALOG = [
     "tier": 1,
     "source": {
       "type": "deposit",
-      "region": "badlands"
+      "region": "badlands",
+      "extractionRate": 0.58
     },
     "region": "badlands"
   },
@@ -61,7 +65,8 @@ window.ALEDEHO_RESOURCE_CATALOG = [
     "tier": 1,
     "source": {
       "type": "deposit",
-      "region": "crystal"
+      "region": "crystal",
+      "extractionRate": 0.88
     },
     "region": "crystal"
   },
@@ -74,7 +79,8 @@ window.ALEDEHO_RESOURCE_CATALOG = [
     "tier": 1,
     "source": {
       "type": "deposit",
-      "region": "frostline"
+      "region": "frostline",
+      "extractionRate": 0.82
     },
     "region": "frostline"
   },
@@ -87,7 +93,8 @@ window.ALEDEHO_RESOURCE_CATALOG = [
     "tier": 1,
     "source": {
       "type": "deposit",
-      "region": "verdant"
+      "region": "verdant",
+      "extractionRate": 0.83
     },
     "region": "verdant"
   },
@@ -100,7 +107,8 @@ window.ALEDEHO_RESOURCE_CATALOG = [
     "tier": 1,
     "source": {
       "type": "deposit",
-      "region": "caldera"
+      "region": "caldera",
+      "extractionRate": 0.67
     },
     "region": "caldera"
   },
@@ -113,7 +121,8 @@ window.ALEDEHO_RESOURCE_CATALOG = [
     "tier": 1,
     "source": {
       "type": "deposit",
-      "region": "sunken"
+      "region": "sunken",
+      "extractionRate": 0.76
     },
     "region": "sunken"
   },
@@ -126,7 +135,8 @@ window.ALEDEHO_RESOURCE_CATALOG = [
     "tier": 1,
     "source": {
       "type": "deposit",
-      "region": "stormglass"
+      "region": "stormglass",
+      "extractionRate": 0.68
     },
     "region": "stormglass"
   },
@@ -139,7 +149,8 @@ window.ALEDEHO_RESOURCE_CATALOG = [
     "tier": 1,
     "source": {
       "type": "deposit",
-      "region": "umbral"
+      "region": "umbral",
+      "extractionRate": 0.38
     },
     "region": "umbral"
   },
@@ -152,7 +163,8 @@ window.ALEDEHO_RESOURCE_CATALOG = [
     "tier": 1,
     "source": {
       "type": "deposit",
-      "region": "rift"
+      "region": "rift",
+      "extractionRate": 0.4
     },
     "region": "rift"
   },
@@ -165,7 +177,8 @@ window.ALEDEHO_RESOURCE_CATALOG = [
     "tier": 1,
     "source": {
       "type": "deposit",
-      "region": "temperate"
+      "region": "temperate",
+      "extractionRate": 0.85
     },
     "region": "temperate"
   },
@@ -178,7 +191,8 @@ window.ALEDEHO_RESOURCE_CATALOG = [
     "tier": 1,
     "source": {
       "type": "deposit",
-      "region": "highlands"
+      "region": "highlands",
+      "extractionRate": 0.5
     },
     "region": "highlands"
   },
@@ -191,7 +205,8 @@ window.ALEDEHO_RESOURCE_CATALOG = [
     "tier": 1,
     "source": {
       "type": "deposit",
-      "region": "wetlands"
+      "region": "wetlands",
+      "extractionRate": 0.55
     },
     "region": "wetlands"
   },
@@ -204,7 +219,8 @@ window.ALEDEHO_RESOURCE_CATALOG = [
     "tier": 1,
     "source": {
       "type": "deposit",
-      "region": "badlands"
+      "region": "badlands",
+      "extractionRate": 0.5
     },
     "region": "badlands"
   },
@@ -217,7 +233,8 @@ window.ALEDEHO_RESOURCE_CATALOG = [
     "tier": 1,
     "source": {
       "type": "deposit",
-      "region": "crystal"
+      "region": "crystal",
+      "extractionRate": 0.45
     },
     "region": "crystal"
   },
@@ -230,7 +247,8 @@ window.ALEDEHO_RESOURCE_CATALOG = [
     "tier": 1,
     "source": {
       "type": "deposit",
-      "region": "frostline"
+      "region": "frostline",
+      "extractionRate": 0.68
     },
     "region": "frostline"
   },
@@ -243,7 +261,8 @@ window.ALEDEHO_RESOURCE_CATALOG = [
     "tier": 1,
     "source": {
       "type": "deposit",
-      "region": "verdant"
+      "region": "verdant",
+      "extractionRate": 0.73
     },
     "region": "verdant"
   },
@@ -256,7 +275,8 @@ window.ALEDEHO_RESOURCE_CATALOG = [
     "tier": 1,
     "source": {
       "type": "deposit",
-      "region": "caldera"
+      "region": "caldera",
+      "extractionRate": 0.64
     },
     "region": "caldera"
   },
@@ -269,7 +289,8 @@ window.ALEDEHO_RESOURCE_CATALOG = [
     "tier": 1,
     "source": {
       "type": "deposit",
-      "region": "sunken"
+      "region": "sunken",
+      "extractionRate": 0.53
     },
     "region": "sunken"
   },
@@ -282,7 +303,8 @@ window.ALEDEHO_RESOURCE_CATALOG = [
     "tier": 1,
     "source": {
       "type": "deposit",
-      "region": "stormglass"
+      "region": "stormglass",
+      "extractionRate": 0.13
     },
     "region": "stormglass"
   },
@@ -295,7 +317,8 @@ window.ALEDEHO_RESOURCE_CATALOG = [
     "tier": 1,
     "source": {
       "type": "deposit",
-      "region": "temperate"
+      "region": "temperate",
+      "extractionRate": 0.07
     },
     "region": "temperate"
   },
@@ -308,7 +331,8 @@ window.ALEDEHO_RESOURCE_CATALOG = [
     "tier": 1,
     "source": {
       "type": "deposit",
-      "region": "rift"
+      "region": "rift",
+      "extractionRate": 0.32
     },
     "region": "rift"
   },
@@ -321,7 +345,8 @@ window.ALEDEHO_RESOURCE_CATALOG = [
     "tier": 1,
     "source": {
       "type": "deposit",
-      "region": "temperate"
+      "region": "temperate",
+      "extractionRate": 0.87
     },
     "region": "temperate"
   },
@@ -334,7 +359,8 @@ window.ALEDEHO_RESOURCE_CATALOG = [
     "tier": 1,
     "source": {
       "type": "deposit",
-      "region": "highlands"
+      "region": "highlands",
+      "extractionRate": 0.37
     },
     "region": "highlands"
   },
@@ -347,7 +373,8 @@ window.ALEDEHO_RESOURCE_CATALOG = [
     "tier": 1,
     "source": {
       "type": "deposit",
-      "region": "wetlands"
+      "region": "wetlands",
+      "extractionRate": 0.51
     },
     "region": "wetlands"
   },
@@ -360,7 +387,8 @@ window.ALEDEHO_RESOURCE_CATALOG = [
     "tier": 1,
     "source": {
       "type": "deposit",
-      "region": "badlands"
+      "region": "badlands",
+      "extractionRate": 0.46
     },
     "region": "badlands"
   },
@@ -373,7 +401,8 @@ window.ALEDEHO_RESOURCE_CATALOG = [
     "tier": 1,
     "source": {
       "type": "deposit",
-      "region": "crystal"
+      "region": "crystal",
+      "extractionRate": 0.51
     },
     "region": "crystal"
   },
@@ -386,7 +415,8 @@ window.ALEDEHO_RESOURCE_CATALOG = [
     "tier": 1,
     "source": {
       "type": "deposit",
-      "region": "frostline"
+      "region": "frostline",
+      "extractionRate": 0.51
     },
     "region": "frostline"
   },
@@ -399,7 +429,8 @@ window.ALEDEHO_RESOURCE_CATALOG = [
     "tier": 1,
     "source": {
       "type": "deposit",
-      "region": "verdant"
+      "region": "verdant",
+      "extractionRate": 0.64
     },
     "region": "verdant"
   },
@@ -412,7 +443,8 @@ window.ALEDEHO_RESOURCE_CATALOG = [
     "tier": 1,
     "source": {
       "type": "deposit",
-      "region": "caldera"
+      "region": "caldera",
+      "extractionRate": 0.43
     },
     "region": "caldera"
   },
@@ -425,7 +457,8 @@ window.ALEDEHO_RESOURCE_CATALOG = [
     "tier": 1,
     "source": {
       "type": "deposit",
-      "region": "sunken"
+      "region": "sunken",
+      "extractionRate": 0.75
     },
     "region": "sunken"
   },
@@ -438,7 +471,8 @@ window.ALEDEHO_RESOURCE_CATALOG = [
     "tier": 1,
     "source": {
       "type": "deposit",
-      "region": "stormglass"
+      "region": "stormglass",
+      "extractionRate": 0.44
     },
     "region": "stormglass"
   },
@@ -451,7 +485,8 @@ window.ALEDEHO_RESOURCE_CATALOG = [
     "tier": 1,
     "source": {
       "type": "deposit",
-      "region": "umbral"
+      "region": "umbral",
+      "extractionRate": 0.39
     },
     "region": "umbral"
   },
@@ -464,7 +499,8 @@ window.ALEDEHO_RESOURCE_CATALOG = [
     "tier": 1,
     "source": {
       "type": "deposit",
-      "region": "rift"
+      "region": "rift",
+      "extractionRate": 0.45
     },
     "region": "rift"
   },
@@ -477,7 +513,8 @@ window.ALEDEHO_RESOURCE_CATALOG = [
     "tier": 1,
     "source": {
       "type": "deposit",
-      "region": "temperate"
+      "region": "temperate",
+      "extractionRate": 0.79
     },
     "region": "temperate"
   },
@@ -490,7 +527,8 @@ window.ALEDEHO_RESOURCE_CATALOG = [
     "tier": 1,
     "source": {
       "type": "deposit",
-      "region": "highlands"
+      "region": "highlands",
+      "extractionRate": 0.53
     },
     "region": "highlands"
   },
@@ -503,7 +541,8 @@ window.ALEDEHO_RESOURCE_CATALOG = [
     "tier": 1,
     "source": {
       "type": "deposit",
-      "region": "wetlands"
+      "region": "wetlands",
+      "extractionRate": 0.66
     },
     "region": "wetlands"
   },
@@ -516,7 +555,8 @@ window.ALEDEHO_RESOURCE_CATALOG = [
     "tier": 1,
     "source": {
       "type": "deposit",
-      "region": "badlands"
+      "region": "badlands",
+      "extractionRate": 0.9
     },
     "region": "badlands"
   },
@@ -529,7 +569,8 @@ window.ALEDEHO_RESOURCE_CATALOG = [
     "tier": 1,
     "source": {
       "type": "deposit",
-      "region": "crystal"
+      "region": "crystal",
+      "extractionRate": 0.79
     },
     "region": "crystal"
   },
@@ -542,7 +583,8 @@ window.ALEDEHO_RESOURCE_CATALOG = [
     "tier": 1,
     "source": {
       "type": "deposit",
-      "region": "frostline"
+      "region": "frostline",
+      "extractionRate": 0.58
     },
     "region": "frostline"
   },
@@ -555,7 +597,8 @@ window.ALEDEHO_RESOURCE_CATALOG = [
     "tier": 1,
     "source": {
       "type": "deposit",
-      "region": "verdant"
+      "region": "verdant",
+      "extractionRate": 0.54
     },
     "region": "verdant"
   },
@@ -568,7 +611,8 @@ window.ALEDEHO_RESOURCE_CATALOG = [
     "tier": 1,
     "source": {
       "type": "deposit",
-      "region": "caldera"
+      "region": "caldera",
+      "extractionRate": 0.8
     },
     "region": "caldera"
   },
@@ -581,7 +625,8 @@ window.ALEDEHO_RESOURCE_CATALOG = [
     "tier": 1,
     "source": {
       "type": "deposit",
-      "region": "sunken"
+      "region": "sunken",
+      "extractionRate": 0.71
     },
     "region": "sunken"
   },
@@ -594,7 +639,8 @@ window.ALEDEHO_RESOURCE_CATALOG = [
     "tier": 1,
     "source": {
       "type": "deposit",
-      "region": "stormglass"
+      "region": "stormglass",
+      "extractionRate": 0.39
     },
     "region": "stormglass"
   },
@@ -607,7 +653,8 @@ window.ALEDEHO_RESOURCE_CATALOG = [
     "tier": 1,
     "source": {
       "type": "deposit",
-      "region": "umbral"
+      "region": "umbral",
+      "extractionRate": 0.57
     },
     "region": "umbral"
   },
@@ -620,7 +667,8 @@ window.ALEDEHO_RESOURCE_CATALOG = [
     "tier": 1,
     "source": {
       "type": "deposit",
-      "region": "rift"
+      "region": "rift",
+      "extractionRate": 0.68
     },
     "region": "rift"
   },
@@ -633,7 +681,8 @@ window.ALEDEHO_RESOURCE_CATALOG = [
     "tier": 1,
     "source": {
       "type": "deposit",
-      "region": "temperate"
+      "region": "temperate",
+      "extractionRate": 0.69
     },
     "region": "temperate"
   },
@@ -646,7 +695,8 @@ window.ALEDEHO_RESOURCE_CATALOG = [
     "tier": 1,
     "source": {
       "type": "deposit",
-      "region": "highlands"
+      "region": "highlands",
+      "extractionRate": 0.43
     },
     "region": "highlands"
   },
@@ -659,7 +709,8 @@ window.ALEDEHO_RESOURCE_CATALOG = [
     "tier": 1,
     "source": {
       "type": "deposit",
-      "region": "wetlands"
+      "region": "wetlands",
+      "extractionRate": 0.74
     },
     "region": "wetlands"
   },
@@ -672,7 +723,8 @@ window.ALEDEHO_RESOURCE_CATALOG = [
     "tier": 1,
     "source": {
       "type": "deposit",
-      "region": "badlands"
+      "region": "badlands",
+      "extractionRate": 0.92
     },
     "region": "badlands"
   },
@@ -685,7 +737,8 @@ window.ALEDEHO_RESOURCE_CATALOG = [
     "tier": 1,
     "source": {
       "type": "deposit",
-      "region": "crystal"
+      "region": "crystal",
+      "extractionRate": 0.61
     },
     "region": "crystal"
   },
@@ -698,7 +751,8 @@ window.ALEDEHO_RESOURCE_CATALOG = [
     "tier": 1,
     "source": {
       "type": "deposit",
-      "region": "frostline"
+      "region": "frostline",
+      "extractionRate": 0.62
     },
     "region": "frostline"
   },
@@ -711,7 +765,8 @@ window.ALEDEHO_RESOURCE_CATALOG = [
     "tier": 1,
     "source": {
       "type": "deposit",
-      "region": "verdant"
+      "region": "verdant",
+      "extractionRate": 0.41
     },
     "region": "verdant"
   },
@@ -724,7 +779,8 @@ window.ALEDEHO_RESOURCE_CATALOG = [
     "tier": 1,
     "source": {
       "type": "deposit",
-      "region": "caldera"
+      "region": "caldera",
+      "extractionRate": 0.67
     },
     "region": "caldera"
   },
@@ -737,7 +793,8 @@ window.ALEDEHO_RESOURCE_CATALOG = [
     "tier": 1,
     "source": {
       "type": "deposit",
-      "region": "sunken"
+      "region": "sunken",
+      "extractionRate": 0.43
     },
     "region": "sunken"
   },
@@ -750,7 +807,8 @@ window.ALEDEHO_RESOURCE_CATALOG = [
     "tier": 1,
     "source": {
       "type": "deposit",
-      "region": "stormglass"
+      "region": "stormglass",
+      "extractionRate": 0.39
     },
     "region": "stormglass"
   },
@@ -763,7 +821,8 @@ window.ALEDEHO_RESOURCE_CATALOG = [
     "tier": 1,
     "source": {
       "type": "deposit",
-      "region": "umbral"
+      "region": "umbral",
+      "extractionRate": 0.61
     },
     "region": "umbral"
   },
@@ -776,7 +835,8 @@ window.ALEDEHO_RESOURCE_CATALOG = [
     "tier": 1,
     "source": {
       "type": "deposit",
-      "region": "rift"
+      "region": "rift",
+      "extractionRate": 0.75
     },
     "region": "rift"
   },
@@ -789,7 +849,8 @@ window.ALEDEHO_RESOURCE_CATALOG = [
     "tier": 1,
     "source": {
       "type": "deposit",
-      "region": "temperate"
+      "region": "temperate",
+      "extractionRate": 0.65
     },
     "region": "temperate"
   },
@@ -802,7 +863,8 @@ window.ALEDEHO_RESOURCE_CATALOG = [
     "tier": 1,
     "source": {
       "type": "deposit",
-      "region": "highlands"
+      "region": "highlands",
+      "extractionRate": 0.43
     },
     "region": "highlands"
   },
@@ -815,7 +877,8 @@ window.ALEDEHO_RESOURCE_CATALOG = [
     "tier": 1,
     "source": {
       "type": "deposit",
-      "region": "wetlands"
+      "region": "wetlands",
+      "extractionRate": 0.94
     },
     "region": "wetlands"
   },
@@ -828,7 +891,8 @@ window.ALEDEHO_RESOURCE_CATALOG = [
     "tier": 1,
     "source": {
       "type": "deposit",
-      "region": "badlands"
+      "region": "badlands",
+      "extractionRate": 0.56
     },
     "region": "badlands"
   },
@@ -841,7 +905,8 @@ window.ALEDEHO_RESOURCE_CATALOG = [
     "tier": 1,
     "source": {
       "type": "deposit",
-      "region": "crystal"
+      "region": "crystal",
+      "extractionRate": 0.18
     },
     "region": "crystal"
   },
@@ -854,7 +919,8 @@ window.ALEDEHO_RESOURCE_CATALOG = [
     "tier": 1,
     "source": {
       "type": "deposit",
-      "region": "frostline"
+      "region": "frostline",
+      "extractionRate": 0.84
     },
     "region": "frostline"
   },
@@ -867,7 +933,8 @@ window.ALEDEHO_RESOURCE_CATALOG = [
     "tier": 1,
     "source": {
       "type": "deposit",
-      "region": "verdant"
+      "region": "verdant",
+      "extractionRate": 0.16
     },
     "region": "verdant"
   },
@@ -880,7 +947,8 @@ window.ALEDEHO_RESOURCE_CATALOG = [
     "tier": 1,
     "source": {
       "type": "deposit",
-      "region": "caldera"
+      "region": "caldera",
+      "extractionRate": 0.87
     },
     "region": "caldera"
   },
@@ -893,7 +961,8 @@ window.ALEDEHO_RESOURCE_CATALOG = [
     "tier": 1,
     "source": {
       "type": "deposit",
-      "region": "sunken"
+      "region": "sunken",
+      "extractionRate": 0.36
     },
     "region": "sunken"
   },
@@ -906,7 +975,8 @@ window.ALEDEHO_RESOURCE_CATALOG = [
     "tier": 1,
     "source": {
       "type": "deposit",
-      "region": "stormglass"
+      "region": "stormglass",
+      "extractionRate": 0.36
     },
     "region": "stormglass"
   },
@@ -919,7 +989,8 @@ window.ALEDEHO_RESOURCE_CATALOG = [
     "tier": 1,
     "source": {
       "type": "deposit",
-      "region": "umbral"
+      "region": "umbral",
+      "extractionRate": 0.37
     },
     "region": "umbral"
   },
@@ -932,7 +1003,8 @@ window.ALEDEHO_RESOURCE_CATALOG = [
     "tier": 1,
     "source": {
       "type": "deposit",
-      "region": "rift"
+      "region": "rift",
+      "extractionRate": 0.71
     },
     "region": "rift"
   },
@@ -945,7 +1017,8 @@ window.ALEDEHO_RESOURCE_CATALOG = [
     "tier": 1,
     "source": {
       "type": "deposit",
-      "region": "temperate"
+      "region": "temperate",
+      "extractionRate": 0.83
     },
     "region": "temperate"
   },
@@ -958,7 +1031,8 @@ window.ALEDEHO_RESOURCE_CATALOG = [
     "tier": 1,
     "source": {
       "type": "deposit",
-      "region": "highlands"
+      "region": "highlands",
+      "extractionRate": 0.47
     },
     "region": "highlands"
   },
@@ -971,7 +1045,8 @@ window.ALEDEHO_RESOURCE_CATALOG = [
     "tier": 1,
     "source": {
       "type": "deposit",
-      "region": "wetlands"
+      "region": "wetlands",
+      "extractionRate": 0.7
     },
     "region": "wetlands"
   },
@@ -984,7 +1059,8 @@ window.ALEDEHO_RESOURCE_CATALOG = [
     "tier": 1,
     "source": {
       "type": "deposit",
-      "region": "badlands"
+      "region": "badlands",
+      "extractionRate": 0.69
     },
     "region": "badlands"
   },
@@ -997,7 +1073,8 @@ window.ALEDEHO_RESOURCE_CATALOG = [
     "tier": 1,
     "source": {
       "type": "deposit",
-      "region": "crystal"
+      "region": "crystal",
+      "extractionRate": 0.52
     },
     "region": "crystal"
   },
@@ -1010,7 +1087,8 @@ window.ALEDEHO_RESOURCE_CATALOG = [
     "tier": 1,
     "source": {
       "type": "deposit",
-      "region": "frostline"
+      "region": "frostline",
+      "extractionRate": 0.51
     },
     "region": "frostline"
   },
@@ -1023,7 +1101,8 @@ window.ALEDEHO_RESOURCE_CATALOG = [
     "tier": 1,
     "source": {
       "type": "deposit",
-      "region": "verdant"
+      "region": "verdant",
+      "extractionRate": 0.41
     },
     "region": "verdant"
   },
@@ -1036,7 +1115,8 @@ window.ALEDEHO_RESOURCE_CATALOG = [
     "tier": 1,
     "source": {
       "type": "deposit",
-      "region": "caldera"
+      "region": "caldera",
+      "extractionRate": 0.64
     },
     "region": "caldera"
   },
@@ -1049,7 +1129,8 @@ window.ALEDEHO_RESOURCE_CATALOG = [
     "tier": 1,
     "source": {
       "type": "deposit",
-      "region": "sunken"
+      "region": "sunken",
+      "extractionRate": 0.55
     },
     "region": "sunken"
   },
@@ -1062,7 +1143,8 @@ window.ALEDEHO_RESOURCE_CATALOG = [
     "tier": 1,
     "source": {
       "type": "deposit",
-      "region": "stormglass"
+      "region": "stormglass",
+      "extractionRate": 0.82
     },
     "region": "stormglass"
   },
@@ -1075,7 +1157,8 @@ window.ALEDEHO_RESOURCE_CATALOG = [
     "tier": 1,
     "source": {
       "type": "deposit",
-      "region": "umbral"
+      "region": "umbral",
+      "extractionRate": 0.65
     },
     "region": "umbral"
   },
@@ -1088,7 +1171,8 @@ window.ALEDEHO_RESOURCE_CATALOG = [
     "tier": 1,
     "source": {
       "type": "deposit",
-      "region": "rift"
+      "region": "rift",
+      "extractionRate": 0.81
     },
     "region": "rift"
   },
@@ -1101,7 +1185,8 @@ window.ALEDEHO_RESOURCE_CATALOG = [
     "tier": 1,
     "source": {
       "type": "deposit",
-      "region": "temperate"
+      "region": "temperate",
+      "extractionRate": 0.45
     },
     "region": "temperate"
   },
@@ -1114,7 +1199,8 @@ window.ALEDEHO_RESOURCE_CATALOG = [
     "tier": 1,
     "source": {
       "type": "deposit",
-      "region": "highlands"
+      "region": "highlands",
+      "extractionRate": 0.8
     },
     "region": "highlands"
   },
@@ -1127,7 +1213,8 @@ window.ALEDEHO_RESOURCE_CATALOG = [
     "tier": 1,
     "source": {
       "type": "deposit",
-      "region": "wetlands"
+      "region": "wetlands",
+      "extractionRate": 0.44
     },
     "region": "wetlands"
   },
@@ -1140,7 +1227,8 @@ window.ALEDEHO_RESOURCE_CATALOG = [
     "tier": 1,
     "source": {
       "type": "deposit",
-      "region": "badlands"
+      "region": "badlands",
+      "extractionRate": 0.59
     },
     "region": "badlands"
   },
@@ -1153,7 +1241,8 @@ window.ALEDEHO_RESOURCE_CATALOG = [
     "tier": 1,
     "source": {
       "type": "deposit",
-      "region": "crystal"
+      "region": "crystal",
+      "extractionRate": 0.82
     },
     "region": "crystal"
   },
@@ -1166,7 +1255,8 @@ window.ALEDEHO_RESOURCE_CATALOG = [
     "tier": 1,
     "source": {
       "type": "deposit",
-      "region": "frostline"
+      "region": "frostline",
+      "extractionRate": 0.43
     },
     "region": "frostline"
   },
@@ -1179,7 +1269,8 @@ window.ALEDEHO_RESOURCE_CATALOG = [
     "tier": 1,
     "source": {
       "type": "deposit",
-      "region": "verdant"
+      "region": "verdant",
+      "extractionRate": 0.55
     },
     "region": "verdant"
   },
@@ -1192,7 +1283,8 @@ window.ALEDEHO_RESOURCE_CATALOG = [
     "tier": 1,
     "source": {
       "type": "deposit",
-      "region": "caldera"
+      "region": "caldera",
+      "extractionRate": 0.49
     },
     "region": "caldera"
   },
@@ -1205,7 +1297,8 @@ window.ALEDEHO_RESOURCE_CATALOG = [
     "tier": 1,
     "source": {
       "type": "deposit",
-      "region": "sunken"
+      "region": "sunken",
+      "extractionRate": 0.92
     },
     "region": "sunken"
   },
@@ -1218,7 +1311,8 @@ window.ALEDEHO_RESOURCE_CATALOG = [
     "tier": 1,
     "source": {
       "type": "deposit",
-      "region": "stormglass"
+      "region": "stormglass",
+      "extractionRate": 0.41
     },
     "region": "stormglass"
   },
@@ -1231,7 +1325,8 @@ window.ALEDEHO_RESOURCE_CATALOG = [
     "tier": 1,
     "source": {
       "type": "deposit",
-      "region": "umbral"
+      "region": "umbral",
+      "extractionRate": 0.53
     },
     "region": "umbral"
   },
@@ -1244,7 +1339,8 @@ window.ALEDEHO_RESOURCE_CATALOG = [
     "tier": 1,
     "source": {
       "type": "deposit",
-      "region": "rift"
+      "region": "rift",
+      "extractionRate": 0.61
     },
     "region": "rift"
   },
@@ -1257,7 +1353,8 @@ window.ALEDEHO_RESOURCE_CATALOG = [
     "tier": 1,
     "source": {
       "type": "deposit",
-      "region": "temperate"
+      "region": "temperate",
+      "extractionRate": 0.53
     },
     "region": "temperate"
   },
@@ -1270,7 +1367,8 @@ window.ALEDEHO_RESOURCE_CATALOG = [
     "tier": 1,
     "source": {
       "type": "deposit",
-      "region": "highlands"
+      "region": "highlands",
+      "extractionRate": 0.74
     },
     "region": "highlands"
   },
@@ -1283,7 +1381,8 @@ window.ALEDEHO_RESOURCE_CATALOG = [
     "tier": 1,
     "source": {
       "type": "deposit",
-      "region": "wetlands"
+      "region": "wetlands",
+      "extractionRate": 0.71
     },
     "region": "wetlands"
   },
@@ -1296,7 +1395,8 @@ window.ALEDEHO_RESOURCE_CATALOG = [
     "tier": 1,
     "source": {
       "type": "deposit",
-      "region": "badlands"
+      "region": "badlands",
+      "extractionRate": 0.92
     },
     "region": "badlands"
   },
@@ -1309,7 +1409,8 @@ window.ALEDEHO_RESOURCE_CATALOG = [
     "tier": 1,
     "source": {
       "type": "deposit",
-      "region": "crystal"
+      "region": "crystal",
+      "extractionRate": 0.88
     },
     "region": "crystal"
   },
@@ -1322,7 +1423,8 @@ window.ALEDEHO_RESOURCE_CATALOG = [
     "tier": 1,
     "source": {
       "type": "deposit",
-      "region": "frostline"
+      "region": "frostline",
+      "extractionRate": 0.42
     },
     "region": "frostline"
   },
@@ -1335,7 +1437,8 @@ window.ALEDEHO_RESOURCE_CATALOG = [
     "tier": 1,
     "source": {
       "type": "deposit",
-      "region": "verdant"
+      "region": "verdant",
+      "extractionRate": 0.41
     },
     "region": "verdant"
   },
@@ -1348,7 +1451,8 @@ window.ALEDEHO_RESOURCE_CATALOG = [
     "tier": 1,
     "source": {
       "type": "deposit",
-      "region": "caldera"
+      "region": "caldera",
+      "extractionRate": 0.68
     },
     "region": "caldera"
   },
@@ -1361,7 +1465,8 @@ window.ALEDEHO_RESOURCE_CATALOG = [
     "tier": 1,
     "source": {
       "type": "deposit",
-      "region": "sunken"
+      "region": "sunken",
+      "extractionRate": 0.92
     },
     "region": "sunken"
   },
@@ -1374,7 +1479,8 @@ window.ALEDEHO_RESOURCE_CATALOG = [
     "tier": 1,
     "source": {
       "type": "deposit",
-      "region": "stormglass"
+      "region": "stormglass",
+      "extractionRate": 0.5
     },
     "region": "stormglass"
   },
@@ -1387,7 +1493,8 @@ window.ALEDEHO_RESOURCE_CATALOG = [
     "tier": 1,
     "source": {
       "type": "deposit",
-      "region": "umbral"
+      "region": "umbral",
+      "extractionRate": 0.5
     },
     "region": "umbral"
   },
@@ -1400,7 +1507,8 @@ window.ALEDEHO_RESOURCE_CATALOG = [
     "tier": 1,
     "source": {
       "type": "deposit",
-      "region": "rift"
+      "region": "rift",
+      "extractionRate": 0.18
     },
     "region": "rift"
   },
@@ -1413,7 +1521,8 @@ window.ALEDEHO_RESOURCE_CATALOG = [
     "tier": 1,
     "source": {
       "type": "deposit",
-      "region": "temperate"
+      "region": "temperate",
+      "extractionRate": 0.19
     },
     "region": "temperate"
   },
@@ -1426,7 +1535,8 @@ window.ALEDEHO_RESOURCE_CATALOG = [
     "tier": 1,
     "source": {
       "type": "deposit",
-      "region": "highlands"
+      "region": "highlands",
+      "extractionRate": 0.19
     },
     "region": "highlands"
   },
@@ -1439,7 +1549,8 @@ window.ALEDEHO_RESOURCE_CATALOG = [
     "tier": 1,
     "source": {
       "type": "deposit",
-      "region": "wetlands"
+      "region": "wetlands",
+      "extractionRate": 0.18
     },
     "region": "wetlands"
   },
@@ -1452,7 +1563,8 @@ window.ALEDEHO_RESOURCE_CATALOG = [
     "tier": 1,
     "source": {
       "type": "deposit",
-      "region": "badlands"
+      "region": "badlands",
+      "extractionRate": 0.17
     },
     "region": "badlands"
   },
@@ -1465,7 +1577,8 @@ window.ALEDEHO_RESOURCE_CATALOG = [
     "tier": 1,
     "source": {
       "type": "deposit",
-      "region": "crystal"
+      "region": "crystal",
+      "extractionRate": 0.16
     },
     "region": "crystal"
   },
@@ -1478,7 +1591,8 @@ window.ALEDEHO_RESOURCE_CATALOG = [
     "tier": 1,
     "source": {
       "type": "deposit",
-      "region": "frostline"
+      "region": "frostline",
+      "extractionRate": 0.23
     },
     "region": "frostline"
   },
@@ -1491,7 +1605,8 @@ window.ALEDEHO_RESOURCE_CATALOG = [
     "tier": 1,
     "source": {
       "type": "deposit",
-      "region": "verdant"
+      "region": "verdant",
+      "extractionRate": 0.22
     },
     "region": "verdant"
   },
@@ -1634,7 +1749,8 @@ window.ALEDEHO_RESOURCE_CATALOG = [
     "tier": 1,
     "source": {
       "type": "deposit",
-      "region": "temperate"
+      "region": "temperate",
+      "extractionRate": 0.29
     },
     "region": "temperate"
   },
@@ -1647,7 +1763,8 @@ window.ALEDEHO_RESOURCE_CATALOG = [
     "tier": 1,
     "source": {
       "type": "deposit",
-      "region": "highlands"
+      "region": "highlands",
+      "extractionRate": 0.93
     },
     "region": "highlands"
   },
@@ -1682,7 +1799,8 @@ window.ALEDEHO_RESOURCE_CATALOG = [
     "tier": 1,
     "source": {
       "type": "deposit",
-      "region": "badlands"
+      "region": "badlands",
+      "extractionRate": 0.52
     },
     "region": "badlands"
   },
@@ -1695,7 +1813,8 @@ window.ALEDEHO_RESOURCE_CATALOG = [
     "tier": 1,
     "source": {
       "type": "deposit",
-      "region": "crystal"
+      "region": "crystal",
+      "extractionRate": 0.6
     },
     "region": "crystal"
   },
@@ -1708,7 +1827,8 @@ window.ALEDEHO_RESOURCE_CATALOG = [
     "tier": 1,
     "source": {
       "type": "deposit",
-      "region": "frostline"
+      "region": "frostline",
+      "extractionRate": 0.51
     },
     "region": "frostline"
   },
@@ -1721,7 +1841,8 @@ window.ALEDEHO_RESOURCE_CATALOG = [
     "tier": 1,
     "source": {
       "type": "deposit",
-      "region": "verdant"
+      "region": "verdant",
+      "extractionRate": 0.58
     },
     "region": "verdant"
   },
@@ -1888,7 +2009,8 @@ window.ALEDEHO_RESOURCE_CATALOG = [
     "tier": 1,
     "source": {
       "type": "deposit",
-      "region": "wetlands"
+      "region": "wetlands",
+      "extractionRate": 0.89
     },
     "region": "wetlands"
   },
@@ -1993,7 +2115,8 @@ window.ALEDEHO_RESOURCE_CATALOG = [
     "tier": 1,
     "source": {
       "type": "deposit",
-      "region": "caldera"
+      "region": "caldera",
+      "extractionRate": 0.91
     },
     "region": "caldera"
   },
@@ -2028,7 +2151,8 @@ window.ALEDEHO_RESOURCE_CATALOG = [
     "tier": 1,
     "source": {
       "type": "deposit",
-      "region": "stormglass"
+      "region": "stormglass",
+      "extractionRate": 0.79
     },
     "region": "stormglass"
   },
@@ -2041,7 +2165,8 @@ window.ALEDEHO_RESOURCE_CATALOG = [
     "tier": 1,
     "source": {
       "type": "deposit",
-      "region": "umbral"
+      "region": "umbral",
+      "extractionRate": 0.98
     },
     "region": "umbral"
   },
@@ -2054,7 +2179,8 @@ window.ALEDEHO_RESOURCE_CATALOG = [
     "tier": 1,
     "source": {
       "type": "deposit",
-      "region": "rift"
+      "region": "rift",
+      "extractionRate": 0.9
     },
     "region": "rift"
   },
@@ -2067,7 +2193,8 @@ window.ALEDEHO_RESOURCE_CATALOG = [
     "tier": 1,
     "source": {
       "type": "deposit",
-      "region": "temperate"
+      "region": "temperate",
+      "extractionRate": 0.84
     },
     "region": "temperate"
   },
@@ -2080,7 +2207,8 @@ window.ALEDEHO_RESOURCE_CATALOG = [
     "tier": 1,
     "source": {
       "type": "deposit",
-      "region": "highlands"
+      "region": "highlands",
+      "extractionRate": 0.78
     },
     "region": "highlands"
   },
@@ -2093,7 +2221,8 @@ window.ALEDEHO_RESOURCE_CATALOG = [
     "tier": 1,
     "source": {
       "type": "deposit",
-      "region": "wetlands"
+      "region": "wetlands",
+      "extractionRate": 0.97
     },
     "region": "wetlands"
   },
@@ -2150,7 +2279,8 @@ window.ALEDEHO_RESOURCE_CATALOG = [
     "tier": 1,
     "source": {
       "type": "deposit",
-      "region": "frostline"
+      "region": "frostline",
+      "extractionRate": 1
     },
     "region": "frostline"
   },
@@ -3307,7 +3437,8 @@ window.ALEDEHO_RESOURCE_CATALOG = [
     "tier": 1,
     "source": {
       "type": "deposit",
-      "region": "verdant"
+      "region": "verdant",
+      "extractionRate": 0.84
     },
     "region": "verdant"
   },
@@ -3320,7 +3451,8 @@ window.ALEDEHO_RESOURCE_CATALOG = [
     "tier": 1,
     "source": {
       "type": "deposit",
-      "region": "caldera"
+      "region": "caldera",
+      "extractionRate": 0.78
     },
     "region": "caldera"
   },
@@ -3333,7 +3465,8 @@ window.ALEDEHO_RESOURCE_CATALOG = [
     "tier": 1,
     "source": {
       "type": "deposit",
-      "region": "sunken"
+      "region": "sunken",
+      "extractionRate": 0.97
     },
     "region": "sunken"
   },
@@ -7600,7 +7733,8 @@ window.ALEDEHO_RESOURCE_CATALOG = [
     "tier": 1,
     "source": {
       "type": "deposit",
-      "region": "umbral"
+      "region": "umbral",
+      "extractionRate": 0.79
     },
     "region": "umbral"
   },
@@ -7613,7 +7747,8 @@ window.ALEDEHO_RESOURCE_CATALOG = [
     "tier": 1,
     "source": {
       "type": "deposit",
-      "region": "rift"
+      "region": "rift",
+      "extractionRate": 0.76
     },
     "region": "rift"
   },
@@ -7626,7 +7761,8 @@ window.ALEDEHO_RESOURCE_CATALOG = [
     "tier": 1,
     "source": {
       "type": "deposit",
-      "region": "temperate"
+      "region": "temperate",
+      "extractionRate": 0.41
     },
     "region": "temperate"
   },
@@ -7639,7 +7775,8 @@ window.ALEDEHO_RESOURCE_CATALOG = [
     "tier": 1,
     "source": {
       "type": "deposit",
-      "region": "highlands"
+      "region": "highlands",
+      "extractionRate": 0.93
     },
     "region": "highlands"
   },
@@ -7652,7 +7789,8 @@ window.ALEDEHO_RESOURCE_CATALOG = [
     "tier": 1,
     "source": {
       "type": "deposit",
-      "region": "wetlands"
+      "region": "wetlands",
+      "extractionRate": 0.71
     },
     "region": "wetlands"
   },
@@ -7665,7 +7803,8 @@ window.ALEDEHO_RESOURCE_CATALOG = [
     "tier": 1,
     "source": {
       "type": "deposit",
-      "region": "badlands"
+      "region": "badlands",
+      "extractionRate": 0.47
     },
     "region": "badlands"
   },
@@ -7678,7 +7817,8 @@ window.ALEDEHO_RESOURCE_CATALOG = [
     "tier": 1,
     "source": {
       "type": "deposit",
-      "region": "crystal"
+      "region": "crystal",
+      "extractionRate": 0.81
     },
     "region": "crystal"
   },
@@ -7691,7 +7831,8 @@ window.ALEDEHO_RESOURCE_CATALOG = [
     "tier": 1,
     "source": {
       "type": "deposit",
-      "region": "frostline"
+      "region": "frostline",
+      "extractionRate": 0.51
     },
     "region": "frostline"
   },
@@ -7704,7 +7845,8 @@ window.ALEDEHO_RESOURCE_CATALOG = [
     "tier": 1,
     "source": {
       "type": "deposit",
-      "region": "verdant"
+      "region": "verdant",
+      "extractionRate": 0.64
     },
     "region": "verdant"
   },
@@ -7717,7 +7859,8 @@ window.ALEDEHO_RESOURCE_CATALOG = [
     "tier": 1,
     "source": {
       "type": "deposit",
-      "region": "caldera"
+      "region": "caldera",
+      "extractionRate": 0.68
     },
     "region": "caldera"
   },
@@ -7730,7 +7873,8 @@ window.ALEDEHO_RESOURCE_CATALOG = [
     "tier": 1,
     "source": {
       "type": "deposit",
-      "region": "sunken"
+      "region": "sunken",
+      "extractionRate": 0.47
     },
     "region": "sunken"
   },
@@ -7743,7 +7887,8 @@ window.ALEDEHO_RESOURCE_CATALOG = [
     "tier": 1,
     "source": {
       "type": "deposit",
-      "region": "stormglass"
+      "region": "stormglass",
+      "extractionRate": 0.38
     },
     "region": "stormglass"
   },
@@ -7756,7 +7901,8 @@ window.ALEDEHO_RESOURCE_CATALOG = [
     "tier": 1,
     "source": {
       "type": "deposit",
-      "region": "umbral"
+      "region": "umbral",
+      "extractionRate": 0.41
     },
     "region": "umbral"
   },
@@ -7769,7 +7915,8 @@ window.ALEDEHO_RESOURCE_CATALOG = [
     "tier": 1,
     "source": {
       "type": "deposit",
-      "region": "rift"
+      "region": "rift",
+      "extractionRate": 0.85
     },
     "region": "rift"
   },
@@ -7782,7 +7929,8 @@ window.ALEDEHO_RESOURCE_CATALOG = [
     "tier": 1,
     "source": {
       "type": "deposit",
-      "region": "temperate"
+      "region": "temperate",
+      "extractionRate": 0.46
     },
     "region": "temperate"
   },
@@ -7795,7 +7943,8 @@ window.ALEDEHO_RESOURCE_CATALOG = [
     "tier": 1,
     "source": {
       "type": "deposit",
-      "region": "highlands"
+      "region": "highlands",
+      "extractionRate": 0.9
     },
     "region": "highlands"
   },
@@ -12402,7 +12551,8 @@ window.ALEDEHO_RESOURCE_CATALOG = [
     "tier": 1,
     "source": {
       "type": "deposit",
-      "region": "verdant"
+      "region": "verdant",
+      "extractionRate": 0.96
     },
     "region": "verdant"
   }
