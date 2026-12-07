@@ -376,7 +376,60 @@ body.dark-mode input,body.dark-mode select,body.dark-mode textarea{background:#0
 @keyframes researchPop{0%{transform:scale(1);color:inherit}35%{transform:scale(1.45);color:#43a78b;text-shadow:0 0 14px #43a78b66}100%{transform:scale(1);color:inherit}}
 @media(prefers-reduced-motion:reduce){#menu:before,#menu:after,#menu h1,#menu .menu-grid button,#loadingScreen:before,#loadingScreen:after,#loadingScreen .load-mark:after,#researchStat.research-pop{animation:none!important}}
 
-</style></head><body>
+
+/* Aledeho midnight-black visual system */
+body.dark-mode{--line:#252525;--muted:#858585;--panel:#050505;background:#050505!important;color:#ededed!important;color-scheme:dark}
+body.dark-mode:before,body.dark-mode:after{content:"";position:fixed;inset:-30%;z-index:0;pointer-events:none}
+body.dark-mode:before{background:radial-gradient(circle at 18% 24%,#ffffff16 0 1px,transparent 1.7px),radial-gradient(circle at 72% 63%,#a7a7a71b 0 1px,transparent 1.8px),radial-gradient(circle at 48% 82%,#ffffff12 0 1px,transparent 1.7px);background-size:113px 137px,173px 191px,227px 211px;animation:midnightParticles 65s linear infinite;opacity:.72}
+body.dark-mode:after{background:radial-gradient(ellipse at 15% 15%,#7777770d,transparent 38%),radial-gradient(ellipse at 85% 75%,#a0a0a00b,transparent 42%);animation:midnightGlow 22s ease-in-out infinite alternate}
+body.dark-mode header,body.dark-mode .shellhead,body.dark-mode .floating-tools,body.dark-mode .stats,body.dark-mode .side-panel{background:#090909ed!important;border-color:#252525!important;box-shadow:0 8px 28px #0009!important;color:#cfcfcf}
+body.dark-mode header{backdrop-filter:blur(18px);border-bottom:1px solid #242424}
+body.dark-mode .brand,body.dark-mode .top button,body.dark-mode .stats b,body.dark-mode .shellhead b,body.dark-mode .side-panel h3{color:#f0f0f0!important}
+body.dark-mode .brand small,body.dark-mode .sub,body.dark-mode .stats{color:#858585!important}
+body.dark-mode button{background:#101010!important;color:#d7d7d7!important;border:1px solid #292929!important;border-radius:7px;transition:background .18s ease,border-color .18s ease,transform .18s ease,box-shadow .18s ease}
+body.dark-mode button:hover{background:#191919!important;border-color:#505050!important;color:#fff!important;transform:translateY(-1px)}
+body.dark-mode button.primary{background:#e8e8e8!important;color:#090909!important;border-color:#e8e8e8!important}
+body.dark-mode .layout,body.dark-mode .layout>main,body.dark-mode .shell,body.dark-mode .workspace{background-color:#050505!important}
+body.dark-mode .workspace{background-image:radial-gradient(#242424 1px,transparent 1px)!important}
+body.dark-mode .node{background:#0d0d0d!important;border-color:#292929!important;box-shadow:0 7px 22px #0009!important}
+body.dark-mode .node:hover{border-color:#666!important}
+body.dark-mode .node.sel{outline-color:#aaa!important;box-shadow:0 0 0 1px #aaa,0 8px 25px #000!important}
+body.dark-mode .nt,body.dark-mode .ports{background:#141414!important;border-color:#303030!important;color:#e8e8e8!important}
+body.dark-mode .nb,body.dark-mode .port,body.dark-mode .side-panel .sub{color:#999!important}
+body.dark-mode .dot{border-color:#111!important}
+body.dark-mode .wire{stroke:#777!important}
+body.dark-mode .wire.power{stroke:#c2b38b!important}
+body.dark-mode .side-panel .library button,body.dark-mode .side-panel .res{background:#101010!important;border-color:#292929!important;color:#ddd!important}
+body.dark-mode .side-panel .library b,body.dark-mode .menu-grid b{color:#eee!important}
+body.dark-mode .side-panel .library small{color:#929292!important}
+body.dark-mode .side-panel .log{background:#090909!important;border-color:#282828!important;color:#aaa!important}
+body.dark-mode .modal,body.dark-mode .codex-entry{background:#0b0b0b!important;border-color:#303030!important;color:#e5e5e5!important}
+body.dark-mode .modal h2,body.dark-mode .modal label,body.dark-mode .codex-entry b{color:#eee!important}
+body.dark-mode .modal input,body.dark-mode .modal select,body.dark-mode input,body.dark-mode select,body.dark-mode textarea{background:#080808!important;border-color:#303030!important;color:#eee!important}
+body.dark-mode .menu{position:relative;isolation:isolate;overflow:hidden;background:#080808eF!important;border:1px solid #262626!important;color:#eee!important;box-shadow:0 25px 90px #000c!important;backdrop-filter:blur(16px)}
+body.dark-mode .menu:before,body.dark-mode .menu:after{content:"";position:absolute;z-index:-1;inset:-30%;pointer-events:none}
+body.dark-mode .menu:before{background:radial-gradient(circle at 17% 28%,#ffffff20 0 1px,transparent 2px),radial-gradient(circle at 73% 62%,#99999924 0 1px,transparent 2px),radial-gradient(circle at 48% 82%,#ffffff14 0 1px,transparent 2px);background-size:91px 113px,147px 163px,191px 197px;animation:midnightParticles 48s linear infinite}
+body.dark-mode .menu:after{background:radial-gradient(ellipse at 20% 20%,#ffffff0a,transparent 45%),radial-gradient(ellipse at 85% 78%,#ffffff08,transparent 40%);animation:midnightGlow 17s ease-in-out infinite alternate}
+body.dark-mode .menu h1{color:#f5f5f5!important}
+body.dark-mode .menu>p,body.dark-mode .menu-grid small{color:#929292!important}
+body.dark-mode .menu-grid button{background:#101010eF!important;border-color:#292929!important;box-shadow:0 5px 18px #0008}
+body.dark-mode .menu-grid button:hover{background:#171717!important;border-color:#555!important;box-shadow:0 10px 30px #000b}
+body.dark-mode .notice,body.dark-mode .toast{background:#101010!important;border-color:#303030!important;color:#ddd!important}
+body.dark-mode .pill{background:#151515!important;color:#c5c5c5!important;border-color:#333!important}
+body.dark-mode .floating-tools .active{background:#252525!important;border-color:#666!important;color:#fff!important}
+body.dark-mode #loadingScreen{background:#030303!important}
+body.dark-mode #loadingScreen:before{background:radial-gradient(circle at 20% 30%,#ffffff24 0 1px,transparent 2px),radial-gradient(circle at 75% 68%,#bdbdbd20 0 1px,transparent 2px),radial-gradient(circle at 45% 88%,#ffffff16 0 1px,transparent 2px),radial-gradient(ellipse at 50% 50%,#ffffff09,transparent 65%);background-size:83px 97px,139px 151px,181px 173px,100% 100%;animation:midnightParticles 32s linear infinite}
+body.dark-mode #loadingScreen:after{background:radial-gradient(ellipse at 50% 50%,#ffffff0c,transparent 68%);filter:blur(24px)}
+body.dark-mode #loadingScreen .load-card{background:#090909ed!important;border:1px solid #303030!important;box-shadow:0 25px 100px #000!important}
+body.dark-mode #loadingScreen .load-mark{background:linear-gradient(145deg,#eee,#777)!important;color:#050505!important;box-shadow:0 0 0 8px #ffffff0a,0 0 35px #ffffff22!important}
+body.dark-mode #loadingScreen .load-track{background:#252525!important}
+body.dark-mode #loadingScreen .load-track i{background:linear-gradient(90deg,#777,#f0f0f0)!important}
+body.dark-mode #loadingScreen h2{color:#f4f4f4!important}
+body.dark-mode #loadingScreen p,body.dark-mode #loadingScreen small{color:#888!important}
+@keyframes midnightParticles{from{transform:translate3d(0,0,0)}to{transform:translate3d(95px,-125px,0)}}
+@keyframes midnightGlow{from{transform:translate3d(-2%,1%,0) scale(.98);opacity:.55}to{transform:translate3d(2%,-1%,0) scale(1.05);opacity:1}}
+@media(prefers-reduced-motion:reduce){body.dark-mode:before,body.dark-mode:after,body.dark-mode .menu:before,body.dark-mode .menu:after,body.dark-mode #loadingScreen:before,body.dark-mode #loadingScreen:after{animation:none!important}}
+</style></head><body class="dark-mode">
 <header><div class="brand">Aledeho<small>Modular factory systems</small></div><div class="top"><button id="home">Main page</button><button id="quickSave">Save</button><button id="settingsTop">Settings</button></div></header>
 <section id="menu" class="menu"><h1>Welcome to Aledeho</h1><p>A factory simulation built from machines, connections, and moving resources.</p><div class="notice"><b>Prototype foundation</b><br><span class="sub">Build production networks by connecting typed ports. Material wires carry resources; power wires transfer electricity.</span></div><div class="menu-grid"><button class="primary" id="new"><b>▶ New game</b><small>Start a factory and choose a region.</small></button><button id="load"><b>▤ Load game</b><small>Continue from a local save.</small></button><button id="settings"><b>⚙ Settings</b><small>Adjust simulation and interface options.</small></button><button id="help"><b>ⓘ How to play</b><small>Learn the basic wiring controls.</small></button><button id="machineCodexBtn"><b>▦ Machine &amp; wire codex</b><small>Browse 160 machines and 12 connection types.</small></button><button id="resourceCodexBtn"><b>◈ Resource codex</b><small>Browse the solid, liquid, and gas catalogue.</small></button></div><p class="sub">Version 0.1 · Saves are stored locally in this browser.</p></section>
 <div id="game" class="layout hidden">
