@@ -297,7 +297,7 @@ window.ALEDEHO_RESOURCE_CATALOG = [
       "type": "deposit",
       "region": "temperate"
     },
-    "region": "umbral"
+    "region": "temperate"
   },
   {
     "id": "solid_024",
