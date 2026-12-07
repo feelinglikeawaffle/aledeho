@@ -1860,7 +1860,7 @@ window.ALEDEHO_RESOURCE_CATALOG = [
     "recipe": {
       "machine": "machine_163",
       "inputs": [
-        "solid_001",
+        "solid_196",
         "liquid_195"
       ],
       "outputs": [
