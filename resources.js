@@ -288,14 +288,14 @@ window.ALEDEHO_RESOURCE_CATALOG = [
   },
   {
     "id": "solid_023",
-    "name": "Bituminous coal",
+    "name": "Coal",
     "state": "solid",
     "category": "Mineral / Material",
     "implemented": true,
     "tier": 1,
     "source": {
       "type": "deposit",
-      "region": "umbral"
+      "region": "temperate"
     },
     "region": "umbral"
   },
