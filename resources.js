@@ -2,7 +2,7 @@
 window.ALEDEHO_RESOURCE_CATALOG = [
   {
     "id": "solid_001",
-    "name": "Iron ore",
+    "name": "Raw iron",
     "state": "solid",
     "category": "Mineral / Material",
     "implemented": true,
@@ -16,7 +16,7 @@ window.ALEDEHO_RESOURCE_CATALOG = [
   },
   {
     "id": "solid_002",
-    "name": "Copper ore",
+    "name": "Raw copper",
     "state": "solid",
     "category": "Mineral / Material",
     "implemented": true,
@@ -30,7 +30,7 @@ window.ALEDEHO_RESOURCE_CATALOG = [
   },
   {
     "id": "solid_003",
-    "name": "Tin ore",
+    "name": "Raw tin",
     "state": "solid",
     "category": "Mineral / Material",
     "implemented": true,
@@ -12488,7 +12488,7 @@ window.ALEDEHO_RESOURCE_CATALOG = [
     "recipe": {
       "machine": "smelter",
       "inputs": [
-        "solid_001"
+        "solid_196"
       ],
       "outputs": [
         "iron_ingot"
@@ -12509,7 +12509,7 @@ window.ALEDEHO_RESOURCE_CATALOG = [
     "recipe": {
       "machine": "smelter",
       "inputs": [
-        "solid_002"
+        "solid_197"
       ],
       "outputs": [
         "copper_ingot"
@@ -12530,7 +12530,7 @@ window.ALEDEHO_RESOURCE_CATALOG = [
     "recipe": {
       "machine": "smelter",
       "inputs": [
-        "solid_003"
+        "solid_198"
       ],
       "outputs": [
         "tin_ingot"
@@ -12555,5 +12555,68 @@ window.ALEDEHO_RESOURCE_CATALOG = [
       "extractionRate": 0.96
     },
     "region": "verdant"
+  },
+  {
+    "id": "solid_196",
+    "name": "Iron ore",
+    "state": "solid",
+    "category": "Mineral / Material",
+    "implemented": true,
+    "tier": 1,
+    "recipe": {
+      "machine": "smelter",
+      "inputs": [
+        "solid_001"
+      ],
+      "outputs": [
+        "solid_196"
+      ]
+    },
+    "source": {
+      "type": "manufactured",
+      "machine": "smelter"
+    }
+  },
+  {
+    "id": "solid_197",
+    "name": "Copper ore",
+    "state": "solid",
+    "category": "Mineral / Material",
+    "implemented": true,
+    "tier": 1,
+    "recipe": {
+      "machine": "smelter",
+      "inputs": [
+        "solid_002"
+      ],
+      "outputs": [
+        "solid_197"
+      ]
+    },
+    "source": {
+      "type": "manufactured",
+      "machine": "smelter"
+    }
+  },
+  {
+    "id": "solid_198",
+    "name": "Tin ore",
+    "state": "solid",
+    "category": "Mineral / Material",
+    "implemented": true,
+    "tier": 1,
+    "recipe": {
+      "machine": "smelter",
+      "inputs": [
+        "solid_003"
+      ],
+      "outputs": [
+        "solid_198"
+      ]
+    },
+    "source": {
+      "type": "manufactured",
+      "machine": "smelter"
+    }
   }
 ];
