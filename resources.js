@@ -1503,10 +1503,23 @@ window.ALEDEHO_RESOURCE_CATALOG = [
     "implemented": true,
     "tier": 1,
     "source": {
-      "type": "deposit",
-      "region": "caldera"
+      "type": "manufactured",
+      "machine": "machine_161"
     },
-    "region": "caldera"
+    "recipe": {
+      "machine": "machine_161",
+      "inputs": [
+        "solid_074",
+        "liquid_195"
+      ],
+      "outputs": [
+        "solid_116",
+        "solid_117",
+        "solid_118",
+        "solid_119",
+        "solid_120"
+      ]
+    }
   },
   {
     "id": "solid_117",
@@ -1516,10 +1529,23 @@ window.ALEDEHO_RESOURCE_CATALOG = [
     "implemented": true,
     "tier": 1,
     "source": {
-      "type": "deposit",
-      "region": "sunken"
+      "type": "manufactured",
+      "machine": "machine_161"
     },
-    "region": "sunken"
+    "recipe": {
+      "machine": "machine_161",
+      "inputs": [
+        "solid_074",
+        "liquid_195"
+      ],
+      "outputs": [
+        "solid_116",
+        "solid_117",
+        "solid_118",
+        "solid_119",
+        "solid_120"
+      ]
+    }
   },
   {
     "id": "solid_118",
@@ -1529,10 +1555,23 @@ window.ALEDEHO_RESOURCE_CATALOG = [
     "implemented": true,
     "tier": 1,
     "source": {
-      "type": "deposit",
-      "region": "stormglass"
+      "type": "manufactured",
+      "machine": "machine_161"
     },
-    "region": "stormglass"
+    "recipe": {
+      "machine": "machine_161",
+      "inputs": [
+        "solid_074",
+        "liquid_195"
+      ],
+      "outputs": [
+        "solid_116",
+        "solid_117",
+        "solid_118",
+        "solid_119",
+        "solid_120"
+      ]
+    }
   },
   {
     "id": "solid_119",
@@ -1542,10 +1581,23 @@ window.ALEDEHO_RESOURCE_CATALOG = [
     "implemented": true,
     "tier": 1,
     "source": {
-      "type": "deposit",
-      "region": "umbral"
+      "type": "manufactured",
+      "machine": "machine_161"
     },
-    "region": "umbral"
+    "recipe": {
+      "machine": "machine_161",
+      "inputs": [
+        "solid_074",
+        "liquid_195"
+      ],
+      "outputs": [
+        "solid_116",
+        "solid_117",
+        "solid_118",
+        "solid_119",
+        "solid_120"
+      ]
+    }
   },
   {
     "id": "solid_120",
@@ -1555,10 +1607,23 @@ window.ALEDEHO_RESOURCE_CATALOG = [
     "implemented": true,
     "tier": 1,
     "source": {
-      "type": "deposit",
-      "region": "rift"
+      "type": "manufactured",
+      "machine": "machine_161"
     },
-    "region": "rift"
+    "recipe": {
+      "machine": "machine_161",
+      "inputs": [
+        "solid_074",
+        "liquid_195"
+      ],
+      "outputs": [
+        "solid_116",
+        "solid_117",
+        "solid_118",
+        "solid_119",
+        "solid_120"
+      ]
+    }
   },
   {
     "id": "solid_121",
@@ -1594,10 +1659,19 @@ window.ALEDEHO_RESOURCE_CATALOG = [
     "implemented": true,
     "tier": 1,
     "source": {
-      "type": "deposit",
-      "region": "wetlands"
+      "type": "manufactured",
+      "machine": "machine_162"
     },
-    "region": "wetlands"
+    "recipe": {
+      "machine": "machine_162",
+      "inputs": [
+        "solid_122",
+        "solid_073"
+      ],
+      "outputs": [
+        "solid_123"
+      ]
+    }
   },
   {
     "id": "solid_124",
@@ -1659,10 +1733,19 @@ window.ALEDEHO_RESOURCE_CATALOG = [
     "implemented": true,
     "tier": 1,
     "source": {
-      "type": "deposit",
-      "region": "caldera"
+      "type": "manufactured",
+      "machine": "machine_163"
     },
-    "region": "caldera"
+    "recipe": {
+      "machine": "machine_163",
+      "inputs": [
+        "solid_001",
+        "liquid_195"
+      ],
+      "outputs": [
+        "solid_128"
+      ]
+    }
   },
   {
     "id": "solid_129",
@@ -1672,10 +1755,19 @@ window.ALEDEHO_RESOURCE_CATALOG = [
     "implemented": true,
     "tier": 1,
     "source": {
-      "type": "deposit",
-      "region": "sunken"
+      "type": "manufactured",
+      "machine": "machine_164"
     },
-    "region": "sunken"
+    "recipe": {
+      "machine": "machine_164",
+      "inputs": [
+        "solid_027",
+        "liquid_195"
+      ],
+      "outputs": [
+        "solid_129"
+      ]
+    }
   },
   {
     "id": "solid_130",
@@ -1685,10 +1777,19 @@ window.ALEDEHO_RESOURCE_CATALOG = [
     "implemented": true,
     "tier": 1,
     "source": {
-      "type": "deposit",
-      "region": "stormglass"
+      "type": "manufactured",
+      "machine": "machine_165"
     },
-    "region": "stormglass"
+    "recipe": {
+      "machine": "machine_165",
+      "inputs": [
+        "solid_009",
+        "solid_021"
+      ],
+      "outputs": [
+        "solid_130"
+      ]
+    }
   },
   {
     "id": "solid_131",
@@ -1698,10 +1799,19 @@ window.ALEDEHO_RESOURCE_CATALOG = [
     "implemented": true,
     "tier": 1,
     "source": {
-      "type": "deposit",
-      "region": "umbral"
+      "type": "manufactured",
+      "machine": "machine_166"
     },
-    "region": "umbral"
+    "recipe": {
+      "machine": "machine_166",
+      "inputs": [
+        "solid_139",
+        "solid_133"
+      ],
+      "outputs": [
+        "solid_131"
+      ]
+    }
   },
   {
     "id": "solid_132",
@@ -1711,10 +1821,19 @@ window.ALEDEHO_RESOURCE_CATALOG = [
     "implemented": true,
     "tier": 1,
     "source": {
-      "type": "deposit",
-      "region": "rift"
+      "type": "manufactured",
+      "machine": "machine_167"
     },
-    "region": "rift"
+    "recipe": {
+      "machine": "machine_167",
+      "inputs": [
+        "solid_021",
+        "solid_049"
+      ],
+      "outputs": [
+        "solid_132"
+      ]
+    }
   },
   {
     "id": "solid_133",
@@ -1724,10 +1843,19 @@ window.ALEDEHO_RESOURCE_CATALOG = [
     "implemented": true,
     "tier": 1,
     "source": {
-      "type": "deposit",
-      "region": "temperate"
+      "type": "manufactured",
+      "machine": "machine_168"
     },
-    "region": "temperate"
+    "recipe": {
+      "machine": "machine_168",
+      "inputs": [
+        "solid_023",
+        "solid_007"
+      ],
+      "outputs": [
+        "solid_133"
+      ]
+    }
   },
   {
     "id": "solid_134",
@@ -1737,10 +1865,19 @@ window.ALEDEHO_RESOURCE_CATALOG = [
     "implemented": true,
     "tier": 1,
     "source": {
-      "type": "deposit",
-      "region": "highlands"
+      "type": "manufactured",
+      "machine": "machine_169"
     },
-    "region": "highlands"
+    "recipe": {
+      "machine": "machine_169",
+      "inputs": [
+        "solid_135",
+        "gas_357"
+      ],
+      "outputs": [
+        "solid_134"
+      ]
+    }
   },
   {
     "id": "solid_135",
@@ -1763,10 +1900,20 @@ window.ALEDEHO_RESOURCE_CATALOG = [
     "implemented": true,
     "tier": 1,
     "source": {
-      "type": "deposit",
-      "region": "badlands"
+      "type": "manufactured",
+      "machine": "machine_170"
     },
-    "region": "badlands"
+    "recipe": {
+      "machine": "machine_170",
+      "inputs": [
+        "solid_135",
+        "liquid_195"
+      ],
+      "outputs": [
+        "solid_136",
+        "solid_137"
+      ]
+    }
   },
   {
     "id": "solid_137",
@@ -1776,10 +1923,20 @@ window.ALEDEHO_RESOURCE_CATALOG = [
     "implemented": true,
     "tier": 1,
     "source": {
-      "type": "deposit",
-      "region": "crystal"
+      "type": "manufactured",
+      "machine": "machine_170"
     },
-    "region": "crystal"
+    "recipe": {
+      "machine": "machine_170",
+      "inputs": [
+        "solid_135",
+        "liquid_195"
+      ],
+      "outputs": [
+        "solid_136",
+        "solid_137"
+      ]
+    }
   },
   {
     "id": "solid_138",
@@ -1789,10 +1946,20 @@ window.ALEDEHO_RESOURCE_CATALOG = [
     "implemented": true,
     "tier": 1,
     "source": {
-      "type": "deposit",
-      "region": "frostline"
+      "type": "manufactured",
+      "machine": "machine_240"
     },
-    "region": "frostline"
+    "recipe": {
+      "machine": "machine_240",
+      "inputs": [
+        "solid_135",
+        "liquid_195"
+      ],
+      "outputs": [
+        "solid_138",
+        "solid_139"
+      ]
+    }
   },
   {
     "id": "solid_139",
@@ -1802,10 +1969,20 @@ window.ALEDEHO_RESOURCE_CATALOG = [
     "implemented": true,
     "tier": 1,
     "source": {
-      "type": "deposit",
-      "region": "verdant"
+      "type": "manufactured",
+      "machine": "machine_240"
     },
-    "region": "verdant"
+    "recipe": {
+      "machine": "machine_240",
+      "inputs": [
+        "solid_135",
+        "liquid_195"
+      ],
+      "outputs": [
+        "solid_138",
+        "solid_139"
+      ]
+    }
   },
   {
     "id": "solid_140",
@@ -1828,10 +2005,19 @@ window.ALEDEHO_RESOURCE_CATALOG = [
     "implemented": true,
     "tier": 1,
     "source": {
-      "type": "deposit",
-      "region": "sunken"
+      "type": "manufactured",
+      "machine": "machine_241"
     },
-    "region": "sunken"
+    "recipe": {
+      "machine": "machine_241",
+      "inputs": [
+        "solid_142",
+        "gas_357"
+      ],
+      "outputs": [
+        "solid_141"
+      ]
+    }
   },
   {
     "id": "solid_142",
@@ -1919,10 +2105,19 @@ window.ALEDEHO_RESOURCE_CATALOG = [
     "implemented": true,
     "tier": 1,
     "source": {
-      "type": "deposit",
-      "region": "badlands"
+      "type": "manufactured",
+      "machine": "machine_248"
     },
-    "region": "badlands"
+    "recipe": {
+      "machine": "machine_248",
+      "inputs": [
+        "solid_195",
+        "liquid_195"
+      ],
+      "outputs": [
+        "solid_148"
+      ]
+    }
   },
   {
     "id": "solid_149",
@@ -1932,10 +2127,19 @@ window.ALEDEHO_RESOURCE_CATALOG = [
     "implemented": true,
     "tier": 1,
     "source": {
-      "type": "deposit",
-      "region": "crystal"
+      "type": "manufactured",
+      "machine": "machine_242"
     },
-    "region": "crystal"
+    "recipe": {
+      "machine": "machine_242",
+      "inputs": [
+        "solid_150",
+        "liquid_195"
+      ],
+      "outputs": [
+        "solid_149"
+      ]
+    }
   },
   {
     "id": "solid_150",
@@ -3141,10 +3345,18 @@ window.ALEDEHO_RESOURCE_CATALOG = [
     "implemented": true,
     "tier": 1,
     "source": {
-      "type": "deposit",
-      "region": "stormglass"
+      "type": "manufactured",
+      "machine": "machine_243"
     },
-    "region": "stormglass"
+    "recipe": {
+      "machine": "machine_243",
+      "inputs": [
+        "liquid_195"
+      ],
+      "outputs": [
+        "liquid_198"
+      ]
+    }
   },
   {
     "id": "liquid_199",
@@ -3154,10 +3366,19 @@ window.ALEDEHO_RESOURCE_CATALOG = [
     "implemented": true,
     "tier": 1,
     "source": {
-      "type": "deposit",
-      "region": "umbral"
+      "type": "manufactured",
+      "machine": "machine_244"
     },
-    "region": "umbral"
+    "recipe": {
+      "machine": "machine_244",
+      "inputs": [
+        "liquid_198",
+        "gas_360"
+      ],
+      "outputs": [
+        "liquid_199"
+      ]
+    }
   },
   {
     "id": "liquid_200",
@@ -3167,10 +3388,26 @@ window.ALEDEHO_RESOURCE_CATALOG = [
     "implemented": true,
     "tier": 1,
     "source": {
-      "type": "deposit",
-      "region": "rift"
+      "type": "manufactured",
+      "machine": "machine_245"
     },
-    "region": "rift"
+    "recipe": {
+      "machine": "machine_245",
+      "inputs": [
+        "gas_356",
+        "gas_357",
+        "gas_358",
+        "gas_359",
+        "gas_360"
+      ],
+      "outputs": [
+        "liquid_200",
+        "liquid_201",
+        "liquid_202",
+        "liquid_203",
+        "liquid_204"
+      ]
+    }
   },
   {
     "id": "liquid_201",
@@ -3180,10 +3417,26 @@ window.ALEDEHO_RESOURCE_CATALOG = [
     "implemented": true,
     "tier": 1,
     "source": {
-      "type": "deposit",
-      "region": "temperate"
+      "type": "manufactured",
+      "machine": "machine_245"
     },
-    "region": "temperate"
+    "recipe": {
+      "machine": "machine_245",
+      "inputs": [
+        "gas_356",
+        "gas_357",
+        "gas_358",
+        "gas_359",
+        "gas_360"
+      ],
+      "outputs": [
+        "liquid_200",
+        "liquid_201",
+        "liquid_202",
+        "liquid_203",
+        "liquid_204"
+      ]
+    }
   },
   {
     "id": "liquid_202",
@@ -3193,10 +3446,26 @@ window.ALEDEHO_RESOURCE_CATALOG = [
     "implemented": true,
     "tier": 1,
     "source": {
-      "type": "deposit",
-      "region": "highlands"
+      "type": "manufactured",
+      "machine": "machine_245"
     },
-    "region": "highlands"
+    "recipe": {
+      "machine": "machine_245",
+      "inputs": [
+        "gas_356",
+        "gas_357",
+        "gas_358",
+        "gas_359",
+        "gas_360"
+      ],
+      "outputs": [
+        "liquid_200",
+        "liquid_201",
+        "liquid_202",
+        "liquid_203",
+        "liquid_204"
+      ]
+    }
   },
   {
     "id": "liquid_203",
@@ -3206,10 +3475,26 @@ window.ALEDEHO_RESOURCE_CATALOG = [
     "implemented": true,
     "tier": 1,
     "source": {
-      "type": "deposit",
-      "region": "wetlands"
+      "type": "manufactured",
+      "machine": "machine_245"
     },
-    "region": "wetlands"
+    "recipe": {
+      "machine": "machine_245",
+      "inputs": [
+        "gas_356",
+        "gas_357",
+        "gas_358",
+        "gas_359",
+        "gas_360"
+      ],
+      "outputs": [
+        "liquid_200",
+        "liquid_201",
+        "liquid_202",
+        "liquid_203",
+        "liquid_204"
+      ]
+    }
   },
   {
     "id": "liquid_204",
@@ -3219,10 +3504,26 @@ window.ALEDEHO_RESOURCE_CATALOG = [
     "implemented": true,
     "tier": 1,
     "source": {
-      "type": "deposit",
-      "region": "badlands"
+      "type": "manufactured",
+      "machine": "machine_245"
     },
-    "region": "badlands"
+    "recipe": {
+      "machine": "machine_245",
+      "inputs": [
+        "gas_356",
+        "gas_357",
+        "gas_358",
+        "gas_359",
+        "gas_360"
+      ],
+      "outputs": [
+        "liquid_200",
+        "liquid_201",
+        "liquid_202",
+        "liquid_203",
+        "liquid_204"
+      ]
+    }
   },
   {
     "id": "liquid_205",
@@ -3232,10 +3533,24 @@ window.ALEDEHO_RESOURCE_CATALOG = [
     "implemented": true,
     "tier": 1,
     "source": {
-      "type": "deposit",
-      "region": "crystal"
+      "type": "manufactured",
+      "machine": "machine_246"
     },
-    "region": "crystal"
+    "recipe": {
+      "machine": "machine_246",
+      "inputs": [
+        "gas_363",
+        "gas_364",
+        "gas_365",
+        "gas_366"
+      ],
+      "outputs": [
+        "liquid_205",
+        "liquid_206",
+        "liquid_207",
+        "liquid_208"
+      ]
+    }
   },
   {
     "id": "liquid_206",
@@ -3245,10 +3560,24 @@ window.ALEDEHO_RESOURCE_CATALOG = [
     "implemented": true,
     "tier": 1,
     "source": {
-      "type": "deposit",
-      "region": "frostline"
+      "type": "manufactured",
+      "machine": "machine_246"
     },
-    "region": "frostline"
+    "recipe": {
+      "machine": "machine_246",
+      "inputs": [
+        "gas_363",
+        "gas_364",
+        "gas_365",
+        "gas_366"
+      ],
+      "outputs": [
+        "liquid_205",
+        "liquid_206",
+        "liquid_207",
+        "liquid_208"
+      ]
+    }
   },
   {
     "id": "liquid_207",
@@ -3258,10 +3587,24 @@ window.ALEDEHO_RESOURCE_CATALOG = [
     "implemented": true,
     "tier": 1,
     "source": {
-      "type": "deposit",
-      "region": "verdant"
+      "type": "manufactured",
+      "machine": "machine_246"
     },
-    "region": "verdant"
+    "recipe": {
+      "machine": "machine_246",
+      "inputs": [
+        "gas_363",
+        "gas_364",
+        "gas_365",
+        "gas_366"
+      ],
+      "outputs": [
+        "liquid_205",
+        "liquid_206",
+        "liquid_207",
+        "liquid_208"
+      ]
+    }
   },
   {
     "id": "liquid_208",
@@ -3271,10 +3614,24 @@ window.ALEDEHO_RESOURCE_CATALOG = [
     "implemented": true,
     "tier": 1,
     "source": {
-      "type": "deposit",
-      "region": "caldera"
+      "type": "manufactured",
+      "machine": "machine_246"
     },
-    "region": "caldera"
+    "recipe": {
+      "machine": "machine_246",
+      "inputs": [
+        "gas_363",
+        "gas_364",
+        "gas_365",
+        "gas_366"
+      ],
+      "outputs": [
+        "liquid_205",
+        "liquid_206",
+        "liquid_207",
+        "liquid_208"
+      ]
+    }
   },
   {
     "id": "liquid_209",
@@ -3284,10 +3641,21 @@ window.ALEDEHO_RESOURCE_CATALOG = [
     "implemented": true,
     "tier": 1,
     "source": {
-      "type": "deposit",
-      "region": "sunken"
+      "type": "manufactured",
+      "machine": "machine_247"
     },
-    "region": "sunken"
+    "recipe": {
+      "machine": "machine_247",
+      "inputs": [
+        "gas_361",
+        "gas_357",
+        "gas_360"
+      ],
+      "outputs": [
+        "liquid_209",
+        "liquid_210"
+      ]
+    }
   },
   {
     "id": "liquid_210",
@@ -3297,10 +3665,21 @@ window.ALEDEHO_RESOURCE_CATALOG = [
     "implemented": true,
     "tier": 1,
     "source": {
-      "type": "deposit",
-      "region": "stormglass"
+      "type": "manufactured",
+      "machine": "machine_247"
     },
-    "region": "stormglass"
+    "recipe": {
+      "machine": "machine_247",
+      "inputs": [
+        "gas_361",
+        "gas_357",
+        "gas_360"
+      ],
+      "outputs": [
+        "liquid_209",
+        "liquid_210"
+      ]
+    }
   },
   {
     "id": "liquid_211",
@@ -11950,36 +12329,81 @@ window.ALEDEHO_RESOURCE_CATALOG = [
       "machine": "machine_239"
     },
     "tier": 6
-  }
-,
-  {
-    "id":"iron_ingot",
-    "name":"Iron ingot",
-    "state":"solid",
-    "category":"Metal / Alloy",
-    "implemented":true,
-    "recipe":{"machine":"smelter","inputs":["solid_001"],"outputs":["iron_ingot"]},
-    "source":{"type":"manufactured","machine":"smelter"},
-    "tier":1
   },
   {
-    "id":"copper_ingot",
-    "name":"Copper ingot",
-    "state":"solid",
-    "category":"Metal / Alloy",
-    "implemented":true,
-    "recipe":{"machine":"smelter","inputs":["solid_002"],"outputs":["copper_ingot"]},
-    "source":{"type":"manufactured","machine":"smelter"},
-    "tier":1
+    "id": "iron_ingot",
+    "name": "Iron ingot",
+    "state": "solid",
+    "category": "Metal / Alloy",
+    "implemented": true,
+    "recipe": {
+      "machine": "smelter",
+      "inputs": [
+        "solid_001"
+      ],
+      "outputs": [
+        "iron_ingot"
+      ]
+    },
+    "source": {
+      "type": "manufactured",
+      "machine": "smelter"
+    },
+    "tier": 1
   },
   {
-    "id":"tin_ingot",
-    "name":"Tin ingot",
-    "state":"solid",
-    "category":"Metal / Alloy",
-    "implemented":true,
-    "recipe":{"machine":"smelter","inputs":["solid_003"],"outputs":["tin_ingot"]},
-    "source":{"type":"manufactured","machine":"smelter"},
-    "tier":1
+    "id": "copper_ingot",
+    "name": "Copper ingot",
+    "state": "solid",
+    "category": "Metal / Alloy",
+    "implemented": true,
+    "recipe": {
+      "machine": "smelter",
+      "inputs": [
+        "solid_002"
+      ],
+      "outputs": [
+        "copper_ingot"
+      ]
+    },
+    "source": {
+      "type": "manufactured",
+      "machine": "smelter"
+    },
+    "tier": 1
+  },
+  {
+    "id": "tin_ingot",
+    "name": "Tin ingot",
+    "state": "solid",
+    "category": "Metal / Alloy",
+    "implemented": true,
+    "recipe": {
+      "machine": "smelter",
+      "inputs": [
+        "solid_003"
+      ],
+      "outputs": [
+        "tin_ingot"
+      ]
+    },
+    "source": {
+      "type": "manufactured",
+      "machine": "smelter"
+    },
+    "tier": 1
+  },
+  {
+    "id": "solid_195",
+    "name": "Raw bones",
+    "state": "solid",
+    "category": "Organic Material",
+    "implemented": true,
+    "tier": 1,
+    "source": {
+      "type": "deposit",
+      "region": "verdant"
+    },
+    "region": "verdant"
   }
 ];
