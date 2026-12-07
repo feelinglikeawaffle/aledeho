@@ -11951,4 +11951,35 @@ window.ALEDEHO_RESOURCE_CATALOG = [
     },
     "tier": 6
   }
+,
+  {
+    "id":"iron_ingot",
+    "name":"Iron ingot",
+    "state":"solid",
+    "category":"Metal / Alloy",
+    "implemented":true,
+    "recipe":{"machine":"smelter","inputs":["solid_001"],"outputs":["iron_ingot"]},
+    "source":{"type":"manufactured","machine":"smelter"},
+    "tier":1
+  },
+  {
+    "id":"copper_ingot",
+    "name":"Copper ingot",
+    "state":"solid",
+    "category":"Metal / Alloy",
+    "implemented":true,
+    "recipe":{"machine":"smelter","inputs":["solid_002"],"outputs":["copper_ingot"]},
+    "source":{"type":"manufactured","machine":"smelter"},
+    "tier":1
+  },
+  {
+    "id":"tin_ingot",
+    "name":"Tin ingot",
+    "state":"solid",
+    "category":"Metal / Alloy",
+    "implemented":true,
+    "recipe":{"machine":"smelter","inputs":["solid_003"],"outputs":["tin_ingot"]},
+    "source":{"type":"manufactured","machine":"smelter"},
+    "tier":1
+  }
 ];
