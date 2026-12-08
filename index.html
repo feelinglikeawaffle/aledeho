@@ -554,6 +554,7 @@ function renderTerrain(){
  const tx0=Math.floor(ws.scrollLeft/TILE_W)-1,ty0=Math.floor(ws.scrollTop/TILE_H)-1,tx1=Math.floor((ws.scrollLeft+Math.max(ws.clientWidth,800))/TILE_W)+1,ty1=Math.floor((ws.scrollTop+Math.max(ws.clientHeight,600))/TILE_H)+1,visible=new Set(),needed=new Set();
  for(let ty=ty0;ty<=ty1;ty++)for(let tx=tx0;tx<=tx1;tx++){const k=tx+','+ty;visible.add(k);needed.add(k)}
  for(const n of state.machines||[])if(isExtractorModule(n)){const tx=Math.floor(n.x/TILE_W),ty=Math.floor(n.y/TILE_H);needed.add(tx+','+ty);if(n.x%TILE_W<140)needed.add((tx-1)+','+ty);if(n.x%TILE_W>TILE_W-140)needed.add((tx+1)+','+ty);if(n.y%TILE_H<140)needed.add(tx+','+(ty-1));if(n.y%TILE_H>TILE_H-140)needed.add(tx+','+(ty+1))}
+ const sceneKey=id+'|'+(state.worldOriginX||0)+','+(state.worldOriginY||0)+'|'+[...needed].sort().join(';');if(sceneKey===terrainCameraKey)return;
  const palettes=[['#8bb9a0','#b7d3ba','#c5b18b'],['#aab5c4','#d0d4d7','#8e9aaa'],['#80b7bd','#a6d4c9','#6d9c9b'],['#b6a08a','#d4b28b','#857c75'],['#a99cc8','#d4c8e4','#8c84ad'],['#b9d2df','#e6edf0','#8eabbc'],['#8eaa83','#c0d2a4','#6f9a78'],['#c48c78','#dfb28b','#8b625e'],['#719da9','#9cc5c7','#567a8a'],['#8b9bb6','#b5c6d5','#6d7e9d'],['#686d88','#9a91ad','#474c69'],['#7b82b5','#b3a8d6','#5e6095']],palette=palettes[regionIndex]||palettes[0],[water,shore,rock]=palette;
  const depositMap=new Map();for(const r of window.ALEDEHO_RESOURCE_CATALOG||[])if(r.source&&r.source.type==='deposit'&&r.source.region===id)depositMap.set(r.id,[r.id,r.name]);for(const r of definition.resources||[])depositMap.set(r[0],[r[0],r[1]]);
  const deposits=[...depositMap.values()],lakeNames=['North lake','West reservoir','Lower lake','Eastern pond'];
@@ -574,12 +575,12 @@ function renderTerrain(){
   terrainTileCache.set(cacheKey,{markup:parts.join(''),resources,lakes,tx,ty,gx,gy,region:id});
  }
  // Keep cache bounded while retaining the current view and every extractor's nearby survey tiles.
- while(terrainTileCache.size>320){const first=terrainTileCache.keys().next().value;if([...needed].some(k=>{const [tx,ty]=k.split(',').map(Number);return first.includes('|'+k+'|')}))break;terrainTileCache.delete(first)}
+ const protectedTiles=new Set([...needed].map(k=>{const [tx,ty]=k.split(',').map(Number),gx=tx+Math.round((state.worldOriginX||0)/TILE_W),gy=ty+Math.round((state.worldOriginY||0)/TILE_H);return id+'|'+k+'|'+gx+','+gy}));while(terrainTileCache.size>320){const stale=[...terrainTileCache.keys()].find(k=>!protectedTiles.has(k));if(!stale)break;terrainTileCache.delete(stale)}
  const visibleCacheKeys=new Map();for(const key of visible){const tx=+key.split(',')[0],ty=+key.split(',')[1],gx=tx+Math.round((state.worldOriginX||0)/TILE_W),gy=ty+Math.round((state.worldOriginY||0)/TILE_H),cacheKey=id+'|'+key+'|'+gx+','+gy;visibleCacheKeys.set(key,cacheKey)}
  for(const [key,g] of [...terrainDomTiles])if(!visibleCacheKeys.has(key)){g.remove();terrainDomTiles.delete(key)}
  for(const [key,cacheKey] of visibleCacheKeys){let g=terrainDomTiles.get(key),cached=terrainTileCache.get(cacheKey);if(!cached)continue;if(!g||g.dataset.cacheKey!==cacheKey){if(g)g.remove();g=document.createElementNS('http://www.w3.org/2000/svg','g');g.dataset.terrainTile=key;g.dataset.cacheKey=cacheKey;g.innerHTML=cached.markup;host.append(g);terrainDomTiles.set(key,g)}}
  mapResourceSites=[];mapLakeSites=[];for(const key of needed){const tx=+key.split(',')[0],ty=+key.split(',')[1],gx=tx+Math.round((state.worldOriginX||0)/TILE_W),gy=ty+Math.round((state.worldOriginY||0)/TILE_H),cached=terrainTileCache.get(id+'|'+key+'|'+gx+','+gy);if(cached){mapResourceSites.push(...cached.resources);mapLakeSites.push(...cached.lakes)}}
- terrainCameraKey=id+'|'+[...visible].sort().join(';');
+ terrainCameraKey=sceneKey;
 }
 function moduleWidth(n){const t=T[n.type];return Math.max((t.ins||[]).length,(t.outs||[]).length)>5?250:174}
 function moduleHeight(n){const t=T[n.type],ports=(t.ins||[]).length+(t.outs||[]).length+(t.power?1:0)+(t.kind==='generator'?1:0),rows=Math.ceil(ports/2);return Math.max(132,105+rows*22)}
