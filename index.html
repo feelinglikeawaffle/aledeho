@@ -646,7 +646,7 @@ function techTreeNodes(){
  for(const tier of tiers){sequence.push(...machines.filter(n=>n.tier===tier));if(regions[regionIndex])sequence.push(regions[regionIndex++])}
  while(regionIndex<regions.length)sequence.push(regions[regionIndex++]);
  let previous='research_core';
- return sequence.map((node,index)=>{const cost=Math.round(6+index*1.12+node.tier*1.5);const result={...node,cost,prereq:previous,order:index+1};previous=node.id;return result});
+ return sequence.map((node,index)=>{const cost=Math.round(8+index*1.15);const result={...node,cost,prereq:previous,order:index+1};previous=node.id;return result});
 }
 function resourceProfile(res){const info=(window.ALEDEHO_RESOURCE_CATALOG||[]).find(x=>x.id===res),state=(info&&info.state)||((res==='water')?'liquid':'solid'),cat=(info&&info.category)||'Industrial material',name=(info&&info.name)||res;let uses=state==='solid'?'Structural stock · machine frames · tooling':state==='liquid'?'Process chemistry · washing · coolant':'Process atmosphere · fuel blends · pressure systems';if(/metal|mineral|ore|alloy|crystal|stone/i.test(cat+' '+name))uses+=' · construction feedstock';if(/chemical|fluid|oil|acid|solvent|water/i.test(cat+' '+name))uses+=' · refining reagent';if(/gas|atmosphere|fuel|vapor|steam/i.test(cat+' '+name))uses+=' · energy and controlled atmospheres';return {state,uses,category:cat,value:info&&info.value||1}}
 function stockForState(stateName){return Object.entries(state.inventory||{}).filter(([id,n])=>n>0&&resourceProfile(id).state===stateName).sort((a,b)=>resourceProfile(a[0]).value-resourceProfile(b[0]).value)}
