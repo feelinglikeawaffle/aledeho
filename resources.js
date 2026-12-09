@@ -185,6 +185,10 @@ window.ALEDEHO_RESOURCE_CATALOG = [
       ],
       "outputs": [
         "gold_ingot"
+      ],
+      "displayInputs": [
+        "Melted Azurite",
+        "Native Gold"
       ]
     }
   },
@@ -234,6 +238,10 @@ window.ALEDEHO_RESOURCE_CATALOG = [
       ],
       "outputs": [
         "steel"
+      ],
+      "displayInputs": [
+        "Melted Iron Ingot",
+        "Carbonite"
       ]
     }
   },
@@ -251,6 +259,10 @@ window.ALEDEHO_RESOURCE_CATALOG = [
       ],
       "outputs": [
         "sulfuric_acid"
+      ],
+      "displayInputs": [
+        "Melted Sulfur",
+        "Carbonite"
       ]
     }
   },
@@ -268,6 +280,10 @@ window.ALEDEHO_RESOURCE_CATALOG = [
       ],
       "outputs": [
         "silicon_alloy"
+      ],
+      "displayInputs": [
+        "Melted Silicon",
+        "Gold Ingot"
       ]
     }
   },
@@ -285,6 +301,10 @@ window.ALEDEHO_RESOURCE_CATALOG = [
       ],
       "outputs": [
         "copper_alloy"
+      ],
+      "displayInputs": [
+        "Melted Copper Ingot",
+        "Virell Ingot"
       ]
     }
   },
@@ -302,6 +322,10 @@ window.ALEDEHO_RESOURCE_CATALOG = [
       ],
       "outputs": [
         "thermite"
+      ],
+      "displayInputs": [
+        "Melted Sulfuric Acid",
+        "Sulfur"
       ]
     }
   }
