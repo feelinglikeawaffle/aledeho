@@ -207,6 +207,10 @@ const machines=[
         ],
         "outputs": [
           "gold_ingot"
+        ],
+        "displayInputs": [
+          "Melted Azurite",
+          "Native Gold"
         ]
       },
       {
@@ -216,6 +220,10 @@ const machines=[
         ],
         "outputs": [
           "steel"
+        ],
+        "displayInputs": [
+          "Melted Iron Ingot",
+          "Carbonite"
         ]
       },
       {
@@ -225,6 +233,10 @@ const machines=[
         ],
         "outputs": [
           "sulfuric_acid"
+        ],
+        "displayInputs": [
+          "Melted Sulfur",
+          "Carbonite"
         ]
       },
       {
@@ -234,6 +246,10 @@ const machines=[
         ],
         "outputs": [
           "silicon_alloy"
+        ],
+        "displayInputs": [
+          "Melted Silicon",
+          "Gold Ingot"
         ]
       },
       {
@@ -243,6 +259,10 @@ const machines=[
         ],
         "outputs": [
           "copper_alloy"
+        ],
+        "displayInputs": [
+          "Melted Copper Ingot",
+          "Virell Ingot"
         ]
       },
       {
@@ -252,6 +272,10 @@ const machines=[
         ],
         "outputs": [
           "thermite"
+        ],
+        "displayInputs": [
+          "Melted Sulfuric Acid",
+          "Sulfur"
         ]
       }
     ],
@@ -541,6 +565,10 @@ const machines=[
         ],
         "outputs": [
           "gold_ingot"
+        ],
+        "displayInputs": [
+          "Melted Azurite",
+          "Native Gold"
         ]
       },
       {
@@ -550,6 +578,10 @@ const machines=[
         ],
         "outputs": [
           "steel"
+        ],
+        "displayInputs": [
+          "Melted Iron Ingot",
+          "Carbonite"
         ]
       },
       {
@@ -559,6 +591,10 @@ const machines=[
         ],
         "outputs": [
           "sulfuric_acid"
+        ],
+        "displayInputs": [
+          "Melted Sulfur",
+          "Carbonite"
         ]
       },
       {
@@ -568,6 +604,10 @@ const machines=[
         ],
         "outputs": [
           "silicon_alloy"
+        ],
+        "displayInputs": [
+          "Melted Silicon",
+          "Gold Ingot"
         ]
       },
       {
@@ -577,6 +617,10 @@ const machines=[
         ],
         "outputs": [
           "copper_alloy"
+        ],
+        "displayInputs": [
+          "Melted Copper Ingot",
+          "Virell Ingot"
         ]
       },
       {
@@ -586,6 +630,10 @@ const machines=[
         ],
         "outputs": [
           "thermite"
+        ],
+        "displayInputs": [
+          "Melted Sulfuric Acid",
+          "Sulfur"
         ]
       }
     ],
