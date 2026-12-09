@@ -1,7 +1,666 @@
-// Aledeho machine and connection catalogue. Machine entries will be added from the new progression sheet.
+// Aledeho machine and connection catalogue — 23-building baseline.
 (()=>{
-const machines=[];
-const wires=[{"id":"material","name":"Material Belt","medium":"Solid items","color":"#8ca2c3","style":"solid","desc":"Carries solid resources and components."},{"id":"power","name":"Power Conduit","medium":"Electricity","color":"#d4ad70","style":"dash","desc":"Supplies electrical power to machines."},{"id":"fluid","name":"Fluid Pipe","medium":"Liquids","color":"#62a9bf","style":"solid","desc":"Moves liquids between tanks and processors."},{"id":"gas","name":"Gas Line","medium":"Gases","color":"#9b91c7","style":"dot","desc":"Transfers gases and vapors."},{"id":"heat","name":"Thermal Conduit","medium":"Heat","color":"#d58b75","style":"dash","desc":"Moves thermal energy between machines."},{"id":"data","name":"Data Bus","medium":"Data","color":"#8299ad","style":"dot","desc":"Carries machine data and telemetry."},{"id":"signal","name":"Control Signal","medium":"Signals","color":"#8cae9b","style":"dash","desc":"Carries logic and control signals."},{"id":"pressure","name":"Pressure Tube","medium":"Pressurized media","color":"#b59b79","style":"solid","desc":"Moves high-pressure fluids and gases."},{"id":"vacuum","name":"Vacuum Line","medium":"Vacuum","color":"#9c9eae","style":"dot","desc":"Maintains vacuum connections."},{"id":"coolant","name":"Coolant Loop","medium":"Coolant","color":"#77aeb0","style":"dash","desc":"Circulates coolant through hot machinery."},{"id":"chemical","name":"Chemical Feed","medium":"Reactive fluids","color":"#9da978","style":"solid","desc":"Transfers chemical feedstocks and reagents."},{"id":"fiber","name":"Optical Fiber","medium":"Optical data","color":"#b18fb6","style":"dot","desc":"Carries high-speed optical control data."}];
+const machines=[
+  {
+    "id": "basic_extractor",
+    "name": "Basic Extractor",
+    "price": "$",
+    "tier": 1,
+    "complexity": 1,
+    "category": "Extraction",
+    "desc": "Mines natural solid deposits slowly. Requires no power.",
+    "ins": [],
+    "outs": [
+      "any"
+    ],
+    "power": 0,
+    "kind": "producer",
+    "rate": 0.32,
+    "shape": "polygon(50% 0%,95% 25%,80% 90%,20% 90%,5% 25%)",
+    "shapeColor": "#8796ad"
+  },
+  {
+    "id": "basic_generator",
+    "name": "Basic Generator",
+    "price": "$",
+    "tier": 1,
+    "complexity": 2,
+    "category": "Power",
+    "desc": "Burns coal to generate 10 Power.",
+    "ins": [
+      "coal"
+    ],
+    "outs": [],
+    "power": 0,
+    "kind": "generator",
+    "rate": 0,
+    "shape": "circle(50%)",
+    "shapeColor": "#8796ad",
+    "generation": 10,
+    "fuelInputs": {
+      "coal": 1
+    },
+    "fuelDuration": 40
+  },
+  {
+    "id": "basic_furnace",
+    "name": "Basic Furnace",
+    "price": "$",
+    "tier": 1,
+    "complexity": 3,
+    "category": "Smelting",
+    "desc": "Uses 4 Power to smelt Ferrite, Cuprite, Virellium, or Quartz into their listed processed outputs.",
+    "ins": [
+      "any"
+    ],
+    "outs": [
+      "any"
+    ],
+    "power": 4,
+    "kind": "process",
+    "rate": 0.48,
+    "shape": "polygon(50% 0%,100% 50%,50% 100%,0% 50%)",
+    "shapeColor": "#8796ad",
+    "recipes": [
+      {
+        "inputs": [
+          "ferrite"
+        ],
+        "outputs": [
+          "iron_ingot"
+        ]
+      },
+      {
+        "inputs": [
+          "cuprite"
+        ],
+        "outputs": [
+          "copper_ingot"
+        ]
+      },
+      {
+        "inputs": [
+          "virellium"
+        ],
+        "outputs": [
+          "virell_ingot"
+        ]
+      },
+      {
+        "inputs": [
+          "quartz"
+        ],
+        "outputs": [
+          "silicon"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "basic_pump",
+    "name": "Basic Pump",
+    "price": "$$",
+    "tier": 1,
+    "complexity": 4,
+    "category": "Extraction",
+    "desc": "Slowly pumps natural surface water into pipes. Uses 6 Power.",
+    "ins": [],
+    "outs": [
+      "water"
+    ],
+    "power": 6,
+    "kind": "producer",
+    "rate": 0.2,
+    "shape": "polygon(50% 0%,95% 25%,80% 90%,20% 90%,5% 25%)",
+    "shapeColor": "#8796ad"
+  },
+  {
+    "id": "basic_crusher",
+    "name": "Basic Crusher",
+    "price": "$$$",
+    "tier": 1,
+    "complexity": 5,
+    "category": "Processing",
+    "desc": "Very slowly crushes one resource into two of the same resource. Uses 20 Power.",
+    "ins": [
+      "any"
+    ],
+    "outs": [
+      "any"
+    ],
+    "power": 20,
+    "kind": "process",
+    "rate": 0.055,
+    "shape": "circle(50%)",
+    "shapeColor": "#8796ad",
+    "processMode": "duplicate"
+  },
+  {
+    "id": "splitter",
+    "name": "Splitter",
+    "price": "$",
+    "tier": 1,
+    "complexity": 6,
+    "category": "Logistics",
+    "desc": "Equally distributes one input across three outputs. Works with wires, pipes, and cables.",
+    "ins": [
+      "any"
+    ],
+    "outs": [
+      "any",
+      "any",
+      "any"
+    ],
+    "power": 0,
+    "kind": "split",
+    "rate": 1,
+    "shape": "polygon(50% 0%,100% 50%,50% 100%,0% 50%)",
+    "shapeColor": "#8796ad"
+  },
+  {
+    "id": "merger",
+    "name": "Merger",
+    "price": "$",
+    "tier": 1,
+    "complexity": 7,
+    "category": "Logistics",
+    "desc": "Equally merges up to three inputs into one output. Works with wires, pipes, and cables.",
+    "ins": [
+      "any",
+      "any",
+      "any"
+    ],
+    "outs": [
+      "any"
+    ],
+    "power": 0,
+    "kind": "merger",
+    "rate": 1,
+    "shape": "polygon(50% 0%,95% 25%,80% 90%,20% 90%,5% 25%)",
+    "shapeColor": "#8796ad"
+  },
+  {
+    "id": "basic_melter",
+    "name": "Basic Melter",
+    "price": "$$",
+    "tier": 2,
+    "complexity": 1,
+    "category": "Processing",
+    "desc": "Uses 5 Power. Combines two inputs when a listed recipe exists; otherwise inputs pass through unchanged.",
+    "ins": [
+      "any",
+      "any"
+    ],
+    "outs": [
+      "any"
+    ],
+    "power": 5,
+    "kind": "process",
+    "rate": 0.3,
+    "shape": "polygon(50% 0%,95% 25%,80% 90%,20% 90%,5% 25%)",
+    "shapeColor": "#8796ad",
+    "recipes": [
+      {
+        "inputs": [
+          "azurite",
+          "native_gold"
+        ],
+        "outputs": [
+          "gold_ingot"
+        ]
+      },
+      {
+        "inputs": [
+          "iron_ingot",
+          "carbonite"
+        ],
+        "outputs": [
+          "steel"
+        ]
+      },
+      {
+        "inputs": [
+          "sulfur",
+          "carbonite"
+        ],
+        "outputs": [
+          "sulfuric_acid"
+        ]
+      },
+      {
+        "inputs": [
+          "silicon",
+          "gold_ingot"
+        ],
+        "outputs": [
+          "silicon_alloy"
+        ]
+      },
+      {
+        "inputs": [
+          "copper_ingot",
+          "virell_ingot"
+        ],
+        "outputs": [
+          "copper_alloy"
+        ]
+      },
+      {
+        "inputs": [
+          "sulfuric_acid",
+          "sulfur"
+        ],
+        "outputs": [
+          "thermite"
+        ]
+      }
+    ],
+    "passThroughUnknown": true
+  },
+  {
+    "id": "refined_extractor",
+    "name": "Refined Extractor",
+    "price": "$$",
+    "tier": 2,
+    "complexity": 2,
+    "category": "Extraction",
+    "desc": "A little faster extractor. Uses 3 Power.",
+    "ins": [],
+    "outs": [
+      "any"
+    ],
+    "power": 3,
+    "kind": "producer",
+    "rate": 0.58,
+    "shape": "circle(50%)",
+    "shapeColor": "#8796ad"
+  },
+  {
+    "id": "double_furnace",
+    "name": "Double Furnace",
+    "price": "$$",
+    "tier": 2,
+    "complexity": 3,
+    "category": "Smelting",
+    "desc": "Two inputs and two outputs; smelts at twice the speed of the Basic Furnace. Uses 8 Power.",
+    "ins": [
+      "any",
+      "any"
+    ],
+    "outs": [
+      "any",
+      "any"
+    ],
+    "power": 8,
+    "kind": "process",
+    "rate": 0.96,
+    "shape": "polygon(50% 0%,100% 50%,50% 100%,0% 50%)",
+    "shapeColor": "#8796ad",
+    "recipes": [
+      {
+        "inputs": [
+          "ferrite"
+        ],
+        "outputs": [
+          "iron_ingot"
+        ]
+      },
+      {
+        "inputs": [
+          "cuprite"
+        ],
+        "outputs": [
+          "copper_ingot"
+        ]
+      },
+      {
+        "inputs": [
+          "virellium"
+        ],
+        "outputs": [
+          "virell_ingot"
+        ]
+      },
+      {
+        "inputs": [
+          "quartz"
+        ],
+        "outputs": [
+          "silicon"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "refined_generator",
+    "name": "Refined Generator",
+    "price": "$$",
+    "tier": 2,
+    "complexity": 4,
+    "category": "Power",
+    "desc": "Uses water and coal to generate 50 Power.",
+    "ins": [
+      "coal",
+      "water"
+    ],
+    "outs": [],
+    "power": 0,
+    "kind": "generator",
+    "rate": 0,
+    "shape": "polygon(50% 0%,95% 25%,80% 90%,20% 90%,5% 25%)",
+    "shapeColor": "#8796ad",
+    "generation": 50,
+    "fuelInputs": {
+      "coal": 1,
+      "water": 1
+    },
+    "fuelDuration": 40
+  },
+  {
+    "id": "refined_crusher",
+    "name": "Refined Crusher",
+    "price": "$$$$",
+    "tier": 2,
+    "complexity": 5,
+    "category": "Processing",
+    "desc": "A little faster than the Basic Crusher. Uses 60 Power.",
+    "ins": [
+      "any"
+    ],
+    "outs": [
+      "any"
+    ],
+    "power": 60,
+    "kind": "process",
+    "rate": 0.12,
+    "shape": "circle(50%)",
+    "shapeColor": "#8796ad",
+    "processMode": "duplicate"
+  },
+  {
+    "id": "silver_cable",
+    "name": "Silver Cable",
+    "price": "$",
+    "tier": 2,
+    "complexity": 6,
+    "category": "Connection Upgrade",
+    "desc": "Improved power cable with a capacity of 100. No power required.",
+    "ins": [],
+    "outs": [],
+    "power": 0,
+    "kind": "connection",
+    "rate": 0,
+    "shape": "polygon(50% 0%,100% 50%,50% 100%,0% 50%)",
+    "shapeColor": "#8796ad",
+    "connectionKind": "power_silver",
+    "capacity": 100
+  },
+  {
+    "id": "advanced_extractor",
+    "name": "Advanced Extractor",
+    "price": "$$$",
+    "tier": 3,
+    "complexity": 1,
+    "category": "Extraction",
+    "desc": "A faster extractor. Uses 10 Power.",
+    "ins": [],
+    "outs": [
+      "any"
+    ],
+    "power": 10,
+    "kind": "producer",
+    "rate": 0.9,
+    "shape": "polygon(50% 0%,95% 25%,80% 90%,20% 90%,5% 25%)",
+    "shapeColor": "#8796ad"
+  },
+  {
+    "id": "advanced_generator",
+    "name": "Advanced Generator",
+    "price": "$$$$",
+    "tier": 3,
+    "complexity": 2,
+    "category": "Power",
+    "desc": "Uses more coal and water to generate 150 Power.",
+    "ins": [
+      "coal",
+      "water"
+    ],
+    "outs": [],
+    "power": 0,
+    "kind": "generator",
+    "rate": 0,
+    "shape": "circle(50%)",
+    "shapeColor": "#8796ad",
+    "generation": 150,
+    "fuelInputs": {
+      "coal": 2,
+      "water": 2
+    },
+    "fuelDuration": 40
+  },
+  {
+    "id": "advanced_wire",
+    "name": "Advanced Wire",
+    "price": "$$",
+    "tier": 3,
+    "complexity": 3,
+    "category": "Connection Upgrade",
+    "desc": "Can transport a lot more solid resources at faster speeds.",
+    "ins": [],
+    "outs": [],
+    "power": 0,
+    "kind": "connection",
+    "rate": 0,
+    "shape": "polygon(50% 0%,100% 50%,50% 100%,0% 50%)",
+    "shapeColor": "#8796ad",
+    "connectionKind": "material_advanced",
+    "capacityLabel": "High"
+  },
+  {
+    "id": "advanced_pump",
+    "name": "Advanced Pump",
+    "price": "$$$",
+    "tier": 3,
+    "complexity": 4,
+    "category": "Extraction",
+    "desc": "Pumps liquids faster. Uses 30 Power.",
+    "ins": [],
+    "outs": [
+      "water"
+    ],
+    "power": 30,
+    "kind": "producer",
+    "rate": 0.62,
+    "shape": "polygon(50% 0%,95% 25%,80% 90%,20% 90%,5% 25%)",
+    "shapeColor": "#8796ad"
+  },
+  {
+    "id": "advanced_crusher",
+    "name": "Advanced Crusher",
+    "price": "$$$$$",
+    "tier": 3,
+    "complexity": 5,
+    "category": "Processing",
+    "desc": "Crushes a little faster than the Refined Crusher. Uses 200 Power.",
+    "ins": [
+      "any"
+    ],
+    "outs": [
+      "any"
+    ],
+    "power": 200,
+    "kind": "process",
+    "rate": 0.2,
+    "shape": "circle(50%)",
+    "shapeColor": "#8796ad",
+    "processMode": "duplicate"
+  },
+  {
+    "id": "advanced_pipe",
+    "name": "Advanced Pipe",
+    "price": "$$",
+    "tier": 3,
+    "complexity": 6,
+    "category": "Connection Upgrade",
+    "desc": "Moves liquids and gases faster with more capacity.",
+    "ins": [],
+    "outs": [],
+    "power": 0,
+    "kind": "connection",
+    "rate": 0,
+    "shape": "polygon(50% 0%,100% 50%,50% 100%,0% 50%)",
+    "shapeColor": "#8796ad",
+    "connectionKind": "pipe_advanced",
+    "capacityLabel": "High"
+  },
+  {
+    "id": "advanced_melter",
+    "name": "Advanced Melter",
+    "price": "$$$",
+    "tier": 3,
+    "complexity": 7,
+    "category": "Processing",
+    "desc": "A much faster Basic Melter. Uses 15 Power.",
+    "ins": [
+      "any",
+      "any"
+    ],
+    "outs": [
+      "any"
+    ],
+    "power": 15,
+    "kind": "process",
+    "rate": 0.9,
+    "shape": "polygon(50% 0%,95% 25%,80% 90%,20% 90%,5% 25%)",
+    "shapeColor": "#8796ad",
+    "recipes": [
+      {
+        "inputs": [
+          "azurite",
+          "native_gold"
+        ],
+        "outputs": [
+          "gold_ingot"
+        ]
+      },
+      {
+        "inputs": [
+          "iron_ingot",
+          "carbonite"
+        ],
+        "outputs": [
+          "steel"
+        ]
+      },
+      {
+        "inputs": [
+          "sulfur",
+          "carbonite"
+        ],
+        "outputs": [
+          "sulfuric_acid"
+        ]
+      },
+      {
+        "inputs": [
+          "silicon",
+          "gold_ingot"
+        ],
+        "outputs": [
+          "silicon_alloy"
+        ]
+      },
+      {
+        "inputs": [
+          "copper_ingot",
+          "virell_ingot"
+        ],
+        "outputs": [
+          "copper_alloy"
+        ]
+      },
+      {
+        "inputs": [
+          "sulfuric_acid",
+          "sulfur"
+        ],
+        "outputs": [
+          "thermite"
+        ]
+      }
+    ],
+    "passThroughUnknown": true
+  }
+];
+const wires=[
+  {
+    "id": "material",
+    "name": "Basic Wire",
+    "medium": "Solid resources",
+    "color": "#879bb7",
+    "style": "solid",
+    "desc": "Free. Transports solid resources at normal speeds with a low per-second cap.",
+    "price": "Free",
+    "state": "solid",
+    "capacityLabel": "Low"
+  },
+  {
+    "id": "pipe",
+    "name": "Basic Pipe",
+    "medium": "Liquids and gases",
+    "color": "#62a9bf",
+    "style": "solid",
+    "desc": "Free. Transports liquids and gases at normal speeds with low capacity and per-second cap.",
+    "price": "Free",
+    "state": "fluid",
+    "capacityLabel": "Low"
+  },
+  {
+    "id": "power",
+    "name": "Basic Cable",
+    "medium": "Electricity",
+    "color": "#d4ad70",
+    "style": "dash",
+    "desc": "Free. Transports power with a capacity of 20.",
+    "price": "Free",
+    "capacity": 20
+  },
+  {
+    "id": "power_silver",
+    "name": "Silver Cable",
+    "medium": "Electricity",
+    "color": "#b8c1cc",
+    "style": "dash",
+    "desc": "Costs $. Improved basic cable with a capacity of 100.",
+    "price": "$",
+    "capacity": 100,
+    "unlockMachine": "silver_cable"
+  },
+  {
+    "id": "material_advanced",
+    "name": "Advanced Wire",
+    "medium": "Solid resources",
+    "color": "#8cae9b",
+    "style": "solid",
+    "desc": "Costs $$. Moves more solid resources at faster speeds.",
+    "price": "$$",
+    "state": "solid",
+    "capacityLabel": "High",
+    "unlockMachine": "advanced_wire"
+  },
+  {
+    "id": "pipe_advanced",
+    "name": "Advanced Pipe",
+    "medium": "Liquids and gases",
+    "color": "#7b9fc0",
+    "style": "solid",
+    "desc": "Costs $$. Moves liquids and gases faster with more capacity.",
+    "price": "$$",
+    "state": "fluid",
+    "capacityLabel": "High",
+    "unlockMachine": "advanced_pipe"
+  }
+];
 window.ALEDEHO_MACHINE_CATALOG=machines;
 window.ALEDEHO_WIRE_TYPES=wires;
 })();
