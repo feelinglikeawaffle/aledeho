@@ -650,7 +650,8 @@ const wires=[
     "desc": "Free. Transports solid resources at normal speeds with a low per-second cap.",
     "price": "Free",
     "state": "solid",
-    "capacityLabel": "Low"
+    "capacityLabel": "Low",
+    "speedMultiplier": 1
   },
   {
     "id": "pipe",
@@ -661,7 +662,8 @@ const wires=[
     "desc": "Free. Transports liquids and gases at normal speeds with low capacity and per-second cap.",
     "price": "Free",
     "state": "fluid",
-    "capacityLabel": "Low"
+    "capacityLabel": "Low",
+    "speedMultiplier": 1
   },
   {
     "id": "power",
@@ -671,7 +673,8 @@ const wires=[
     "style": "dash",
     "desc": "Free. Transports power with a capacity of 20.",
     "price": "Free",
-    "capacity": 20
+    "capacity": 20,
+    "speedMultiplier": 1
   },
   {
     "id": "power_silver",
@@ -682,7 +685,8 @@ const wires=[
     "desc": "Costs $. Improved basic cable with a capacity of 100.",
     "price": "$",
     "capacity": 100,
-    "unlockMachine": "silver_cable"
+    "unlockMachine": "silver_cable",
+    "speedMultiplier": 1
   },
   {
     "id": "material_advanced",
@@ -694,7 +698,8 @@ const wires=[
     "price": "$$",
     "state": "solid",
     "capacityLabel": "High",
-    "unlockMachine": "advanced_wire"
+    "unlockMachine": "advanced_wire",
+    "speedMultiplier": 1.5
   },
   {
     "id": "pipe_advanced",
@@ -706,7 +711,8 @@ const wires=[
     "price": "$$",
     "state": "fluid",
     "capacityLabel": "High",
-    "unlockMachine": "advanced_pipe"
+    "unlockMachine": "advanced_pipe",
+    "speedMultiplier": 1.5
   }
 ];
 window.ALEDEHO_MACHINE_CATALOG=machines;
