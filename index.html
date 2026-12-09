@@ -478,6 +478,71 @@ body.dark-mode .menu:before{background:radial-gradient(circle,rgba(220,220,220,.
 .workspace.is-panning .node,.workspace.is-panning .wire,.workspace.is-panning .wire.power,.workspace.is-panning .resource-token{transition:none!important;filter:none!important;animation:none!important;box-shadow:none!important}
 .workspace.is-panning .node{will-change:left,top}
 @media(prefers-reduced-motion:reduce){#terrain .environment-mote{animation:none!important}}
+
+/* Floating interface polish and connected research-tree layout */
+.research-modal{display:flex;flex-direction:column;gap:12px;min-height:0}
+.research-heading{display:flex;align-items:flex-start;justify-content:space-between;gap:16px}
+.research-heading h2{margin:0 0 5px}
+.research-heading .sub{max-width:620px;margin:0}
+.research-balance{flex:0 0 auto;min-width:150px;margin:0;padding:10px 14px;border-radius:14px;background:rgba(255,255,255,.035);border:1px solid rgba(255,255,255,.1);backdrop-filter:blur(14px);display:flex;flex-direction:column;gap:2px}
+.research-balance>span{font-size:9px;letter-spacing:.12em;opacity:.65}
+.research-balance>b{font-size:25px;line-height:1.15;margin:0}
+.research-balance>small{font-size:9px;opacity:.65}
+.tech-scroll{max-height:69vh;overflow:auto;padding:8px 8px 18px;scrollbar-width:thin;overscroll-behavior:contain}
+.tech-branch{margin:8px 0 18px;padding:14px;border:1px solid rgba(255,255,255,.1);border-radius:18px;background:rgba(255,255,255,.018);overflow:visible}
+.tech-branch>header{display:flex;align-items:center;justify-content:space-between;gap:10px;margin:0 0 15px;padding:0 2px 10px;border-bottom:1px solid rgba(255,255,255,.09)}
+.tech-branch>header b{font-size:13px;color:#e7e7e7}
+.tech-branch>header small{font-size:10px;color:#999}
+.skill-tree-canvas{display:flex;justify-content:center;min-width:max-content;padding:5px 12px 14px}
+.skill-node-wrap{display:flex;flex-direction:column;align-items:center;position:relative;min-width:180px;max-width:220px}
+.skill-node-wrap>.tech-node{width:100%;min-height:158px;position:relative;z-index:1;border-radius:14px;padding:12px;background:rgba(18,18,18,.96);border:1px solid #3a3a3a;box-shadow:0 10px 26px rgba(0,0,0,.22);transition:transform .18s ease,border-color .18s ease,box-shadow .18s ease}
+.skill-node-wrap>.tech-node:hover{transform:translateY(-3px);border-color:#777;box-shadow:0 14px 30px rgba(0,0,0,.34)}
+.skill-node-wrap>.tech-node b{font-size:12px;color:#eee}
+.skill-node-wrap>.tech-node p{font-size:10px;line-height:1.45;color:#aaa}
+.skill-node-wrap>.tech-node small{font-size:9px;color:#999}
+.skill-node-wrap>.tech-node .tech-node-type{font-size:8px;letter-spacing:.13em;color:#8e8e8e}
+.skill-node-wrap>.tech-node.done{background:rgba(17,39,27,.96);border-color:#36764c}
+.skill-node-wrap>.tech-node.done .tech-node-type{color:#65c77d}
+.skill-node-wrap>.tech-node.ready{border-color:#aaa}
+.skill-node-wrap>.tech-node.locked{opacity:.72;background:rgba(12,12,12,.94)}
+.skill-node-wrap>.tech-node button{margin-top:5px;border-radius:9px;padding:8px 9px;background:#eee!important;color:#111!important;border:0!important;font-size:10px;font-weight:700}
+.skill-node-wrap>.tech-node button:disabled{background:#252525!important;color:#777!important;opacity:1}
+.skill-root-card{min-height:168px!important;border-color:#777!important}
+.skill-children{display:flex;justify-content:center;align-items:flex-start;gap:20px;position:relative;padding:32px 12px 0;margin-top:0}
+.skill-children:before{content:"";position:absolute;top:0;left:50%;height:16px;border-left:1px solid #666}
+.skill-children>.skill-node-wrap:before{content:"";position:absolute;top:-32px;left:50%;height:16px;border-left:1px solid #666}
+.skill-children>.skill-node-wrap:not(:only-child):after{content:"";position:absolute;top:-16px;left:50%;width:calc(100% + 20px);height:1px;background:#555;transform:translateX(-50%);z-index:0}
+.skill-children>.skill-node-wrap:first-child:after{left:50%;width:calc(50% + 10px)}
+.skill-children>.skill-node-wrap:last-child:after{left:0;width:calc(50% + 10px);transform:none}
+.skill-children>.skill-node-wrap:only-child:after{display:none}
+body.dark-mode .research-balance{background:rgba(255,255,255,.035);border-color:#303030;color:#ddd}
+body.dark-mode .research-balance>b{color:#fff}
+body.dark-mode .tech-branch{background:rgba(255,255,255,.018);border-color:#292929}
+body.dark-mode .tech-branch>header{background:transparent;border-color:#292929}
+body.dark-mode .tech-branch>header b{color:#eee}
+body.dark-mode .tech-branch>header small{color:#888}
+body.dark-mode .skill-tree-root:after,body.dark-mode .tech-track:before,body.dark-mode .tech-track .tech-node:before{border-color:#555}
+body.dark-mode .modalbg{background:rgba(0,0,0,.58);backdrop-filter:blur(7px)}
+body.dark-mode .modal{background:rgba(9,9,9,.91)!important;border:1px solid rgba(255,255,255,.12)!important;box-shadow:0 22px 70px rgba(0,0,0,.62)!important;backdrop-filter:blur(22px)}
+body.dark-mode .side-panel,body.dark-mode .floating-tools,body.dark-mode .stats,body.dark-mode .shellhead{backdrop-filter:blur(18px);box-shadow:0 12px 34px rgba(0,0,0,.38)!important}
+body.dark-mode .side-panel{background:rgba(8,8,8,.82)!important;border:1px solid rgba(255,255,255,.09)!important;border-radius:16px}
+body.dark-mode .floating-tools{background:rgba(8,8,8,.78)!important;border:1px solid rgba(255,255,255,.1)!important;border-radius:16px}
+body.dark-mode .stats{background:rgba(8,8,8,.7)!important;border:1px solid rgba(255,255,255,.08)!important;border-radius:14px}
+body.dark-mode .shellhead{background:rgba(8,8,8,.78)!important;border-bottom:1px solid rgba(255,255,255,.08)!important}
+body.dark-mode button,body.dark-mode .side-panel .library button{transition:transform .16s ease,background .16s ease,border-color .16s ease}
+body.dark-mode button:hover:not(:disabled){transform:translateY(-1px);border-color:#666!important}
+@media(max-width:700px){
+ .research-heading{flex-direction:column}
+ .research-balance{width:100%;min-width:0}
+ .tech-scroll{max-height:68vh;padding-left:2px;padding-right:2px}
+ .tech-branch{padding:10px}
+ .skill-tree-canvas{justify-content:flex-start;min-width:0;overflow-x:auto}
+ .skill-node-wrap{min-width:164px;max-width:184px}
+ .skill-children{gap:12px;padding-left:7px;padding-right:7px}
+ .skill-children>.skill-node-wrap:after{width:calc(100% + 12px)}
+}
+@media(prefers-reduced-motion:reduce){.skill-node-wrap>.tech-node,body.dark-mode button{transition:none!important}}
+
 </style></head><body class="dark-mode">
 <header><div class="brand">Aledeho<small>Modular factory systems</small></div><div class="top"><button id="home">Main page</button><button id="quickSave">Save</button><button id="settingsTop">Settings</button></div></header>
 <section id="menu" class="menu"><h1>Welcome to Aledeho</h1><p>A factory simulation built from machines, connections, and moving resources.</p><div class="notice"><b>Prototype foundation</b><br><span class="sub">Build production networks by connecting typed ports. Material wires carry resources; power wires transfer electricity.</span></div><div class="menu-grid"><button class="primary" id="new"><b>▶ New game</b><small>Start a factory and choose a region.</small></button><button id="load"><b>▤ Load game</b><small>Continue from a local save.</small></button><button id="settings"><b>⚙ Settings</b><small>Adjust simulation and interface options.</small></button><button id="help"><b>ⓘ How to play</b><small>Learn the basic wiring controls.</small></button><button id="machineCodexBtn"><b>▦ Machine &amp; wire codex</b><small>Browse 160 machines and 12 connection types.</small></button><button id="resourceCodexBtn"><b>◈ Resource codex</b><small>Browse the solid, liquid, and gas catalogue.</small></button></div><p class="sub">Version 0.1 · Saves are stored locally in this browser.</p></section>
@@ -540,8 +605,26 @@ function researchChanceForResource(res){const info=RESOURCE_BY_ID[res],tier=Math
 function deliverResource(res,depot){state.inventory[res]=(state.inventory[res]||0)+1;const chip=$('inventory').querySelector('[data-resource="'+res+'"]');if(chip){const count=chip.querySelector('strong');if(count)count.textContent=state.inventory[res]}else drawInventory();refreshBuildUI();state.totalDelivered=(state.totalDelivered||0)+1;state.resourceDelivered=state.resourceDelivered||{};state.quotaClaims=state.quotaClaims||{};state.resourceDelivered[res]=(state.resourceDelivered[res]||0)+1;const chance=researchChanceForResource(res),researchWon=Math.random()<chance;if(researchWon)state.research=(state.research||0)+1;const thresholds=[10,50,200,1000];for(let i=0;i<thresholds.length;i++){const key=res+':'+i;if(state.resourceDelivered[res]>=thresholds[i]&&!state.quotaClaims[key]){state.quotaClaims[key]=true;const reward=Math.max(2,Math.round((RESOURCE_BY_ID[res]?.tier||1)*(i+1)));state.research+=reward;state.commissionCredits=(state.commissionCredits||0)+1;say('Resource quota completed: '+(R[res]||[res])[0]+' · '+thresholds[i]+' delivered · +'+reward+' research · +1 commission credit.')}}depot.delivered=(depot.delivered||0)+1;if(researchWon){const stat=$('researchStat');if(stat){stat.classList.remove('research-pop');void stat.offsetWidth;stat.classList.add('research-pop')}toast('Research discovered · +1 point ('+Math.round(chance*100)+'% chance)')}else if(depot.delivered===1||depot.delivered%10===0){toast('Delivery received · '+(R[res]||[res])[0]);say('Delivered '+(R[res]||[res])[0]+'. No research this time.')}$('deliveredStat').textContent=state.totalDelivered;$('researchStat').textContent=Math.floor(state.research);refreshBuildUI()}
 function techReady(node){return state.unlockedTech.includes(node.id)||state.unlockedTech.includes(node.prereq)}
 function buyTech(id){const node=techTreeNodes().find(n=>n.id===id);if(!node)return;if(state.unlockedTech.includes(id)){toast('Already researched.');return}if(!state.unlockedTech.includes(node.prereq)){toast('Research the preceding node first.');return}if(state.research<node.cost){toast('Not enough research points.');return}state.research-=node.cost;state.unlockedTech.push(id);if(node.type==='region'){if(!state.unlockedRegions.includes(node.region))state.unlockedRegions.push(node.region);say('Region survey complete: '+node.name.replace(' survey','')+'.')}else if(node.type==='machine'){say('Machine researched: '+node.name+'.')}else say('Technology branch opened: '+node.group+'.');render();researchModal()}
-function researchModal(){migrateProgression();const nodes=techTreeNodes(),groups=[...new Set(nodes.map(n=>n.group))],card=(n,root)=>{if(!n)return '';const done=state.unlockedTech.includes(n.id),ready=state.unlockedTech.includes(n.prereq),can=ready&&state.research>=n.cost;return '<article class="tech-node '+(done?'done':ready?'ready':'locked')+(root?' skill-root-card':'')+'"><div class="tech-node-type">'+(n.type==='region'?'REGION':n.type==='branch'?'BRANCH':'MACHINE')+'</div><b>'+esc(n.name)+'</b><p>'+esc(n.desc||'Unlock this technology.')+'</p><small>'+(done?'Researched':ready?'Requires '+n.cost+' research':'Follows its parent node')+'</small><button data-tech="'+esc(n.id)+'" '+(done||!can?'disabled':'')+'>'+(done?'Unlocked':'Research · '+n.cost)+'</button></article>'},html=groups.map(group=>{const list=nodes.filter(n=>n.group===group),root=list.find(n=>n.type==='branch'),children=list.filter(n=>n!==root),done=list.filter(n=>state.unlockedTech.includes(n.id)).length;return '<section class="tech-branch"><header><b>'+esc(group)+'</b><small>'+done+'/'+list.length+' researched · '+children.length+' unlock nodes</small></header><div class="skill-tree-root">'+card(root,true)+'</div><div class="tech-track">'+children.map(n=>card(n,false)).join('')+'</div></section>'}).join('');
- modal('<div class="research-modal"><h2>Research skill tree</h2><p class="sub">Choose a branch, unlock its root, then follow the connected branches. Machine and region unlocks split into multiple paths instead of one long queue.</p><div class="research-balance">Available research <b>'+Math.floor(state.research)+'</b> <span>· '+(state.researchProgress*100).toFixed(0)+'% toward next passive point</span></div><div class="tech-scroll">'+html+'</div><div class="toolbar"><button id="researchClose">Close</button></div></div>');$('modal').querySelector('.modal').style.width='min(1120px,96vw)';$('modal').querySelector('.modal').style.maxHeight='92vh';$('researchClose').onclick=close;$('modal').querySelectorAll('[data-tech]').forEach(b=>b.onclick=()=>buyTech(b.dataset.tech))}
+function researchModal(){
+ migrateProgression();
+ const nodes=techTreeNodes(),groups=[...new Set(nodes.map(n=>n.group))];
+ const childrenOf=id=>nodes.filter(n=>n.prereq===id);
+ const card=n=>{
+  if(!n)return '';
+  const done=state.unlockedTech.includes(n.id),ready=state.unlockedTech.includes(n.prereq),can=ready&&state.research>=n.cost,children=childrenOf(n.id);
+  const body='<article class="tech-node '+(done?'done':ready?'ready':'locked')+(n.type==='branch'?' skill-root-card':'')+'"><div class="tech-node-type">'+(n.type==='region'?'REGION':n.type==='branch'?'BRANCH':'MACHINE')+'</div><b>'+esc(n.name)+'</b><p>'+esc(n.desc||'Unlock this technology.')+'</p><small>'+(done?'Researched':ready?'Requires '+n.cost+' research':'Requires its parent unlock')+'</small><button data-tech="'+esc(n.id)+'" '+(done||!can?'disabled':'')+'>'+(done?'Unlocked':'Research · '+n.cost)+'</button></article>';
+  return '<div class="skill-node-wrap">'+body+(children.length?'<div class="skill-children">'+children.map(card).join('')+'</div>':'')+'</div>';
+ };
+ const html=groups.map(group=>{
+  const list=nodes.filter(n=>n.group===group),root=list.find(n=>n.type==='branch'),done=list.filter(n=>state.unlockedTech.includes(n.id)).length;
+  return '<section class="tech-branch"><header><b>'+esc(group)+'</b><small>'+done+'/'+list.length+' researched · '+Math.max(0,list.length-1)+' unlock nodes</small></header><div class="skill-tree-canvas">'+(root?card(root):list.filter(n=>!nodes.some(p=>p.id===n.prereq)).map(card).join(''))+'</div></section>';
+ }).join('');
+ modal('<div class="research-modal"><div class="research-heading"><div><h2>Research skill tree</h2><p class="sub">Follow each branch from its starting technology. Every connected node shows what it unlocks next.</p></div><div class="research-balance"><span>AVAILABLE RESEARCH</span><b>'+Math.floor(state.research)+'</b><small>'+(state.researchProgress*100).toFixed(0)+'% toward next passive point</small></div></div><div class="tech-scroll">'+html+'</div><div class="toolbar"><button id="researchClose">Close</button></div></div>');
+ $('modal').querySelector('.modal').style.width='min(1240px,97vw)';
+ $('modal').querySelector('.modal').style.maxHeight='94vh';
+ $('researchClose').onclick=close;
+ $('modal').querySelectorAll('[data-tech]').forEach(b=>b.onclick=()=>buyTech(b.dataset.tech));
+}
 function terrainRandom(seed){let x=seed>>>0;return function(){x=(x+0x6D2B79F5)|0;let t=Math.imul(x^(x>>>15),1|x);t^=t+Math.imul(t^(t>>>7),61|t);return ((t^(t>>>14))>>>0)/4294967296}}
 function renderTerrain(){
  const host=$('terrain'),ws=$('workspace'),world=$('world'),wireSvg=$('svg');if(!host||!state)return;
