@@ -581,7 +581,7 @@ window.ALEDEHO_RESOURCE_CATALOG = [
       ],
       "displayInputs": [
         "Melted Seleron",
-        "Melted Silicon Alloy"
+        "Silicon Alloy"
       ]
     }
   },
@@ -599,9 +599,6 @@ window.ALEDEHO_RESOURCE_CATALOG = [
       ],
       "outputs": [
         "lunar_token"
-      ],
-      "displayInputs": [
-        "Melted Lunaris"
       ]
     }
   },
@@ -623,7 +620,7 @@ window.ALEDEHO_RESOURCE_CATALOG = [
       ],
       "displayInputs": [
         "Melted Sulfuric Acid",
-        "Melted theryx_ingot"
+        "Theryx Ingot"
       ]
     }
   },
@@ -644,8 +641,8 @@ window.ALEDEHO_RESOURCE_CATALOG = [
         "selecrust"
       ],
       "displayInputs": [
-        "Melted selecrite",
-        "Melted Tyrane"
+        "Melted Selecrite",
+        "Tyrane"
       ]
     }
   },
@@ -666,8 +663,8 @@ window.ALEDEHO_RESOURCE_CATALOG = [
         "nytherium_alloy"
       ],
       "displayInputs": [
-        "Melted nytherite",
-        "Melted corvium_ingot"
+        "Melted Nytherite",
+        "Corvium Ingot"
       ]
     }
   },
@@ -689,7 +686,7 @@ window.ALEDEHO_RESOURCE_CATALOG = [
       ],
       "displayInputs": [
         "Melted Copper Alloy",
-        "Melted chrome"
+        "Chrome"
       ]
     }
   },
@@ -711,7 +708,7 @@ window.ALEDEHO_RESOURCE_CATALOG = [
       ],
       "displayInputs": [
         "Melted Thermite",
-        "Melted Steel"
+        "Steel"
       ]
     }
   },
@@ -733,7 +730,7 @@ window.ALEDEHO_RESOURCE_CATALOG = [
       ],
       "displayInputs": [
         "Melted Carbonite",
-        "Melted aureth_ingot"
+        "Aureth Ingot"
       ]
     }
   },
@@ -755,7 +752,7 @@ window.ALEDEHO_RESOURCE_CATALOG = [
       ],
       "displayInputs": [
         "Melted Hydrogen",
-        "Melted Radon"
+        "Radon"
       ]
     }
   },
@@ -782,8 +779,8 @@ window.ALEDEHO_RESOURCE_CATALOG = [
         "Melted Copper Alloy",
         "Melted Copper Alloy",
         "Melted Copper Alloy",
-        "Melted chrome",
-        "Melted magnetic_alloy"
+        "Chrome",
+        "Magnetic Alloy"
       ]
     }
   },
@@ -805,7 +802,7 @@ window.ALEDEHO_RESOURCE_CATALOG = [
       ],
       "displayInputs": [
         "Melted Gold Ingot",
-        "Melted Tyrane"
+        "Tyrane"
       ]
     }
   }
