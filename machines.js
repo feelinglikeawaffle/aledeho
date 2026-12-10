@@ -1141,7 +1141,7 @@ const machines=[
     "shapeColor": "#9b9db0",
     "buildCost": {
       "corvium_ingot": 60,
-      "nytherium_ingot": 150
+      "nytherite": 150
     },
     "trainStation": true,
     "region": "region_2"
@@ -1504,7 +1504,7 @@ const wires=[
     "state": "power",
     "capacityLabel": "10000",
     "capacity": 10000,
-    "unlockMachine": "power_aureth",
+    "unlockMachine": "aureth_cable",
     "speedMultiplier": 1,
     "buildCost": {
       "aureth_ingot": 10
@@ -1521,7 +1521,7 @@ const wires=[
     "state": "solid",
     "capacityLabel": "500",
     "capacity": 500,
-    "unlockMachine": "material_aureth",
+    "unlockMachine": "aureth_wire",
     "speedMultiplier": 2.1,
     "buildCost": {
       "aureth_ingot": 5
@@ -1538,7 +1538,7 @@ const wires=[
     "state": "fluid",
     "capacityLabel": "500",
     "capacity": 500,
-    "unlockMachine": "pipe_aureth",
+    "unlockMachine": "aureth_pipe",
     "speedMultiplier": 2.1,
     "buildCost": {
       "aureth_ingot": 10
@@ -1555,7 +1555,7 @@ const wires=[
     "state": "solid",
     "capacityLabel": "10000",
     "capacity": 10000,
-    "unlockMachine": "train_rail",
+    "unlockMachine": "train_rails",
     "speedMultiplier": 5,
     "buildCost": {
       "carbon_alloy": 5
