@@ -745,7 +745,7 @@ window.ALEDEHO_RESOURCE_CATALOG = [
     "tier": 5,
     "region": "region_2",
     "recipe": {
-      "machine": "hydron_melter",
+      "machine": "blast_melter",
       "inputs": [
         "hydrogen",
         "radon"
