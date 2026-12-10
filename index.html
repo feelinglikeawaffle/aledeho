@@ -845,7 +845,7 @@ function machineIOModal(machineId){
  else{
   const mapped=catalog.filter(r=>r.recipe?.machine===n.type),groups=new Map();for(const r of mapped){const recipe=r.recipe,inputs=recipe.displayInputs||recipe.inputs||[],outputs=recipe.outputs||[r.id],key=(recipe.inputs||[]).join('|');if(!groups.has(key))groups.set(key,{inputs,outputs:new Set()});outputs.forEach(id=>groups.get(key).outputs.add(id));groups.get(key).outputs.add(r.id)}
   if(groups.size)for(const g of groups.values())rows.push([g.inputs.map(name).join(' + ')||'No material input',Array.from(g.outputs).map(name).join(' · ')]);
-  else if(t.kind==='producer')rows.push([n.type==='pump'?'Surface water':'No material input — place on a deposit',n.type==='pump'?'Water':'Resource found beneath the machine']);
+  else if(t.kind==='producer'){const accepted=t.siteResource?[name(t.siteResource)+' deposit']:t.siteResources?t.siteResources.map(id=>name(id)+' deposit'):t.regionRequired?['Region 2 natural deposits']:['Natural deposits'];rows.push([accepted.join(' · '),(t.outs||[]).map(name).join(' · ')||'Resource found beneath the machine'])}
   else if(t.recipe){const inputs=t.recipe.inputs||[t.recipe.input],outputs=t.recipe.outputs||[t.recipe.output];if(inputs.some(id=>id==='ore'||id==='raw_ore'))rows.push([depositOres.map(r=>r.name).join(', ')||'Natural solid deposits',outputs.map(name).join(' · ')]);else rows.push([inputs.map(name).join(' + '),outputs.map(name).join(' · ')]);}
   else if((t.ins||[]).length){const inputs=t.ins.includes('any')?['Any resource (all material types)']:t.ins.map(name);rows.push([inputs.join(' + '),(t.outs||[]).map(name).join(' · ')||'No material output']);}
   else rows.push(['No material input',(t.outs||[]).map(name).join(' · ')||'No material output']);
