@@ -728,7 +728,7 @@ const machines=[
     }
   }
 ];
-const wires=const wires=[
+const wires=[
   {
     "id": "material",
     "name": "Basic Wire",
