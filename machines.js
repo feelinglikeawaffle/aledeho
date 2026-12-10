@@ -1,4 +1,4 @@
-// Aledeho machine and connection catalogue — 23-building baseline.
+// Aledeho machine and connection catalogue — Regions 1 and 2.
 (()=>{
 const machines=[
   {
@@ -726,6 +726,661 @@ const machines=[
       "steel": 25,
       "gold_ingot": 40
     }
+  },
+  {
+    "id": "lunar_processor",
+    "name": "Lunar Processor",
+    "price": "$$$$",
+    "tier": 4,
+    "complexity": 4,
+    "category": "Processing",
+    "desc": "Processes Lunaris into Lunar Tokens at a 1:1 rate. Uses 80 Power.",
+    "ins": [
+      "lunaris"
+    ],
+    "outs": [
+      "lunar_token"
+    ],
+    "power": 80,
+    "kind": "process",
+    "rate": 1,
+    "shape": "polygon(50% 0%,95% 25%,80% 90%,20% 90%,5% 25%)",
+    "shapeColor": "#9b9db0",
+    "buildCost": {
+      "steel": 250,
+      "lunaris": 100
+    },
+    "recipes": [
+      {
+        "inputs": [
+          "lunaris"
+        ],
+        "outputs": [
+          "lunar_token"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "light_gas_extractor",
+    "name": "Light Gas Extractor",
+    "price": "$$$$",
+    "tier": 4,
+    "complexity": 4,
+    "category": "Extraction",
+    "desc": "Extracts Hydrogen from Region 2 light-gas deposits. Uses 100 Power.",
+    "ins": [],
+    "outs": [
+      "hydrogen"
+    ],
+    "power": 100,
+    "kind": "producer",
+    "rate": 0.65,
+    "shape": "polygon(50% 0%,95% 25%,80% 90%,20% 90%,5% 25%)",
+    "shapeColor": "#9b9db0",
+    "buildCost": {
+      "gold_ingot": 50,
+      "nytherite": 35
+    },
+    "siteResource": "hydrogen"
+  },
+  {
+    "id": "hydrogen_generator",
+    "name": "Hydrogen Generator",
+    "price": "$$$$",
+    "tier": 4,
+    "complexity": 4,
+    "category": "Power",
+    "desc": "Consumes large batches of Hydrogen to generate 2,000 Power.",
+    "ins": [
+      "hydrogen"
+    ],
+    "outs": [],
+    "power": 0,
+    "kind": "generator",
+    "rate": 0,
+    "shape": "polygon(50% 0%,95% 25%,80% 90%,20% 90%,5% 25%)",
+    "shapeColor": "#9b9db0",
+    "buildCost": {
+      "copper_alloy": 90,
+      "corvium_ingot": 75
+    },
+    "generation": 2000,
+    "fuelInputs": {
+      "hydrogen": 25
+    },
+    "fuelDuration": 60
+  },
+  {
+    "id": "basic_turbine",
+    "name": "Basic Turbine",
+    "price": "$$$$",
+    "tier": 4,
+    "complexity": 4,
+    "category": "Power",
+    "desc": "Place beside a water source to continuously generate 300 Power without fuel.",
+    "ins": [],
+    "outs": [],
+    "power": 0,
+    "kind": "generator",
+    "rate": 0,
+    "shape": "polygon(50% 0%,95% 25%,80% 90%,20% 90%,5% 25%)",
+    "shapeColor": "#9b9db0",
+    "buildCost": {
+      "lunar_token": 50,
+      "selecrust": 15,
+      "magnetic_alloy": 10
+    },
+    "generation": 300,
+    "requiresWaterSite": true
+  },
+  {
+    "id": "light_quarry",
+    "name": "Light Quarry",
+    "price": "$$$$",
+    "tier": 4,
+    "complexity": 4,
+    "category": "Extraction",
+    "desc": "A faster extractor for Region 2 deposits. Uses 150 Power.",
+    "ins": [],
+    "outs": [
+      "any"
+    ],
+    "power": 150,
+    "kind": "producer",
+    "rate": 1.05,
+    "shape": "polygon(50% 0%,95% 25%,80% 90%,20% 90%,5% 25%)",
+    "shapeColor": "#9b9db0",
+    "buildCost": {
+      "theryx_ingot": 55,
+      "nytherium_alloy": 5
+    },
+    "regionRequired": "region_2"
+  },
+  {
+    "id": "blast_furnace",
+    "name": "Blast Furnace",
+    "price": "$$$$",
+    "tier": 4,
+    "complexity": 4,
+    "category": "Smelting",
+    "desc": "A high-speed smelter with two material inputs and two outputs. Uses 200 Power.",
+    "ins": [
+      "any",
+      "any"
+    ],
+    "outs": [
+      "any",
+      "any"
+    ],
+    "power": 200,
+    "kind": "process",
+    "rate": 1.65,
+    "shape": "polygon(50% 0%,95% 25%,80% 90%,20% 90%,5% 25%)",
+    "shapeColor": "#9b9db0",
+    "buildCost": {
+      "thermite": 4,
+      "carbon_alloy": 25
+    },
+    "recipes": [
+      {
+        "inputs": [
+          "nytherium"
+        ],
+        "outputs": [
+          "nytherite"
+        ]
+      },
+      {
+        "inputs": [
+          "theryx"
+        ],
+        "outputs": [
+          "theryx_ingot"
+        ]
+      },
+      {
+        "inputs": [
+          "corvium"
+        ],
+        "outputs": [
+          "corvium_ingot"
+        ]
+      },
+      {
+        "inputs": [
+          "aureth"
+        ],
+        "outputs": [
+          "aureth_ingot"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "industrial_crusher",
+    "name": "Industrial Crusher",
+    "price": "$$$$",
+    "tier": 4,
+    "complexity": 4,
+    "category": "Processing",
+    "desc": "A fast crusher that can process Region 2 materials. Uses 1,500 Power.",
+    "ins": [
+      "any"
+    ],
+    "outs": [
+      "any",
+      "any"
+    ],
+    "power": 1500,
+    "kind": "process",
+    "rate": 0.5,
+    "shape": "polygon(50% 0%,95% 25%,80% 90%,20% 90%,5% 25%)",
+    "shapeColor": "#9b9db0",
+    "buildCost": {
+      "therium_acid": 35,
+      "chrome": 85,
+      "selecrust": 80
+    },
+    "processMode": "duplicate",
+    "regionRequired": "region_2"
+  },
+  {
+    "id": "aureth_cable",
+    "name": "Aureth Cable",
+    "price": "$$$$",
+    "tier": 4,
+    "complexity": 4,
+    "category": "Connection Upgrade",
+    "desc": "Power cable with maximum capacity 10,000 Power.",
+    "ins": [],
+    "outs": [],
+    "power": 0,
+    "kind": "connection",
+    "rate": 0,
+    "shape": "polygon(50% 0%,95% 25%,80% 90%,20% 90%,5% 25%)",
+    "shapeColor": "#9b9db0",
+    "buildCost": {
+      "aureth_ingot": 10
+    }
+  },
+  {
+    "id": "aureth_wire",
+    "name": "Aureth Wire",
+    "price": "$$$$",
+    "tier": 4,
+    "complexity": 4,
+    "category": "Connection Upgrade",
+    "desc": "Faster solid-resource wire.",
+    "ins": [],
+    "outs": [],
+    "power": 0,
+    "kind": "connection",
+    "rate": 0,
+    "shape": "polygon(50% 0%,95% 25%,80% 90%,20% 90%,5% 25%)",
+    "shapeColor": "#9b9db0",
+    "buildCost": {
+      "aureth_ingot": 5
+    }
+  },
+  {
+    "id": "aureth_pipe",
+    "name": "Aureth Pipe",
+    "price": "$$$$",
+    "tier": 4,
+    "complexity": 4,
+    "category": "Connection Upgrade",
+    "desc": "Moves liquids and gases faster with greater capacity.",
+    "ins": [],
+    "outs": [],
+    "power": 0,
+    "kind": "connection",
+    "rate": 0,
+    "shape": "polygon(50% 0%,95% 25%,80% 90%,20% 90%,5% 25%)",
+    "shapeColor": "#9b9db0",
+    "buildCost": {
+      "aureth_ingot": 10
+    }
+  },
+  {
+    "id": "heavy_pump",
+    "name": "Heavy Pump",
+    "price": "$$$$",
+    "tier": 4,
+    "complexity": 4,
+    "category": "Extraction",
+    "desc": "A faster pump that can extract heavy oil. Earlier pumps cannot pump oil. Uses 230 Power.",
+    "ins": [],
+    "outs": [
+      "heavy_oil"
+    ],
+    "power": 230,
+    "kind": "producer",
+    "rate": 0.85,
+    "shape": "polygon(50% 0%,95% 25%,80% 90%,20% 90%,5% 25%)",
+    "shapeColor": "#9b9db0",
+    "buildCost": {
+      "tyrite": 125,
+      "magnetic_alloy": 20,
+      "silicon_alloy": 85
+    },
+    "siteResource": "heavy_oil"
+  },
+  {
+    "id": "enhanced_generator",
+    "name": "Enhanced Generator",
+    "price": "$$$$",
+    "tier": 4,
+    "complexity": 4,
+    "category": "Power",
+    "desc": "Consumes coal, water, and oil to generate 600 Power.",
+    "ins": [
+      "coal",
+      "water",
+      "oil"
+    ],
+    "outs": [],
+    "power": 0,
+    "kind": "generator",
+    "rate": 0,
+    "shape": "polygon(50% 0%,95% 25%,80% 90%,20% 90%,5% 25%)",
+    "shapeColor": "#9b9db0",
+    "buildCost": {
+      "corvium_ingot": 45,
+      "chrome": 10,
+      "magnetic_alloy": 70
+    },
+    "generation": 600,
+    "fuelInputs": {
+      "coal": 4,
+      "water": 2,
+      "oil": 2
+    },
+    "fuelDuration": 60
+  },
+  {
+    "id": "heavy_quarry",
+    "name": "Heavy Quarry",
+    "price": "$$$$",
+    "tier": 4,
+    "complexity": 4,
+    "category": "Extraction",
+    "desc": "A faster quarry with two material outputs. Uses 400 Power.",
+    "ins": [],
+    "outs": [
+      "any",
+      "any"
+    ],
+    "power": 400,
+    "kind": "producer",
+    "rate": 1.45,
+    "shape": "polygon(50% 0%,95% 25%,80% 90%,20% 90%,5% 25%)",
+    "shapeColor": "#9b9db0",
+    "buildCost": {
+      "lunar_token": 60,
+      "nytherium_alloy": 100,
+      "tyrane": 85
+    },
+    "regionRequired": "region_2",
+    "doubleOutput": true
+  },
+  {
+    "id": "trade_terminal",
+    "name": "Trade Terminal",
+    "price": "$$$$",
+    "tier": 4,
+    "complexity": 4,
+    "category": "Economy",
+    "desc": "Converts deposited resources into TNAS coins for future region purchases.",
+    "ins": [
+      "any"
+    ],
+    "outs": [],
+    "power": 0,
+    "kind": "trade",
+    "rate": 0,
+    "shape": "polygon(50% 0%,95% 25%,80% 90%,20% 90%,5% 25%)",
+    "shapeColor": "#9b9db0",
+    "buildCost": {
+      "lunar_token": 5000
+    },
+    "currency": "TNAS"
+  },
+  {
+    "id": "train_station_io",
+    "name": "Train Station I/O",
+    "price": "$$$$",
+    "tier": 4,
+    "complexity": 4,
+    "category": "Logistics",
+    "desc": "Transfers resources between connected stations. Supports every resource type. Uses 1,000 Power.",
+    "ins": [
+      "any"
+    ],
+    "outs": [
+      "any"
+    ],
+    "power": 1000,
+    "kind": "transfer",
+    "rate": 1,
+    "shape": "polygon(50% 0%,95% 25%,80% 90%,20% 90%,5% 25%)",
+    "shapeColor": "#9b9db0",
+    "buildCost": {
+      "corvium_ingot": 60,
+      "nytherium_ingot": 150
+    },
+    "trainStation": true
+  },
+  {
+    "id": "train_rails",
+    "name": "Train Rails",
+    "price": "$$$$",
+    "tier": 4,
+    "complexity": 4,
+    "category": "Logistics",
+    "desc": "Rail connection for Train Station I/O transport.",
+    "ins": [],
+    "outs": [],
+    "power": 0,
+    "kind": "connection",
+    "rate": 0,
+    "shape": "polygon(50% 0%,95% 25%,80% 90%,20% 90%,5% 25%)",
+    "shapeColor": "#9b9db0",
+    "buildCost": {
+      "carbon_alloy": 5
+    }
+  },
+  {
+    "id": "heavy_gas_extractor",
+    "name": "Heavy Gas Extractor",
+    "price": "$$$$",
+    "tier": 4,
+    "complexity": 4,
+    "category": "Extraction",
+    "desc": "Extracts light and heavy gases faster. Uses 300 Power.",
+    "ins": [],
+    "outs": [
+      "hydrogen",
+      "radon"
+    ],
+    "power": 300,
+    "kind": "producer",
+    "rate": 1.05,
+    "shape": "polygon(50% 0%,95% 25%,80% 90%,20% 90%,5% 25%)",
+    "shapeColor": "#9b9db0",
+    "buildCost": {
+      "tyrite": 50,
+      "magnetic_alloy": 65,
+      "therium_acid": 35
+    },
+    "siteResources": [
+      "hydrogen",
+      "radon"
+    ]
+  },
+  {
+    "id": "radon_plant",
+    "name": "Radon Plant",
+    "price": "$$$$",
+    "tier": 4,
+    "complexity": 4,
+    "category": "Power",
+    "desc": "Consumes water and Radon to generate 6,000 Power.",
+    "ins": [
+      "water",
+      "radon"
+    ],
+    "outs": [],
+    "power": 0,
+    "kind": "generator",
+    "rate": 0,
+    "shape": "polygon(50% 0%,95% 25%,80% 90%,20% 90%,5% 25%)",
+    "shapeColor": "#9b9db0",
+    "buildCost": {
+      "radon": 50,
+      "hydrogen": 200,
+      "carbon_alloy": 50
+    },
+    "generation": 6000,
+    "fuelInputs": {
+      "water": 10,
+      "radon": 2
+    },
+    "fuelDuration": 60
+  },
+  {
+    "id": "basic_radar",
+    "name": "Basic Radar",
+    "price": "$$$$",
+    "tier": 4,
+    "complexity": 4,
+    "category": "Research",
+    "desc": "Passively generates research. Its 100 Power draw can be increased later to accelerate research.",
+    "ins": [],
+    "outs": [],
+    "power": 100,
+    "kind": "radar",
+    "rate": 0,
+    "shape": "polygon(50% 0%,95% 25%,80% 90%,20% 90%,5% 25%)",
+    "shapeColor": "#9b9db0",
+    "buildCost": {
+      "lunar_token": 500
+    }
+  },
+  {
+    "id": "blast_melter",
+    "name": "Blast Melter",
+    "price": "$$$$",
+    "tier": 4,
+    "complexity": 4,
+    "category": "Processing",
+    "desc": "A faster melter for advanced Region 2 compounds. Uses 300 Power.",
+    "ins": [
+      "any",
+      "any"
+    ],
+    "outs": [
+      "any"
+    ],
+    "power": 300,
+    "kind": "process",
+    "rate": 1.55,
+    "shape": "polygon(50% 0%,95% 25%,80% 90%,20% 90%,5% 25%)",
+    "shapeColor": "#9b9db0",
+    "buildCost": {
+      "thermite": 200,
+      "chrome": 55,
+      "aureth_ingot": 80
+    },
+    "recipes": [
+      {
+        "inputs": [
+          "seleron",
+          "silicon_alloy"
+        ],
+        "outputs": [
+          "selecrite"
+        ]
+      },
+      {
+        "inputs": [
+          "sulfuric_acid",
+          "theryx_ingot"
+        ],
+        "outputs": [
+          "therium_acid"
+        ]
+      },
+      {
+        "inputs": [
+          "selecrite",
+          "tyrane"
+        ],
+        "outputs": [
+          "selecrust"
+        ]
+      },
+      {
+        "inputs": [
+          "nytherite",
+          "corvium_ingot"
+        ],
+        "outputs": [
+          "nytherium_alloy"
+        ]
+      },
+      {
+        "inputs": [
+          "copper_alloy",
+          "chrome"
+        ],
+        "outputs": [
+          "magnetic_alloy"
+        ]
+      },
+      {
+        "inputs": [
+          "thermite",
+          "steel"
+        ],
+        "outputs": [
+          "chrome"
+        ]
+      },
+      {
+        "inputs": [
+          "carbonite",
+          "aureth_ingot"
+        ],
+        "outputs": [
+          "carbon_alloy"
+        ]
+      },
+      {
+        "inputs": [
+          "gold_ingot",
+          "tyrane"
+        ],
+        "outputs": [
+          "tyrite"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "hydron_melter",
+    "name": "Hydron Melter",
+    "price": "$$$$",
+    "tier": 4,
+    "complexity": 4,
+    "category": "Processing",
+    "desc": "A fast three-input melter that creates advanced compounds. Requires Hydron fuel and power.",
+    "ins": [
+      "any",
+      "any",
+      "any",
+      "hydron"
+    ],
+    "outs": [
+      "any"
+    ],
+    "power": 500,
+    "kind": "process",
+    "rate": 2.1,
+    "shape": "polygon(50% 0%,95% 25%,80% 90%,20% 90%,5% 25%)",
+    "shapeColor": "#9b9db0",
+    "buildCost": {
+      "hydron": 100,
+      "thermite": 500,
+      "corvium_ingot": 250
+    },
+    "fuelInputs": {
+      "hydron": 1
+    },
+    "fuelDuration": 80,
+    "recipes": [
+      {
+        "inputs": [
+          "hydrogen",
+          "radon"
+        ],
+        "outputs": [
+          "hydron"
+        ]
+      },
+      {
+        "inputs": [
+          "copper_alloy",
+          "copper_alloy",
+          "copper_alloy",
+          "chrome",
+          "magnetic_alloy"
+        ],
+        "outputs": [
+          "one_bit_chip"
+        ]
+      }
+    ]
   }
 ];
 const wires=[
@@ -816,8 +1471,75 @@ const wires=[
       "gold_ingot": 20,
       "virell_ingot": 5
     }
+  },
+  {
+    "id": "power_aureth",
+    "name": "Aureth Cable",
+    "medium": "Electricity",
+    "color": "#d4c28c",
+    "style": "solid",
+    "desc": "Power cable with maximum capacity 10,000 Power.",
+    "price": "$$$$",
+    "state": "power",
+    "capacityLabel": "10000",
+    "capacity": 10000,
+    "unlockMachine": "power_aureth",
+    "speedMultiplier": 1,
+    "buildCost": {
+      "aureth_ingot": 10
+    }
+  },
+  {
+    "id": "material_aureth",
+    "name": "Aureth Wire",
+    "medium": "Solid resources",
+    "color": "#b2a5c8",
+    "style": "solid",
+    "desc": "Faster solid-resource wire.",
+    "price": "$$$$",
+    "state": "solid",
+    "capacityLabel": "500",
+    "capacity": 500,
+    "unlockMachine": "material_aureth",
+    "speedMultiplier": 2.1,
+    "buildCost": {
+      "aureth_ingot": 5
+    }
+  },
+  {
+    "id": "pipe_aureth",
+    "name": "Aureth Pipe",
+    "medium": "Liquids and gases",
+    "color": "#83b9b4",
+    "style": "solid",
+    "desc": "Faster, higher-capacity liquid and gas pipe.",
+    "price": "$$$$",
+    "state": "fluid",
+    "capacityLabel": "500",
+    "capacity": 500,
+    "unlockMachine": "pipe_aureth",
+    "speedMultiplier": 2.1,
+    "buildCost": {
+      "aureth_ingot": 10
+    }
+  },
+  {
+    "id": "train_rail",
+    "name": "Train Rails",
+    "medium": "Solid resources",
+    "color": "#8c8f99",
+    "style": "solid",
+    "desc": "Rail connection for Train Station I/O.",
+    "price": "$$$$",
+    "state": "solid",
+    "capacityLabel": "10000",
+    "capacity": 10000,
+    "unlockMachine": "train_rail",
+    "speedMultiplier": 5,
+    "buildCost": {
+      "carbon_alloy": 5
+    }
   }
 ];
-window.ALEDEHO_MACHINE_CATALOG=machines;
-window.ALEDEHO_WIRE_TYPES=wires;
+window.ALEDEHO_MACHINE_CATALOG=machines;window.ALEDEHO_WIRE_TYPES=wires;
 })();
