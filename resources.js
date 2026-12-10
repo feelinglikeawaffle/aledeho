@@ -1,4 +1,4 @@
-// Aledeho resource registry — Region 1 baseline.
+// Aledeho resource registry — Regions 1 and 2.
 window.ALEDEHO_RESOURCE_CATALOG = [
   {
     "id": "ferrite",
@@ -340,6 +340,472 @@ window.ALEDEHO_RESOURCE_CATALOG = [
       "displayInputs": [
         "Melted Sulfuric Acid",
         "Sulfur"
+      ]
+    }
+  },
+  {
+    "id": "nytherium",
+    "name": "Nytherium",
+    "state": "solid",
+    "category": "Natural Ore",
+    "tier": 4,
+    "source": {
+      "type": "deposit",
+      "region": "region_2",
+      "extractionRate": 0.56
+    },
+    "region": "region_2",
+    "formula": "Ny"
+  },
+  {
+    "id": "theryx",
+    "name": "Theryx",
+    "state": "solid",
+    "category": "Natural Ore",
+    "tier": 4,
+    "source": {
+      "type": "deposit",
+      "region": "region_2",
+      "extractionRate": 0.5
+    },
+    "region": "region_2",
+    "formula": "Th"
+  },
+  {
+    "id": "seleron",
+    "name": "Seleron",
+    "state": "solid",
+    "category": "Natural Mineral",
+    "tier": 4,
+    "source": {
+      "type": "deposit",
+      "region": "region_2",
+      "extractionRate": 0.44
+    },
+    "region": "region_2",
+    "formula": "Se"
+  },
+  {
+    "id": "aureth",
+    "name": "Aureth",
+    "state": "solid",
+    "category": "Natural Metal",
+    "tier": 4,
+    "source": {
+      "type": "deposit",
+      "region": "region_2",
+      "extractionRate": 0.32
+    },
+    "region": "region_2",
+    "formula": "Au"
+  },
+  {
+    "id": "corvium",
+    "name": "Corvium",
+    "state": "solid",
+    "category": "Natural Ore",
+    "tier": 4,
+    "source": {
+      "type": "deposit",
+      "region": "region_2",
+      "extractionRate": 0.38
+    },
+    "region": "region_2",
+    "formula": "Co"
+  },
+  {
+    "id": "lunaris",
+    "name": "Lunaris",
+    "state": "solid",
+    "category": "Natural Crystal",
+    "tier": 4,
+    "source": {
+      "type": "deposit",
+      "region": "region_2",
+      "extractionRate": 0.28
+    },
+    "region": "region_2",
+    "formula": "Lu"
+  },
+  {
+    "id": "tyrane",
+    "name": "Tyrane",
+    "state": "solid",
+    "category": "Natural Mineral",
+    "tier": 4,
+    "source": {
+      "type": "deposit",
+      "region": "region_2",
+      "extractionRate": 0.35
+    },
+    "region": "region_2",
+    "formula": "Ty"
+  },
+  {
+    "id": "heavy_oil",
+    "name": "Heavy Oil",
+    "state": "liquid",
+    "category": "Natural Liquid",
+    "tier": 4,
+    "source": {
+      "type": "deposit",
+      "region": "region_2",
+      "extractionRate": 0.22
+    },
+    "region": "region_2",
+    "formula": "Oil"
+  },
+  {
+    "id": "hydrogen",
+    "name": "Hydrogen",
+    "state": "gas",
+    "category": "Natural Light Gas",
+    "tier": 4,
+    "source": {
+      "type": "deposit",
+      "region": "region_2",
+      "extractionRate": 0.3
+    },
+    "region": "region_2",
+    "formula": "H₂"
+  },
+  {
+    "id": "radon",
+    "name": "Radon",
+    "state": "gas",
+    "category": "Natural Heavy Gas",
+    "tier": 4,
+    "source": {
+      "type": "deposit",
+      "region": "region_2",
+      "extractionRate": 0.12
+    },
+    "region": "region_2",
+    "formula": "Rn"
+  },
+  {
+    "id": "nytherite",
+    "name": "Nytherite",
+    "state": "solid",
+    "category": "Processed Material",
+    "tier": 5,
+    "region": "region_2",
+    "recipe": {
+      "machine": "blast_furnace",
+      "inputs": [
+        "nytherium"
+      ],
+      "outputs": [
+        "nytherite"
+      ],
+      "displayInputs": [
+        "Melted Nytherium"
+      ]
+    }
+  },
+  {
+    "id": "theryx_ingot",
+    "name": "Theryx Ingot",
+    "state": "solid",
+    "category": "Processed Material",
+    "tier": 5,
+    "region": "region_2",
+    "recipe": {
+      "machine": "blast_furnace",
+      "inputs": [
+        "theryx"
+      ],
+      "outputs": [
+        "theryx_ingot"
+      ],
+      "displayInputs": [
+        "Melted Theryx"
+      ]
+    }
+  },
+  {
+    "id": "corvium_ingot",
+    "name": "Corvium Ingot",
+    "state": "solid",
+    "category": "Processed Material",
+    "tier": 5,
+    "region": "region_2",
+    "recipe": {
+      "machine": "blast_furnace",
+      "inputs": [
+        "corvium"
+      ],
+      "outputs": [
+        "corvium_ingot"
+      ],
+      "displayInputs": [
+        "Melted Corvium"
+      ]
+    }
+  },
+  {
+    "id": "aureth_ingot",
+    "name": "Aureth Ingot",
+    "state": "solid",
+    "category": "Processed Material",
+    "tier": 5,
+    "region": "region_2",
+    "recipe": {
+      "machine": "blast_furnace",
+      "inputs": [
+        "aureth"
+      ],
+      "outputs": [
+        "aureth_ingot"
+      ],
+      "displayInputs": [
+        "Melted Aureth"
+      ]
+    }
+  },
+  {
+    "id": "selecrite",
+    "name": "Selecrite",
+    "state": "solid",
+    "category": "Processed Material",
+    "tier": 5,
+    "region": "region_2",
+    "recipe": {
+      "machine": "blast_melter",
+      "inputs": [
+        "seleron",
+        "silicon_alloy"
+      ],
+      "outputs": [
+        "selecrite"
+      ],
+      "displayInputs": [
+        "Melted Seleron",
+        "Melted Silicon Alloy"
+      ]
+    }
+  },
+  {
+    "id": "lunar_token",
+    "name": "Lunar Token",
+    "state": "solid",
+    "category": "Processed Material",
+    "tier": 5,
+    "region": "region_2",
+    "recipe": {
+      "machine": "lunar_processor",
+      "inputs": [
+        "lunaris"
+      ],
+      "outputs": [
+        "lunar_token"
+      ],
+      "displayInputs": [
+        "Melted Lunaris"
+      ]
+    }
+  },
+  {
+    "id": "therium_acid",
+    "name": "Therium Acid",
+    "state": "liquid",
+    "category": "Processed Material",
+    "tier": 5,
+    "region": "region_2",
+    "recipe": {
+      "machine": "blast_melter",
+      "inputs": [
+        "sulfuric_acid",
+        "theryx_ingot"
+      ],
+      "outputs": [
+        "therium_acid"
+      ],
+      "displayInputs": [
+        "Melted Sulfuric Acid",
+        "Melted theryx_ingot"
+      ]
+    }
+  },
+  {
+    "id": "selecrust",
+    "name": "Selecrust",
+    "state": "solid",
+    "category": "Processed Material",
+    "tier": 5,
+    "region": "region_2",
+    "recipe": {
+      "machine": "blast_melter",
+      "inputs": [
+        "selecrite",
+        "tyrane"
+      ],
+      "outputs": [
+        "selecrust"
+      ],
+      "displayInputs": [
+        "Melted selecrite",
+        "Melted Tyrane"
+      ]
+    }
+  },
+  {
+    "id": "nytherium_alloy",
+    "name": "Nytherium Alloy",
+    "state": "solid",
+    "category": "Processed Material",
+    "tier": 5,
+    "region": "region_2",
+    "recipe": {
+      "machine": "blast_melter",
+      "inputs": [
+        "nytherite",
+        "corvium_ingot"
+      ],
+      "outputs": [
+        "nytherium_alloy"
+      ],
+      "displayInputs": [
+        "Melted nytherite",
+        "Melted corvium_ingot"
+      ]
+    }
+  },
+  {
+    "id": "magnetic_alloy",
+    "name": "Magnetic Alloy",
+    "state": "solid",
+    "category": "Processed Material",
+    "tier": 5,
+    "region": "region_2",
+    "recipe": {
+      "machine": "blast_melter",
+      "inputs": [
+        "copper_alloy",
+        "chrome"
+      ],
+      "outputs": [
+        "magnetic_alloy"
+      ],
+      "displayInputs": [
+        "Melted Copper Alloy",
+        "Melted chrome"
+      ]
+    }
+  },
+  {
+    "id": "chrome",
+    "name": "Chrome",
+    "state": "solid",
+    "category": "Processed Material",
+    "tier": 5,
+    "region": "region_2",
+    "recipe": {
+      "machine": "blast_melter",
+      "inputs": [
+        "thermite",
+        "steel"
+      ],
+      "outputs": [
+        "chrome"
+      ],
+      "displayInputs": [
+        "Melted Thermite",
+        "Melted Steel"
+      ]
+    }
+  },
+  {
+    "id": "carbon_alloy",
+    "name": "Carbon Alloy",
+    "state": "solid",
+    "category": "Processed Material",
+    "tier": 5,
+    "region": "region_2",
+    "recipe": {
+      "machine": "blast_melter",
+      "inputs": [
+        "carbonite",
+        "aureth_ingot"
+      ],
+      "outputs": [
+        "carbon_alloy"
+      ],
+      "displayInputs": [
+        "Melted Carbonite",
+        "Melted aureth_ingot"
+      ]
+    }
+  },
+  {
+    "id": "hydron",
+    "name": "Hydron",
+    "state": "gas",
+    "category": "Processed Material",
+    "tier": 5,
+    "region": "region_2",
+    "recipe": {
+      "machine": "hydron_melter",
+      "inputs": [
+        "hydrogen",
+        "radon"
+      ],
+      "outputs": [
+        "hydron"
+      ],
+      "displayInputs": [
+        "Melted Hydrogen",
+        "Melted Radon"
+      ]
+    }
+  },
+  {
+    "id": "one_bit_chip",
+    "name": "1-bit Chip",
+    "state": "solid",
+    "category": "Processed Material",
+    "tier": 5,
+    "region": "region_2",
+    "recipe": {
+      "machine": "hydron_melter",
+      "inputs": [
+        "copper_alloy",
+        "copper_alloy",
+        "copper_alloy",
+        "chrome",
+        "magnetic_alloy"
+      ],
+      "outputs": [
+        "one_bit_chip"
+      ],
+      "displayInputs": [
+        "Melted Copper Alloy",
+        "Melted Copper Alloy",
+        "Melted Copper Alloy",
+        "Melted chrome",
+        "Melted magnetic_alloy"
+      ]
+    }
+  },
+  {
+    "id": "tyrite",
+    "name": "Tyrite",
+    "state": "solid",
+    "category": "Processed Material",
+    "tier": 5,
+    "region": "region_2",
+    "recipe": {
+      "machine": "blast_melter",
+      "inputs": [
+        "gold_ingot",
+        "tyrane"
+      ],
+      "outputs": [
+        "tyrite"
+      ],
+      "displayInputs": [
+        "Melted Gold Ingot",
+        "Melted Tyrane"
       ]
     }
   }
