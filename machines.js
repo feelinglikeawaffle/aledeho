@@ -1373,7 +1373,7 @@ const machines=[
     "outs": [
       "any"
     ],
-    "power": 500,
+    "power": 1500,
     "kind": "process",
     "rate": 2.1,
     "shape": "polygon(50% 0%,95% 25%,80% 90%,20% 90%,5% 25%)",
