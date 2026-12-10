@@ -1390,15 +1390,6 @@ const machines=[
     "recipes": [
       {
         "inputs": [
-          "hydrogen",
-          "radon"
-        ],
-        "outputs": [
-          "hydron"
-        ]
-      },
-      {
-        "inputs": [
           "copper_alloy",
           "copper_alloy",
           "copper_alloy",
