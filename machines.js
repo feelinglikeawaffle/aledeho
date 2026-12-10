@@ -731,8 +731,8 @@ const machines=[
     "id": "lunar_processor",
     "name": "Lunar Processor",
     "price": "$$$$",
-    "tier": 4,
-    "complexity": 4,
+    "tier": 3,
+    "complexity": 9,
     "category": "Processing",
     "desc": "Processes Lunaris into Lunar Tokens at a 1:1 rate. Uses 80 Power.",
     "ins": [
@@ -759,14 +759,15 @@ const machines=[
           "lunar_token"
         ]
       }
-    ]
+    ],
+    "region": "region_2"
   },
   {
     "id": "light_gas_extractor",
     "name": "Light Gas Extractor",
     "price": "$$$$",
-    "tier": 4,
-    "complexity": 4,
+    "tier": 3,
+    "complexity": 9,
     "category": "Extraction",
     "desc": "Extracts Hydrogen from Region 2 light-gas deposits. Uses 100 Power.",
     "ins": [],
@@ -782,14 +783,15 @@ const machines=[
       "gold_ingot": 50,
       "nytherite": 35
     },
-    "siteResource": "hydrogen"
+    "siteResource": "hydrogen",
+    "region": "region_2"
   },
   {
     "id": "hydrogen_generator",
     "name": "Hydrogen Generator",
     "price": "$$$$",
-    "tier": 4,
-    "complexity": 4,
+    "tier": 3,
+    "complexity": 9,
     "category": "Power",
     "desc": "Consumes large batches of Hydrogen to generate 2,000 Power.",
     "ins": [
@@ -809,14 +811,15 @@ const machines=[
     "fuelInputs": {
       "hydrogen": 25
     },
-    "fuelDuration": 60
+    "fuelDuration": 60,
+    "region": "region_2"
   },
   {
     "id": "basic_turbine",
     "name": "Basic Turbine",
     "price": "$$$$",
-    "tier": 4,
-    "complexity": 4,
+    "tier": 3,
+    "complexity": 9,
     "category": "Power",
     "desc": "Place beside a water source to continuously generate 300 Power without fuel.",
     "ins": [],
@@ -832,14 +835,15 @@ const machines=[
       "magnetic_alloy": 10
     },
     "generation": 300,
-    "requiresWaterSite": true
+    "requiresWaterSite": true,
+    "region": "region_2"
   },
   {
     "id": "light_quarry",
     "name": "Light Quarry",
     "price": "$$$$",
-    "tier": 4,
-    "complexity": 4,
+    "tier": 3,
+    "complexity": 9,
     "category": "Extraction",
     "desc": "A faster extractor for Region 2 deposits. Uses 150 Power.",
     "ins": [],
@@ -855,14 +859,15 @@ const machines=[
       "theryx_ingot": 55,
       "nytherium_alloy": 5
     },
-    "regionRequired": "region_2"
+    "regionRequired": "region_2",
+    "region": "region_2"
   },
   {
     "id": "blast_furnace",
     "name": "Blast Furnace",
     "price": "$$$$",
-    "tier": 4,
-    "complexity": 4,
+    "tier": 3,
+    "complexity": 9,
     "category": "Smelting",
     "desc": "A high-speed smelter with two material inputs and two outputs. Uses 200 Power.",
     "ins": [
@@ -915,14 +920,15 @@ const machines=[
           "aureth_ingot"
         ]
       }
-    ]
+    ],
+    "region": "region_2"
   },
   {
     "id": "industrial_crusher",
     "name": "Industrial Crusher",
     "price": "$$$$",
-    "tier": 4,
-    "complexity": 4,
+    "tier": 3,
+    "complexity": 9,
     "category": "Processing",
     "desc": "A fast crusher that can process Region 2 materials. Uses 1,500 Power.",
     "ins": [
@@ -943,14 +949,15 @@ const machines=[
       "selecrust": 80
     },
     "processMode": "duplicate",
-    "regionRequired": "region_2"
+    "regionRequired": "region_2",
+    "region": "region_2"
   },
   {
     "id": "aureth_cable",
     "name": "Aureth Cable",
     "price": "$$$$",
-    "tier": 4,
-    "complexity": 4,
+    "tier": 3,
+    "complexity": 9,
     "category": "Connection Upgrade",
     "desc": "Power cable with maximum capacity 10,000 Power.",
     "ins": [],
@@ -962,14 +969,15 @@ const machines=[
     "shapeColor": "#9b9db0",
     "buildCost": {
       "aureth_ingot": 10
-    }
+    },
+    "region": "region_2"
   },
   {
     "id": "aureth_wire",
     "name": "Aureth Wire",
     "price": "$$$$",
-    "tier": 4,
-    "complexity": 4,
+    "tier": 3,
+    "complexity": 9,
     "category": "Connection Upgrade",
     "desc": "Faster solid-resource wire.",
     "ins": [],
@@ -981,14 +989,15 @@ const machines=[
     "shapeColor": "#9b9db0",
     "buildCost": {
       "aureth_ingot": 5
-    }
+    },
+    "region": "region_2"
   },
   {
     "id": "aureth_pipe",
     "name": "Aureth Pipe",
     "price": "$$$$",
-    "tier": 4,
-    "complexity": 4,
+    "tier": 3,
+    "complexity": 9,
     "category": "Connection Upgrade",
     "desc": "Moves liquids and gases faster with greater capacity.",
     "ins": [],
@@ -1000,14 +1009,15 @@ const machines=[
     "shapeColor": "#9b9db0",
     "buildCost": {
       "aureth_ingot": 10
-    }
+    },
+    "region": "region_2"
   },
   {
     "id": "heavy_pump",
     "name": "Heavy Pump",
     "price": "$$$$",
-    "tier": 4,
-    "complexity": 4,
+    "tier": 3,
+    "complexity": 9,
     "category": "Extraction",
     "desc": "A faster pump that can extract heavy oil. Earlier pumps cannot pump oil. Uses 230 Power.",
     "ins": [],
@@ -1024,14 +1034,15 @@ const machines=[
       "magnetic_alloy": 20,
       "silicon_alloy": 85
     },
-    "siteResource": "heavy_oil"
+    "siteResource": "heavy_oil",
+    "region": "region_2"
   },
   {
     "id": "enhanced_generator",
     "name": "Enhanced Generator",
     "price": "$$$$",
-    "tier": 4,
-    "complexity": 4,
+    "tier": 3,
+    "complexity": 9,
     "category": "Power",
     "desc": "Consumes coal, water, and oil to generate 600 Power.",
     "ins": [
@@ -1056,14 +1067,15 @@ const machines=[
       "water": 2,
       "oil": 2
     },
-    "fuelDuration": 60
+    "fuelDuration": 60,
+    "region": "region_2"
   },
   {
     "id": "heavy_quarry",
     "name": "Heavy Quarry",
     "price": "$$$$",
-    "tier": 4,
-    "complexity": 4,
+    "tier": 3,
+    "complexity": 9,
     "category": "Extraction",
     "desc": "A faster quarry with two material outputs. Uses 400 Power.",
     "ins": [],
@@ -1082,14 +1094,15 @@ const machines=[
       "tyrane": 85
     },
     "regionRequired": "region_2",
-    "doubleOutput": true
+    "doubleOutput": true,
+    "region": "region_2"
   },
   {
     "id": "trade_terminal",
     "name": "Trade Terminal",
     "price": "$$$$",
-    "tier": 4,
-    "complexity": 4,
+    "tier": 3,
+    "complexity": 9,
     "category": "Economy",
     "desc": "Converts deposited resources into TNAS coins for future region purchases.",
     "ins": [
@@ -1104,14 +1117,15 @@ const machines=[
     "buildCost": {
       "lunar_token": 5000
     },
-    "currency": "TNAS"
+    "currency": "TNAS",
+    "region": "region_2"
   },
   {
     "id": "train_station_io",
     "name": "Train Station I/O",
     "price": "$$$$",
-    "tier": 4,
-    "complexity": 4,
+    "tier": 3,
+    "complexity": 9,
     "category": "Logistics",
     "desc": "Transfers resources between connected stations. Supports every resource type. Uses 1,000 Power.",
     "ins": [
@@ -1129,14 +1143,15 @@ const machines=[
       "corvium_ingot": 60,
       "nytherium_ingot": 150
     },
-    "trainStation": true
+    "trainStation": true,
+    "region": "region_2"
   },
   {
     "id": "train_rails",
     "name": "Train Rails",
     "price": "$$$$",
-    "tier": 4,
-    "complexity": 4,
+    "tier": 3,
+    "complexity": 9,
     "category": "Logistics",
     "desc": "Rail connection for Train Station I/O transport.",
     "ins": [],
@@ -1148,14 +1163,15 @@ const machines=[
     "shapeColor": "#9b9db0",
     "buildCost": {
       "carbon_alloy": 5
-    }
+    },
+    "region": "region_2"
   },
   {
     "id": "heavy_gas_extractor",
     "name": "Heavy Gas Extractor",
     "price": "$$$$",
-    "tier": 4,
-    "complexity": 4,
+    "tier": 3,
+    "complexity": 9,
     "category": "Extraction",
     "desc": "Extracts light and heavy gases faster. Uses 300 Power.",
     "ins": [],
@@ -1176,14 +1192,15 @@ const machines=[
     "siteResources": [
       "hydrogen",
       "radon"
-    ]
+    ],
+    "region": "region_2"
   },
   {
     "id": "radon_plant",
     "name": "Radon Plant",
     "price": "$$$$",
-    "tier": 4,
-    "complexity": 4,
+    "tier": 3,
+    "complexity": 9,
     "category": "Power",
     "desc": "Consumes water and Radon to generate 6,000 Power.",
     "ins": [
@@ -1206,14 +1223,15 @@ const machines=[
       "water": 10,
       "radon": 2
     },
-    "fuelDuration": 60
+    "fuelDuration": 60,
+    "region": "region_2"
   },
   {
     "id": "basic_radar",
     "name": "Basic Radar",
     "price": "$$$$",
-    "tier": 4,
-    "complexity": 4,
+    "tier": 3,
+    "complexity": 9,
     "category": "Research",
     "desc": "Passively generates research. Its 100 Power draw can be increased later to accelerate research.",
     "ins": [],
@@ -1225,14 +1243,15 @@ const machines=[
     "shapeColor": "#9b9db0",
     "buildCost": {
       "lunar_token": 500
-    }
+    },
+    "region": "region_2"
   },
   {
     "id": "blast_melter",
     "name": "Blast Melter",
     "price": "$$$$",
-    "tier": 4,
-    "complexity": 4,
+    "tier": 3,
+    "complexity": 9,
     "category": "Processing",
     "desc": "A faster melter for advanced Region 2 compounds. Uses 300 Power.",
     "ins": [
@@ -1325,14 +1344,15 @@ const machines=[
           "tyrite"
         ]
       }
-    ]
+    ],
+    "region": "region_2"
   },
   {
     "id": "hydron_melter",
     "name": "Hydron Melter",
     "price": "$$$$",
-    "tier": 4,
-    "complexity": 4,
+    "tier": 3,
+    "complexity": 9,
     "category": "Processing",
     "desc": "A fast three-input melter that creates advanced compounds. Requires Hydron fuel and power.",
     "ins": [
@@ -1380,7 +1400,8 @@ const machines=[
           "one_bit_chip"
         ]
       }
-    ]
+    ],
+    "region": "region_2"
   }
 ];
 const wires=[
