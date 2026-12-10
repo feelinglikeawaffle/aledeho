@@ -140,6 +140,20 @@ window.ALEDEHO_RESOURCE_CATALOG = [
     "formula": "H₂O"
   },
   {
+    "id": "oil",
+    "name": "Oil",
+    "state": "liquid",
+    "category": "Natural Liquid",
+    "tier": 1,
+    "source": {
+      "type": "deposit",
+      "region": "region_1",
+      "extractionRate": 0.24
+    },
+    "region": "region_1",
+    "formula": "Oil"
+  },
+  {
     "id": "iron_ingot",
     "name": "Iron Ingot",
     "state": "solid",
