@@ -43,6 +43,10 @@ window.ALEDEHO_REGION_DEFS = [
       [
         "coal",
         "Coal"
+      ],
+      [
+        "oil",
+        "Oil"
       ]
     ],
     "naturalResources": [
@@ -55,7 +59,8 @@ window.ALEDEHO_REGION_DEFS = [
       "azurite",
       "native_gold",
       "coal",
-      "water"
+      "water",
+      "oil"
     ],
     "worldDistance": 0
   }
