@@ -17,7 +17,10 @@ const machines=[
     "kind": "producer",
     "rate": 0.32,
     "shape": "polygon(50% 0%,95% 25%,80% 90%,20% 90%,5% 25%)",
-    "shapeColor": "#8796ad"
+    "shapeColor": "#8796ad",
+    "buildCost": {
+      "ferrite": 20
+    }
   },
   {
     "id": "basic_generator",
@@ -40,7 +43,11 @@ const machines=[
     "fuelInputs": {
       "coal": 1
     },
-    "fuelDuration": 40
+    "fuelDuration": 40,
+    "buildCost": {
+      "iron_ingot": 10,
+      "carbonite": 70
+    }
   },
   {
     "id": "basic_furnace",
@@ -49,7 +56,7 @@ const machines=[
     "tier": 1,
     "complexity": 3,
     "category": "Smelting",
-    "desc": "Uses 4 Power to smelt Ferrite, Cuprite, Virellium, or Quartz into their listed processed outputs.",
+    "desc": "Uses 4 Power to smelt Ferrite, Cuprite, Virellium, or Quartz into their listed ingots and materials.",
     "ins": [
       "any"
     ],
@@ -94,7 +101,11 @@ const machines=[
           "silicon"
         ]
       }
-    ]
+    ],
+    "buildCost": {
+      "cuprite": 50,
+      "ferrite": 65
+    }
   },
   {
     "id": "basic_pump",
@@ -103,16 +114,21 @@ const machines=[
     "tier": 1,
     "complexity": 4,
     "category": "Extraction",
-    "desc": "Slowly pumps natural surface water into pipes. Uses 6 Power.",
+    "desc": "Slowly pumps natural liquids such as water and oil into pipes. Uses 6 Power.",
     "ins": [],
     "outs": [
-      "water"
+      "water",
+      "oil"
     ],
     "power": 6,
     "kind": "producer",
     "rate": 0.2,
     "shape": "polygon(50% 0%,95% 25%,80% 90%,20% 90%,5% 25%)",
-    "shapeColor": "#8796ad"
+    "shapeColor": "#8796ad",
+    "buildCost": {
+      "copper_ingot": 15,
+      "iron_ingot": 20
+    }
   },
   {
     "id": "basic_crusher",
@@ -133,7 +149,11 @@ const machines=[
     "rate": 0.055,
     "shape": "circle(50%)",
     "shapeColor": "#8796ad",
-    "processMode": "duplicate"
+    "processMode": "duplicate",
+    "buildCost": {
+      "virell_ingot": 125,
+      "quartz": 150
+    }
   },
   {
     "id": "splitter",
@@ -155,7 +175,10 @@ const machines=[
     "kind": "split",
     "rate": 1,
     "shape": "polygon(50% 0%,100% 50%,50% 100%,0% 50%)",
-    "shapeColor": "#8796ad"
+    "shapeColor": "#8796ad",
+    "buildCost": {
+      "cuprite": 20
+    }
   },
   {
     "id": "merger",
@@ -177,14 +200,17 @@ const machines=[
     "kind": "merger",
     "rate": 1,
     "shape": "polygon(50% 0%,95% 25%,80% 90%,20% 90%,5% 25%)",
-    "shapeColor": "#8796ad"
+    "shapeColor": "#8796ad",
+    "buildCost": {
+      "ferrite": 20
+    }
   },
   {
     "id": "basic_melter",
     "name": "Basic Melter",
     "price": "$$",
-    "tier": 2,
-    "complexity": 1,
+    "tier": 1,
+    "complexity": 9,
     "category": "Processing",
     "desc": "Uses 5 Power. Combines two inputs when a listed recipe exists; otherwise inputs pass through unchanged.",
     "ins": [
@@ -279,7 +305,11 @@ const machines=[
         ]
       }
     ],
-    "passThroughUnknown": true
+    "passThroughUnknown": true,
+    "buildCost": {
+      "iron_ingot": 35,
+      "carbonite": 40
+    }
   },
   {
     "id": "refined_extractor",
@@ -297,7 +327,12 @@ const machines=[
     "kind": "producer",
     "rate": 0.58,
     "shape": "circle(50%)",
-    "shapeColor": "#8796ad"
+    "shapeColor": "#8796ad",
+    "buildCost": {
+      "azurite": 30,
+      "iron_ingot": 20,
+      "carbonite": 50
+    }
   },
   {
     "id": "double_furnace",
@@ -353,7 +388,12 @@ const machines=[
           "silicon"
         ]
       }
-    ]
+    ],
+    "buildCost": {
+      "silicon": 25,
+      "sulfur": 10,
+      "iron_ingot": 120
+    }
   },
   {
     "id": "refined_generator",
@@ -362,7 +402,7 @@ const machines=[
     "tier": 2,
     "complexity": 4,
     "category": "Power",
-    "desc": "Uses water and coal to generate 50 Power.",
+    "desc": "Uses coal and water to generate 50 Power.",
     "ins": [
       "coal",
       "water"
@@ -378,7 +418,11 @@ const machines=[
       "coal": 1,
       "water": 1
     },
-    "fuelDuration": 40
+    "fuelDuration": 40,
+    "buildCost": {
+      "gold_ingot": 30,
+      "copper_alloy": 8
+    }
   },
   {
     "id": "refined_crusher",
@@ -387,7 +431,7 @@ const machines=[
     "tier": 2,
     "complexity": 5,
     "category": "Processing",
-    "desc": "A little faster than the Basic Crusher. Uses 60 Power.",
+    "desc": "Crushes one resource into two at a faster rate than the Basic Crusher. Uses 60 Power.",
     "ins": [
       "any"
     ],
@@ -399,14 +443,19 @@ const machines=[
     "rate": 0.12,
     "shape": "circle(50%)",
     "shapeColor": "#8796ad",
-    "processMode": "duplicate"
+    "processMode": "duplicate",
+    "buildCost": {
+      "virell_ingot": 125,
+      "steel": 25,
+      "carbonite": 320
+    }
   },
   {
     "id": "silver_cable",
     "name": "Silver Cable",
     "price": "$",
-    "tier": 2,
-    "complexity": 6,
+    "tier": 1,
+    "complexity": 8,
     "category": "Connection Upgrade",
     "desc": "Improved power cable with a capacity of 100. No power required.",
     "ins": [],
@@ -417,7 +466,11 @@ const machines=[
     "shape": "polygon(50% 0%,100% 50%,50% 100%,0% 50%)",
     "shapeColor": "#8796ad",
     "connectionKind": "power_silver",
-    "capacity": 100
+    "capacity": 100,
+    "buildCost": {
+      "copper_ingot": 5,
+      "virell_ingot": 10
+    }
   },
   {
     "id": "advanced_extractor",
@@ -435,7 +488,12 @@ const machines=[
     "kind": "producer",
     "rate": 0.9,
     "shape": "polygon(50% 0%,95% 25%,80% 90%,20% 90%,5% 25%)",
-    "shapeColor": "#8796ad"
+    "shapeColor": "#8796ad",
+    "buildCost": {
+      "steel": 30,
+      "gold_ingot": 40,
+      "silicon": 20
+    }
   },
   {
     "id": "advanced_generator",
@@ -444,10 +502,11 @@ const machines=[
     "tier": 3,
     "complexity": 2,
     "category": "Power",
-    "desc": "Uses more coal and water to generate 150 Power.",
+    "desc": "Uses more coal and water, plus oil, to generate 150 Power.",
     "ins": [
       "coal",
-      "water"
+      "water",
+      "oil"
     ],
     "outs": [],
     "power": 0,
@@ -458,9 +517,15 @@ const machines=[
     "generation": 150,
     "fuelInputs": {
       "coal": 2,
-      "water": 2
+      "water": 2,
+      "oil": 1
     },
-    "fuelDuration": 40
+    "fuelDuration": 40,
+    "buildCost": {
+      "thermite": 25,
+      "carbonite": 250,
+      "silicon_alloy": 15
+    }
   },
   {
     "id": "advanced_wire",
@@ -478,7 +543,11 @@ const machines=[
     "shape": "polygon(50% 0%,100% 50%,50% 100%,0% 50%)",
     "shapeColor": "#8796ad",
     "connectionKind": "material_advanced",
-    "capacityLabel": "High"
+    "capacityLabel": "High",
+    "buildCost": {
+      "iron_ingot": 10,
+      "gold_ingot": 5
+    }
   },
   {
     "id": "advanced_pump",
@@ -487,16 +556,22 @@ const machines=[
     "tier": 3,
     "complexity": 4,
     "category": "Extraction",
-    "desc": "Pumps liquids faster. Uses 30 Power.",
+    "desc": "Pumps natural liquids such as water and oil faster. Uses 30 Power.",
     "ins": [],
     "outs": [
-      "water"
+      "water",
+      "oil"
     ],
     "power": 30,
     "kind": "producer",
     "rate": 0.62,
     "shape": "polygon(50% 0%,95% 25%,80% 90%,20% 90%,5% 25%)",
-    "shapeColor": "#8796ad"
+    "shapeColor": "#8796ad",
+    "buildCost": {
+      "copper_alloy": 35,
+      "steel": 15,
+      "sulfuric_acid": 60
+    }
   },
   {
     "id": "advanced_crusher",
@@ -505,7 +580,7 @@ const machines=[
     "tier": 3,
     "complexity": 5,
     "category": "Processing",
-    "desc": "Crushes a little faster than the Refined Crusher. Uses 200 Power.",
+    "desc": "Crushes one resource into two at a faster rate than the Refined Crusher. Uses 200 Power.",
     "ins": [
       "any"
     ],
@@ -517,7 +592,12 @@ const machines=[
     "rate": 0.2,
     "shape": "circle(50%)",
     "shapeColor": "#8796ad",
-    "processMode": "duplicate"
+    "processMode": "duplicate",
+    "buildCost": {
+      "thermite": 150,
+      "silicon_alloy": 90,
+      "copper_alloy": 120
+    }
   },
   {
     "id": "advanced_pipe",
@@ -535,7 +615,11 @@ const machines=[
     "shape": "polygon(50% 0%,100% 50%,50% 100%,0% 50%)",
     "shapeColor": "#8796ad",
     "connectionKind": "pipe_advanced",
-    "capacityLabel": "High"
+    "capacityLabel": "High",
+    "buildCost": {
+      "gold_ingot": 20,
+      "virell_ingot": 5
+    }
   },
   {
     "id": "advanced_melter",
@@ -637,10 +721,14 @@ const machines=[
         ]
       }
     ],
-    "passThroughUnknown": true
+    "passThroughUnknown": true,
+    "buildCost": {
+      "steel": 25,
+      "gold_ingot": 40
+    }
   }
 ];
-const wires=[
+const wires=const wires=[
   {
     "id": "material",
     "name": "Basic Wire",
@@ -651,7 +739,8 @@ const wires=[
     "price": "Free",
     "state": "solid",
     "capacityLabel": "Low",
-    "speedMultiplier": 1
+    "speedMultiplier": 1,
+    "buildCost": {}
   },
   {
     "id": "pipe",
@@ -663,7 +752,8 @@ const wires=[
     "price": "Free",
     "state": "fluid",
     "capacityLabel": "Low",
-    "speedMultiplier": 1
+    "speedMultiplier": 1,
+    "buildCost": {}
   },
   {
     "id": "power",
@@ -674,7 +764,8 @@ const wires=[
     "desc": "Free. Transports power with a capacity of 20.",
     "price": "Free",
     "capacity": 20,
-    "speedMultiplier": 1
+    "speedMultiplier": 1,
+    "buildCost": {}
   },
   {
     "id": "power_silver",
@@ -682,11 +773,15 @@ const wires=[
     "medium": "Electricity",
     "color": "#b8c1cc",
     "style": "dash",
-    "desc": "Costs $. Improved basic cable with a capacity of 100.",
+    "desc": "Costs the listed materials. Improved power cable with a capacity of 1000.",
     "price": "$",
-    "capacity": 100,
+    "capacity": 1000,
     "unlockMachine": "silver_cable",
-    "speedMultiplier": 1
+    "speedMultiplier": 1,
+    "buildCost": {
+      "copper_ingot": 5,
+      "virell_ingot": 10
+    }
   },
   {
     "id": "material_advanced",
@@ -694,12 +789,16 @@ const wires=[
     "medium": "Solid resources",
     "color": "#8cae9b",
     "style": "solid",
-    "desc": "Costs $$. Moves more solid resources at faster speeds.",
+    "desc": "Costs the listed materials. Moves more solid resources at faster speeds.",
     "price": "$$",
     "state": "solid",
     "capacityLabel": "High",
     "unlockMachine": "advanced_wire",
-    "speedMultiplier": 1.5
+    "speedMultiplier": 1.5,
+    "buildCost": {
+      "iron_ingot": 10,
+      "gold_ingot": 5
+    }
   },
   {
     "id": "pipe_advanced",
@@ -707,12 +806,16 @@ const wires=[
     "medium": "Liquids and gases",
     "color": "#7b9fc0",
     "style": "solid",
-    "desc": "Costs $$. Moves liquids and gases faster with more capacity.",
+    "desc": "Costs the listed materials. Moves liquids and gases faster with more capacity.",
     "price": "$$",
     "state": "fluid",
     "capacityLabel": "High",
     "unlockMachine": "advanced_pipe",
-    "speedMultiplier": 1.5
+    "speedMultiplier": 1.5,
+    "buildCost": {
+      "gold_ingot": 20,
+      "virell_ingot": 5
+    }
   }
 ];
 window.ALEDEHO_MACHINE_CATALOG=machines;
