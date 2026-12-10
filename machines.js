@@ -1343,6 +1343,15 @@ const machines=[
         "outputs": [
           "tyrite"
         ]
+      },
+      {
+        "inputs": [
+          "hydrogen",
+          "radon"
+        ],
+        "outputs": [
+          "hydron"
+        ]
       }
     ],
     "region": "region_2"
