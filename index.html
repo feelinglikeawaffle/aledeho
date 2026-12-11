@@ -683,6 +683,21 @@ body.dark-mode button:hover:not(:disabled){transform:translateY(-1px);border-col
 .save-mini input{width:100%;box-sizing:border-box}
 @media(max-width:620px){.save-manager-layout{grid-template-columns:1fr}.save-list-panel{padding:10px}.save-entry-list{max-height:190px}.save-detail-panel{min-height:220px}.save-manager-heading h2{font-size:19px}.save-stats{margin:14px 0}.save-manager-footer{align-items:stretch}.save-manager-footer button{flex:1}}
  .level-xp-track{height:7px;background:#303030;border-radius:20px;overflow:hidden;margin:12px 0 6px}.level-xp-track i{display:block;height:100%;background:linear-gradient(90deg,#8c7bff,#53d9e8);border-radius:20px;transition:width .45s ease}.level-modal h3{font-size:13px;margin:18px 0 8px;color:var(--ink)}.level-hero{text-align:center;padding:16px 12px 20px;background:linear-gradient(145deg,#141414,#090909);border:1px solid #303030;border-radius:12px}.level-hero>small{letter-spacing:.16em;color:#929292}.level-number{font-size:64px;line-height:1.1;font-weight:800;letter-spacing:-.06em;color:#f4f4f4;text-shadow:0 0 28px #8c7bff55}.level-hero h2{margin:0;color:#c9c9c9}.level-hero p{color:#929292}.level-milestones,.level-unlock-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:7px}.level-milestones article,.level-unlock-row{display:flex;flex-direction:column;gap:3px;padding:9px 10px;border:1px solid #303030;border-radius:8px;background:#101010}.level-milestones article b,.level-unlock-row strong{font-size:10px;letter-spacing:.08em;color:#a6a6a6}.level-milestones article span,.level-unlock-row b{font-size:12px;color:#eee}.level-milestones article small,.level-unlock-row small{font-size:10px;color:#888}.level-milestones .reached{border-color:#68608f;background:#171522}.level-milestones .upcoming{opacity:.62}.level-unlock-row{flex-direction:row;justify-content:space-between;align-items:center}.level-unlock-row>span{display:flex;flex-direction:column}.level-unlock-row.locked{opacity:.58}.level-unlock-row.unlocked strong{color:#75bca7}.level-up-banner{position:fixed;z-index:60;top:18%;left:50%;transform:translateX(-50%);display:flex;flex-direction:column;align-items:center;gap:3px;padding:16px 30px;background:#090909f2;border:1px solid #777;border-radius:14px;box-shadow:0 16px 70px #000a;color:#fff;pointer-events:none}.level-up-banner small{font-size:10px;letter-spacing:.25em;color:#b8b8b8}.level-up-banner b{font-size:34px;letter-spacing:-.04em}.level-up-banner span{font-size:13px;color:#b9b9b9}.level-up-show{animation:levelUpReveal 2.6s cubic-bezier(.2,.8,.2,1) both}@keyframes levelUpReveal{0%{opacity:0;transform:translate(-50%,18px) scale(.85);filter:blur(5px)}18%,78%{opacity:1;transform:translate(-50%,0) scale(1);filter:blur(0)}100%{opacity:0;transform:translate(-50%,-12px) scale(1.04)}}@media(prefers-reduced-motion:reduce){.level-up-show{animation:none!important}}\n
+
+/* Fix canvas bounds: keep the map between the floating header and tool dock.
+   The previous absolute inset plus an explicit height made the scroll viewport
+   extend behind the controls and exposed its scrollbar in the wrong place. */
+body.game-active .shell{position:absolute;inset:0;min-height:0}
+body.game-active .shellhead{position:fixed;top:12px;left:50%;right:auto;transform:translateX(-50%);z-index:12;min-height:42px}
+body.game-active .workspace{position:absolute;inset:58px 0 0;width:100%;height:auto;min-height:0;max-height:none;overflow:auto;overscroll-behavior:contain}
+@media(max-width:720px){
+  body.game-active .shellhead{top:55px;left:auto;right:9px;transform:none;max-width:calc(100vw - 18px)}
+  body.game-active .workspace{inset:100px 0 0;height:auto;min-height:0}
+}
+@media(max-width:430px){
+  body.game-active .shellhead{top:88px;left:9px;right:9px;max-width:none;justify-content:flex-end}
+  body.game-active .workspace{inset:132px 0 0;height:auto;min-height:0}
+}
 /* Minimal, icon-led in-game interface */
 body.game-active{background:#08090b;color:#e7e9ed}
 body.game-active header{height:48px;padding:0 16px;background:rgba(10,11,13,.88);border-bottom:1px solid #202328;backdrop-filter:blur(18px)}
@@ -730,6 +745,21 @@ body.game-active button:focus-visible,body.game-active select:focus-visible{outl
 @media(max-width:720px){body.game-active #game{padding:7px 6px 72px}body.game-active #game>.toolbar:first-child{gap:3px;padding:5px}body.game-active #game>.toolbar:first-child>span{font-size:9px;padding:1px 3px}body.game-active .workspace{height:calc(100vh - 190px);min-height:300px}body.game-active .floating-tools{bottom:8px;gap:2px;padding:4px}body.game-active .floating-tools button{flex-basis:32px;width:32px;height:34px}body.game-active #wireTypeSelect{width:34px;min-width:34px;height:34px}body.game-active .wire-cost-hint{max-width:82px;font-size:8px}body.game-active .inventory-bubble{bottom:60px}}
 @media(prefers-reduced-motion:reduce){body.game-active *{scroll-behavior:auto!important;animation-duration:.01ms!important;transition-duration:.01ms!important}}
 
+
+/* Fix canvas bounds: keep the map between the floating header and tool dock.
+   The previous absolute inset plus an explicit height made the scroll viewport
+   extend behind the controls and exposed its scrollbar in the wrong place. */
+body.game-active .shell{position:absolute;inset:0;min-height:0}
+body.game-active .shellhead{position:fixed;top:12px;left:50%;right:auto;transform:translateX(-50%);z-index:12;min-height:42px}
+body.game-active .workspace{position:absolute;inset:58px 0 0;width:100%;height:auto;min-height:0;max-height:none;overflow:auto;overscroll-behavior:contain}
+@media(max-width:720px){
+  body.game-active .shellhead{top:55px;left:auto;right:9px;transform:none;max-width:calc(100vw - 18px)}
+  body.game-active .workspace{inset:100px 0 0;height:auto;min-height:0}
+}
+@media(max-width:430px){
+  body.game-active .shellhead{top:88px;left:9px;right:9px;max-width:none;justify-content:flex-end}
+  body.game-active .workspace{inset:132px 0 0;height:auto;min-height:0}
+}
 </style></head><body class="dark-mode">
 <header><div class="brand">Aledeho<small>Modular factory systems</small></div><div class="top"><button id="home" title="Main page" aria-label="Main page">⌂</button><button id="quickSave" title="Save factory" aria-label="Save factory">▣</button><button id="settingsTop" title="Settings" aria-label="Settings">⚙</button></div></header>
 <section id="menu" class="menu"><h1>Welcome to Aledeho</h1><p>A factory simulation built from machines, connections, and moving resources.</p><div class="notice"><b>Prototype foundation</b><br><span class="sub">Build production networks by connecting typed ports. Material wires carry resources; power wires transfer electricity.</span></div><div class="menu-grid"><button class="primary" id="new"><b>▶ New game</b><small>Start a factory and choose a region.</small></button><button id="load"><b>▤ Load game</b><small>Continue from a local save.</small></button><button id="menuSaves"><b>▤ Manage saves</b><small>Rename, duplicate, delete, or load saved factories.</small></button><button id="settings"><b>⚙ Settings</b><small>Adjust simulation and interface options.</small></button><button id="help"><b>ⓘ How to play</b><small>Learn the basic wiring controls.</small></button><button id="machineCodexBtn"><b>▦ Machine &amp; wire codex</b><small>Browse 160 machines and 12 connection types.</small></button><button id="resourceCodexBtn"><b>◈ Resource codex</b><small>Browse the solid, liquid, and gas catalogue.</small></button></div><p class="sub">Version 0.1 · Saves are stored locally in this browser.</p></section>
