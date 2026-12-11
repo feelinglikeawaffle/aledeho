@@ -829,7 +829,7 @@ function renderTerrain(){
  const tx0=Math.floor(ws.scrollLeft/TILE_W)-1,ty0=Math.floor(ws.scrollTop/TILE_H)-1,tx1=Math.floor((ws.scrollLeft+Math.max(ws.clientWidth,800))/TILE_W)+1,ty1=Math.floor((ws.scrollTop+Math.max(ws.clientHeight,600))/TILE_H)+1,tiles=new Set();
  for(let ty=ty0;ty<=ty1;ty++)for(let tx=tx0;tx<=tx1;tx++)tiles.add(tx+','+ty);
  for(const n of state.machines||[])tiles.add(Math.floor(n.x/TILE_W)+','+Math.floor(n.y/TILE_H));
- const keys=[...tiles].sort(),cameraKey=id+'|'+keys.join(';');if(cameraKey===terrainCameraKey)return;terrainCameraKey=cameraKey;
+ const keys=[...tiles].sort(),cameraKey=id+'|'+(region2Unlocked()?'open':'sealed')+'|'+keys.join(';');if(cameraKey===terrainCameraKey)return;terrainCameraKey=cameraKey;
  const palettes=[['#8bb9a0','#b7d3ba','#c5b18b'],['#b9a8c9','#d5c4df','#8a789d']],parts=[];
  mapResourceSites=[];mapLakeSites=[];
  const lakeNames=['North lake','West reservoir','Lower lake','Eastern pond'];
