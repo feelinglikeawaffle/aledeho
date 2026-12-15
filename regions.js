@@ -127,6 +127,21 @@ window.ALEDEHO_REGION_DEFS = [
       "magma"
     ],
     "worldDistance": 16
+  }  ,
+  {
+    "id": "region_4",
+    "name": "Region 4",
+    "biome": "The Shattered Wastes",
+    "desc": "A vast, wind-scoured badland of fractured basalt shelves, iron-rich shale fields, exposed geodes, and deep mineral brine pockets. Heavy industry and freight trains thrive here.",
+    "bonus": "Region 4 · rare crystals · dense structural minerals · Level 40",
+    "multiplier": 1.34,
+    "resources": [
+      ["ferric_shale", "Ferric Shale"],
+      ["basaltite", "Basaltite"],
+      ["geode_crystal", "Geode Crystal"]
+    ],
+    "naturalResources": ["ferric_shale", "basaltite", "geode_crystal", "brine"],
+    "worldDistance": 24
   }
 ];
 window.ALEDEHO_REGIONAL_RESOURCES = window.ALEDEHO_REGION_DEFS;
