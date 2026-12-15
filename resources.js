@@ -1,4 +1,4 @@
-// Aledeho resource registry — Regions 1 and 2.
+// Aledeho resource registry — Regions 1–4.
 window.ALEDEHO_RESOURCE_CATALOG = [
   {
     "id": "ferrite",
