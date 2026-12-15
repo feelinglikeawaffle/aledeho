@@ -114,6 +114,19 @@ window.ALEDEHO_REGION_DEFS = [
       "radon"
     ],
     "worldDistance": 8
+  },
+  {
+    "id": "region_3",
+    "name": "Region 3",
+    "biome": "The Magma Sea",
+    "desc": "A sheer basalt escarpment opens onto a single immense lava basin. The entire floor is a continuous Magma Sea: pumps can stand directly on it, while every other machine needs a constructed Lava Platform.",
+    "bonus": "Region 3 · continuous magma field · extreme heat slows solid-resource belts",
+    "multiplier": 1.22,
+    "resources": [],
+    "naturalResources": [
+      "magma"
+    ],
+    "worldDistance": 16
   }
 ];
 window.ALEDEHO_REGIONAL_RESOURCES = window.ALEDEHO_REGION_DEFS;
