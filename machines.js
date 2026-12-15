@@ -1599,6 +1599,335 @@ const machines=[
       "obsidian_alloy": 5
     },
     "region": "region_3"
+  },
+  {
+    "id": "shale_extractor",
+    "name": "Shale Extractor",
+    "price": "$$$$$",
+    "tier": 5,
+    "complexity": 11,
+    "category": "Extraction",
+    "desc": "Cuts ferric shale from the dry basin floor.",
+    "ins": [],
+    "outs": [
+      "ferric_shale"
+    ],
+    "power": 900,
+    "kind": "producer",
+    "rate": 0.72,
+    "shape": "polygon(50% 0%,95% 25%,80% 90%,20% 90%,5% 25%)",
+    "shapeColor": "#a88a65",
+    "region": "region_4",
+    "siteResource": "ferric_shale",
+    "buildCost": {
+      "obsidian": 35,
+      "carbon_alloy": 45,
+      "copper_alloy": 30
+    }
+  },
+  {
+    "id": "basalt_quarry",
+    "name": "Basalt Quarry",
+    "price": "$$$$$",
+    "tier": 5,
+    "complexity": 11,
+    "category": "Extraction",
+    "desc": "Splits dense basalt shelves into industrial feedstock.",
+    "ins": [],
+    "outs": [
+      "basaltite"
+    ],
+    "power": 1300,
+    "kind": "producer",
+    "rate": 0.58,
+    "shape": "polygon(50% 0%,95% 25%,80% 90%,20% 90%,5% 25%)",
+    "shapeColor": "#73747a",
+    "region": "region_4",
+    "siteResource": "basaltite",
+    "buildCost": {
+      "obsidian_alloy": 20,
+      "steel": 80,
+      "nytherium_alloy": 35
+    }
+  },
+  {
+    "id": "geode_harvester",
+    "name": "Geode Harvester",
+    "price": "$$$$$",
+    "tier": 5,
+    "complexity": 11,
+    "category": "Extraction",
+    "desc": "Carefully extracts rare geode crystals.",
+    "ins": [],
+    "outs": [
+      "geode_crystal"
+    ],
+    "power": 1600,
+    "kind": "producer",
+    "rate": 0.3,
+    "shape": "polygon(50% 0%,95% 25%,80% 90%,20% 90%,5% 25%)",
+    "shapeColor": "#9b82b7",
+    "region": "region_4",
+    "siteResource": "geode_crystal",
+    "buildCost": {
+      "obsidian_alloy": 30,
+      "selecrust": 40,
+      "magnetic_alloy": 35
+    }
+  },
+  {
+    "id": "brine_pump",
+    "name": "Brine Pump",
+    "price": "$$$$$",
+    "tier": 5,
+    "complexity": 11,
+    "category": "Extraction",
+    "desc": "Pumps mineral-rich brine from deep salt pockets.",
+    "ins": [],
+    "outs": [
+      "brine"
+    ],
+    "power": 1100,
+    "kind": "producer",
+    "rate": 0.52,
+    "shape": "polygon(50% 0%,95% 25%,80% 90%,20% 90%,5% 25%)",
+    "shapeColor": "#6e9caa",
+    "region": "region_4",
+    "siteResource": "brine",
+    "buildCost": {
+      "obsidian": 25,
+      "nytherium_alloy": 35,
+      "tyrite": 45
+    }
+  },
+  {
+    "id": "wasteland_kiln",
+    "name": "Wasteland Kiln",
+    "price": "$$$$$",
+    "tier": 5,
+    "complexity": 11,
+    "category": "Processing",
+    "desc": "Bakes ferric shale into dense shale coke.",
+    "ins": [
+      "ferric_shale"
+    ],
+    "outs": [
+      "shale_coke"
+    ],
+    "power": 2100,
+    "kind": "process",
+    "rate": 0.82,
+    "shape": "polygon(50% 0%,95% 25%,80% 90%,20% 90%,5% 25%)",
+    "shapeColor": "#b17a4f",
+    "region": "region_4",
+    "recipes": [
+      {
+        "inputs": [
+          "ferric_shale"
+        ],
+        "outputs": [
+          "shale_coke"
+        ]
+      }
+    ],
+    "buildCost": {
+      "obsidian": 35,
+      "steel": 55,
+      "hydron": 40
+    }
+  },
+  {
+    "id": "basalt_press",
+    "name": "Basalt Press",
+    "price": "$$$$$",
+    "tier": 5,
+    "complexity": 11,
+    "category": "Processing",
+    "desc": "Compresses Basaltite with Shale Coke into durable Basalt Plates.",
+    "ins": [
+      "any",
+      "any"
+    ],
+    "outs": [
+      "basalt_plate"
+    ],
+    "power": 2800,
+    "kind": "process",
+    "rate": 0.68,
+    "shape": "polygon(50% 0%,95% 25%,80% 90%,20% 90%,5% 25%)",
+    "shapeColor": "#74777e",
+    "region": "region_4",
+    "recipes": [
+      {
+        "inputs": [
+          "basaltite",
+          "shale_coke"
+        ],
+        "outputs": [
+          "basalt_plate"
+        ]
+      }
+    ],
+    "buildCost": {
+      "obsidian_alloy": 25,
+      "chrome": 80,
+      "carbon_alloy": 65
+    }
+  },
+  {
+    "id": "geode_resonator",
+    "name": "Geode Resonator",
+    "price": "$$$$$",
+    "tier": 5,
+    "complexity": 11,
+    "category": "Processing",
+    "desc": "Fuses Geode Crystal with Obsidian into precision Geode Lenses.",
+    "ins": [
+      "any",
+      "any"
+    ],
+    "outs": [
+      "geode_lens"
+    ],
+    "power": 3600,
+    "kind": "process",
+    "rate": 0.44,
+    "shape": "circle(50%)",
+    "shapeColor": "#a48ac5",
+    "region": "region_4",
+    "recipes": [
+      {
+        "inputs": [
+          "geode_crystal",
+          "obsidian"
+        ],
+        "outputs": [
+          "geode_lens"
+        ]
+      }
+    ],
+    "buildCost": {
+      "selecrust": 65,
+      "magnetic_alloy": 50,
+      "obsidian_alloy": 25
+    }
+  },
+  {
+    "id": "wasteland_foundry",
+    "name": "Wasteland Foundry",
+    "price": "$$$$$",
+    "tier": 5,
+    "complexity": 11,
+    "category": "Processing",
+    "desc": "Forges Basalt Plate and Geode Lens into Wasteland Composite.",
+    "ins": [
+      "any",
+      "any"
+    ],
+    "outs": [
+      "wasteland_composite"
+    ],
+    "power": 5200,
+    "kind": "process",
+    "rate": 0.36,
+    "shape": "polygon(50% 0%,95% 25%,80% 90%,20% 90%,5% 25%)",
+    "shapeColor": "#9a806d",
+    "region": "region_4",
+    "recipes": [
+      {
+        "inputs": [
+          "basalt_plate",
+          "geode_lens"
+        ],
+        "outputs": [
+          "wasteland_composite"
+        ]
+      }
+    ],
+    "buildCost": {
+      "basalt_plate": 80,
+      "geode_lens": 30,
+      "obsidian_alloy": 50
+    }
+  },
+  {
+    "id": "shale_generator",
+    "name": "Shale Generator",
+    "price": "$$$$$$",
+    "tier": 5,
+    "complexity": 11,
+    "category": "Power",
+    "desc": "Burns Shale Coke with Brine coolant to produce 18,000 Power.",
+    "ins": [
+      "shale_coke",
+      "brine"
+    ],
+    "outs": [],
+    "power": 0,
+    "kind": "generator",
+    "rate": 0,
+    "shape": "circle(50%)",
+    "shapeColor": "#cf8a52",
+    "generation": 18000,
+    "fuelInputs": {
+      "shale_coke": 3,
+      "brine": 1
+    },
+    "fuelDuration": 90,
+    "buildCost": {
+      "basalt_plate": 65,
+      "geode_lens": 15,
+      "obsidian_alloy": 35
+    },
+    "region": "region_4"
+  },
+  {
+    "id": "wasteland_rail_depot",
+    "name": "Wasteland Rail Depot",
+    "price": "$$$$$$",
+    "tier": 5,
+    "complexity": 11,
+    "category": "Logistics",
+    "desc": "A rugged freight depot for physical trains across the wasteland.",
+    "ins": [
+      "any"
+    ],
+    "outs": [
+      "any"
+    ],
+    "power": 650,
+    "kind": "transfer",
+    "rate": 0,
+    "shape": "polygon(50% 0%,95% 25%,80% 90%,20% 90%,5% 25%)",
+    "shapeColor": "#a68b6b",
+    "buildCost": {
+      "basalt_plate": 80,
+      "wasteland_composite": 25,
+      "obsidian_alloy": 20
+    },
+    "trainStation": true,
+    "region": "region_4"
+  },
+  {
+    "id": "wasteland_wire",
+    "name": "Wasteland Wire",
+    "price": "$$$$$",
+    "tier": 5,
+    "complexity": 11,
+    "category": "Connection Upgrade",
+    "desc": "Dust-sealed high-capacity solid-resource wire for long wasteland routes.",
+    "ins": [],
+    "outs": [],
+    "power": 0,
+    "kind": "connection",
+    "rate": 0,
+    "shape": "polygon(50% 0%,95% 25%,80% 90%,20% 90%,5% 25%)",
+    "shapeColor": "#9d896f",
+    "buildCost": {
+      "basalt_plate": 20,
+      "wasteland_composite": 5
+    },
+    "region": "region_4"
   }
 ];
 const wires=[
@@ -1760,11 +2089,11 @@ const wires=[
   },
   {
     "id": "material_obsidian",
-    "name": "Obsidian Belt",
+    "name": "Obsidian Wire",
     "medium": "Solid resources",
     "color": "#ed8753",
     "style": "solid",
-    "desc": "Heat-resistant conveyor. It is faster than ordinary belts, but all solid-resource belts remain heavily slowed by Region 3 heat.",
+    "desc": "Heat-resistant solid-resource wire. Region 3 heat still slows solid-resource transport.",
     "price": "$$$$",
     "state": "solid",
     "capacityLabel": "High",
@@ -1774,6 +2103,24 @@ const wires=[
     "buildCost": {
       "obsidian": 20,
       "obsidian_alloy": 5
+    }
+  },
+  {
+    "id": "material_wasteland",
+    "name": "Wasteland Wire",
+    "medium": "Solid resources",
+    "color": "#c6a47b",
+    "style": "solid",
+    "desc": "Dust-sealed, high-capacity solid-resource wire.",
+    "price": "$$$$$",
+    "state": "solid",
+    "capacityLabel": "Very high",
+    "capacity": 2400,
+    "unlockMachine": "wasteland_wire",
+    "speedMultiplier": 3.2,
+    "buildCost": {
+      "basalt_plate": 20,
+      "wasteland_composite": 5
     }
   }
 ];
