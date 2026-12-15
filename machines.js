@@ -1,4 +1,4 @@
-// Aledeho machine and connection catalogue — Regions 1, 2 and 3.
+// Aledeho machine and connection catalogue — Regions 1–4.
 (()=>{
 const machines=[
   {
