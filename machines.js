@@ -1,4 +1,4 @@
-// Aledeho machine and connection catalogue — Regions 1 and 2.
+// Aledeho machine and connection catalogue — Regions 1, 2 and 3.
 (()=>{
 const machines=[
   {
@@ -1402,6 +1402,203 @@ const machines=[
       }
     ],
     "region": "region_2"
+  },
+  {
+    "id": "lava_platform",
+    "name": "Lava Platform",
+    "price": "$$$$",
+    "tier": 4,
+    "complexity": 10,
+    "category": "Infrastructure",
+    "desc": "A heat-shielded foundation built over the Magma Sea. Supports industrial modules above the lava.",
+    "ins": [],
+    "outs": [],
+    "power": 0,
+    "kind": "platform",
+    "rate": 0,
+    "shape": "polygon(50% 0%,95% 25%,80% 90%,20% 90%,5% 25%)",
+    "shapeColor": "#68747d",
+    "buildCost": {
+      "nytherium_alloy": 50,
+      "selecrust": 30,
+      "magnetic_alloy": 20
+    },
+    "region": "region_3"
+  },
+  {
+    "id": "magma_pump",
+    "name": "Magma Pump",
+    "price": "$$$$",
+    "tier": 4,
+    "complexity": 10,
+    "category": "Extraction",
+    "desc": "Sits directly on the continuous Magma Sea and pumps liquid magma into the factory. The only machine that can operate directly on exposed lava.",
+    "ins": [],
+    "outs": [
+      "magma"
+    ],
+    "power": 1800,
+    "kind": "producer",
+    "rate": 0.62,
+    "shape": "polygon(50% 0%,95% 25%,80% 90%,20% 90%,5% 25%)",
+    "shapeColor": "#ef6b32",
+    "siteResource": "magma",
+    "buildCost": {
+      "nytherium_alloy": 45,
+      "tyrite": 30,
+      "hydron": 25
+    },
+    "region": "region_3"
+  },
+  {
+    "id": "obsidian_furnace",
+    "name": "Obsidian Furnace",
+    "price": "$$$$",
+    "tier": 4,
+    "complexity": 10,
+    "category": "Smelting",
+    "desc": "Cools and fuses pumped Magma into solid Obsidian. Uses 2,500 Power.",
+    "ins": [
+      "magma"
+    ],
+    "outs": [
+      "obsidian"
+    ],
+    "power": 2500,
+    "kind": "process",
+    "rate": 0.72,
+    "shape": "polygon(50% 0%,95% 25%,80% 90%,20% 90%,5% 25%)",
+    "shapeColor": "#6e6674",
+    "recipes": [
+      {
+        "inputs": [
+          "magma"
+        ],
+        "outputs": [
+          "obsidian"
+        ]
+      }
+    ],
+    "buildCost": {
+      "hydron": 40,
+      "chrome": 35,
+      "carbon_alloy": 50
+    },
+    "region": "region_3"
+  },
+  {
+    "id": "obsidian_foundry",
+    "name": "Obsidian Alloy Foundry",
+    "price": "$$$$$",
+    "tier": 4,
+    "complexity": 10,
+    "category": "Processing",
+    "desc": "Fuses Obsidian with Hydron into heat-resistant Obsidian Alloy. Uses 4,500 Power.",
+    "ins": [
+      "any",
+      "any"
+    ],
+    "outs": [
+      "any"
+    ],
+    "power": 4500,
+    "kind": "process",
+    "rate": 0.55,
+    "shape": "polygon(50% 0%,95% 25%,80% 90%,20% 90%,5% 25%)",
+    "shapeColor": "#77717d",
+    "recipes": [
+      {
+        "inputs": [
+          "obsidian",
+          "hydron"
+        ],
+        "outputs": [
+          "obsidian_alloy"
+        ]
+      }
+    ],
+    "buildCost": {
+      "obsidian": 50,
+      "hydron": 60,
+      "chrome": 35
+    },
+    "region": "region_3"
+  },
+  {
+    "id": "magma_generator",
+    "name": "Magma Generator",
+    "price": "$$$$$",
+    "tier": 4,
+    "complexity": 10,
+    "category": "Power",
+    "desc": "Consumes Magma and Hydron to produce 12,000 Power. Requires a Lava Platform.",
+    "ins": [
+      "magma",
+      "hydron"
+    ],
+    "outs": [],
+    "power": 0,
+    "kind": "generator",
+    "rate": 0,
+    "shape": "circle(50%)",
+    "shapeColor": "#f06b35",
+    "generation": 12000,
+    "fuelInputs": {
+      "magma": 2,
+      "hydron": 1
+    },
+    "fuelDuration": 80,
+    "buildCost": {
+      "obsidian": 100,
+      "obsidian_alloy": 25
+    },
+    "region": "region_3"
+  },
+  {
+    "id": "magma_train_station",
+    "name": "Magma Rail Station",
+    "price": "$$$$$",
+    "tier": 4,
+    "complexity": 10,
+    "category": "Logistics",
+    "desc": "A heat-shielded transfer station for routing resources over the Region 3 rail network. Use Train Rails to connect stations and machines.",
+    "ins": [
+      "any"
+    ],
+    "outs": [
+      "any"
+    ],
+    "power": 300,
+    "kind": "transfer",
+    "rate": 0,
+    "shape": "polygon(50% 0%,95% 25%,80% 90%,20% 90%,5% 25%)",
+    "shapeColor": "#d17b49",
+    "buildCost": {
+      "obsidian": 80,
+      "obsidian_alloy": 20
+    },
+    "region": "region_3"
+  },
+  {
+    "id": "obsidian_belt",
+    "name": "Obsidian Belt",
+    "price": "$$$$",
+    "tier": 4,
+    "complexity": 10,
+    "category": "Connection Upgrade",
+    "desc": "A reinforced conveyor connection that resists extreme heat. Still slower than rail transport across the Magma Sea.",
+    "ins": [],
+    "outs": [],
+    "power": 0,
+    "kind": "connection",
+    "rate": 0,
+    "shape": "polygon(50% 0%,95% 25%,80% 90%,20% 90%,5% 25%)",
+    "shapeColor": "#554b50",
+    "buildCost": {
+      "obsidian": 20,
+      "obsidian_alloy": 5
+    },
+    "region": "region_3"
   }
 ];
 const wires=[
@@ -1559,6 +1756,24 @@ const wires=[
     "speedMultiplier": 5,
     "buildCost": {
       "carbon_alloy": 5
+    }
+  },
+  {
+    "id": "material_obsidian",
+    "name": "Obsidian Belt",
+    "medium": "Solid resources",
+    "color": "#ed8753",
+    "style": "solid",
+    "desc": "Heat-resistant conveyor. It is faster than ordinary belts, but all solid-resource belts remain heavily slowed by Region 3 heat.",
+    "price": "$$$$",
+    "state": "solid",
+    "capacityLabel": "High",
+    "capacity": 1200,
+    "unlockMachine": "obsidian_belt",
+    "speedMultiplier": 2.5,
+    "buildCost": {
+      "obsidian": 20,
+      "obsidian_alloy": 5
     }
   }
 ];
