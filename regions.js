@@ -120,7 +120,7 @@ window.ALEDEHO_REGION_DEFS = [
     "name": "Region 3",
     "biome": "The Magma Sea",
     "desc": "A sheer basalt escarpment opens onto a single immense lava basin. The entire floor is a continuous Magma Sea: pumps can stand directly on it, while every other machine needs a constructed Lava Platform.",
-    "bonus": "Region 3 · continuous magma field · extreme heat slows solid-resource belts",
+    "bonus": "Region 3 · continuous magma field · extreme heat slows solid-resource wires",
     "multiplier": 1.22,
     "resources": [],
     "naturalResources": [
