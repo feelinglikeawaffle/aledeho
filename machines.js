@@ -2076,7 +2076,7 @@ const wires=[
     "medium": "Solid resources",
     "color": "#8c8f99",
     "style": "solid",
-    "desc": "Rail connection for Train Station I/O.",
+    "desc": "A physical freight-train route for Train Station I/O and compatible logistics modules. Trains travel along the connected rail path.",
     "price": "$$$$",
     "state": "solid",
     "capacityLabel": "10000",
