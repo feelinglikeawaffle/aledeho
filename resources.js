@@ -805,5 +805,63 @@ window.ALEDEHO_RESOURCE_CATALOG = [
         "Tyrane"
       ]
     }
+  },
+  {
+    "id": "magma",
+    "name": "Magma",
+    "state": "liquid",
+    "category": "Natural Liquid",
+    "tier": 6,
+    "source": {
+      "type": "continuous_liquid",
+      "region": "region_3",
+      "extractionRate": 1.45
+    },
+    "region": "region_3",
+    "formula": "MgO"
+  },
+  {
+    "id": "obsidian",
+    "name": "Obsidian",
+    "state": "solid",
+    "category": "Processed Material",
+    "tier": 6,
+    "region": "region_3",
+    "recipe": {
+      "machine": "obsidian_furnace",
+      "inputs": [
+        "magma"
+      ],
+      "outputs": [
+        "obsidian"
+      ],
+      "displayInputs": [
+        "Magma"
+      ]
+    },
+    "formula": "SiO₂"
+  },
+  {
+    "id": "obsidian_alloy",
+    "name": "Obsidian Alloy",
+    "state": "solid",
+    "category": "Processed Material",
+    "tier": 6,
+    "region": "region_3",
+    "recipe": {
+      "machine": "obsidian_foundry",
+      "inputs": [
+        "obsidian",
+        "hydron"
+      ],
+      "outputs": [
+        "obsidian_alloy"
+      ],
+      "displayInputs": [
+        "Obsidian",
+        "Hydron"
+      ]
+    },
+    "formula": "Ob–H"
   }
 ];
