@@ -863,5 +863,136 @@ window.ALEDEHO_RESOURCE_CATALOG = [
       ]
     },
     "formula": "Ob–H"
+  },
+  {
+    "id": "ferric_shale",
+    "name": "Ferric Shale",
+    "state": "solid",
+    "category": "Natural Ore",
+    "tier": 7,
+    "source": {
+      "type": "deposit",
+      "region": "region_4",
+      "extractionRate": 0.48
+    },
+    "region": "region_4",
+    "formula": "Fe–Si"
+  },
+  {
+    "id": "basaltite",
+    "name": "Basaltite",
+    "state": "solid",
+    "category": "Natural Stone",
+    "tier": 7,
+    "source": {
+      "type": "deposit",
+      "region": "region_4",
+      "extractionRate": 0.36
+    },
+    "region": "region_4",
+    "formula": "Ba"
+  },
+  {
+    "id": "geode_crystal",
+    "name": "Geode Crystal",
+    "state": "solid",
+    "category": "Natural Crystal",
+    "tier": 7,
+    "source": {
+      "type": "deposit",
+      "region": "region_4",
+      "extractionRate": 0.22
+    },
+    "region": "region_4",
+    "formula": "SiO₂"
+  },
+  {
+    "id": "brine",
+    "name": "Mineral Brine",
+    "state": "liquid",
+    "category": "Natural Liquid",
+    "tier": 7,
+    "source": {
+      "type": "deposit",
+      "region": "region_4",
+      "extractionRate": 0.3
+    },
+    "region": "region_4",
+    "formula": "NaCl"
+  },
+  {
+    "id": "shale_coke",
+    "name": "Shale Coke",
+    "state": "solid",
+    "category": "Processed Material",
+    "tier": 7,
+    "region": "region_4",
+    "recipe": {
+      "machine": "wasteland_kiln",
+      "inputs": [
+        "ferric_shale"
+      ],
+      "outputs": [
+        "shale_coke"
+      ]
+    },
+    "formula": "C–Fe"
+  },
+  {
+    "id": "basalt_plate",
+    "name": "Basalt Plate",
+    "state": "solid",
+    "category": "Processed Material",
+    "tier": 7,
+    "region": "region_4",
+    "recipe": {
+      "machine": "basalt_press",
+      "inputs": [
+        "basaltite",
+        "shale_coke"
+      ],
+      "outputs": [
+        "basalt_plate"
+      ]
+    },
+    "formula": "Ba–C"
+  },
+  {
+    "id": "geode_lens",
+    "name": "Geode Lens",
+    "state": "solid",
+    "category": "Processed Material",
+    "tier": 7,
+    "region": "region_4",
+    "recipe": {
+      "machine": "geode_resonator",
+      "inputs": [
+        "geode_crystal",
+        "obsidian"
+      ],
+      "outputs": [
+        "geode_lens"
+      ]
+    },
+    "formula": "SiO₂–Ob"
+  },
+  {
+    "id": "wasteland_composite",
+    "name": "Wasteland Composite",
+    "state": "solid",
+    "category": "Processed Material",
+    "tier": 7,
+    "region": "region_4",
+    "recipe": {
+      "machine": "wasteland_foundry",
+      "inputs": [
+        "basalt_plate",
+        "geode_lens"
+      ],
+      "outputs": [
+        "wasteland_composite"
+      ]
+    },
+    "formula": "Ba–Si–Ob"
   }
 ];
